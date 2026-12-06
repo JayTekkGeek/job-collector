@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T16:09:29+00:00",
+  "generated_at": "2026-12-06T16:24:02+00:00",
   "run_date": "2026-12-06",
   "window_days": 7,
   "count": 300,
   "new_today": 300,
-  "carried_over": 4,
+  "carried_over": 0,
   "roles": [
     {
       "id": "regask-client-engagement-manager",
@@ -675,33 +675,6 @@
       "description_excerpt": "🚀 Cold Email Specialist (Deliverability + Client Success + Campaign Operations) Full-Time Remote | Flexible Hours with U.S. Client Overlap 💼 About the Role We’re hiring a highly execution-focused Cold Email Specialist to own client campaign performance, deliverability, retention, and operational execution inside a fast-growing startup environment. This is not a passive account management role. You will be directly responsible for: cold email campaign performance, inbox placement, deliverability troubleshooting, campaign optimization, client communication, and retention. You’ll work closely wit"
     },
     {
-      "id": "brightplan-customer-success-specialist",
-      "company": "BrightPlan",
-      "title": "Customer Success Specialist",
-      "role_type": "Customer Success",
-      "url": "https://apply.workable.com/brightplan/j/E472D8BE8A",
-      "ats": "workable",
-      "location": "United States (Georgia)",
-      "work_mode": "Remote",
-      "pay": "$55,000 - $65,000 per year",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-05",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/brightplan/jobs/customer-success-specialist-georgia-remote/"
-      },
-      "flags": [
-        "state_limited_check"
-      ],
-      "description_excerpt": "Customer Success Specialist helping BrightPlan deliver employer financial wellness programs Customer Success Specialist supporting BrightPlan’s employer financial wellness launches, events, and customer engagement. Representing solutions onsite across Atlanta and the Southeast while coordinating enterprise customer success."
-    },
-    {
       "id": "leadventuretm-account-manager-customer-success",
       "company": "LeadVenture™",
       "title": "Account Manager, Customer Success",
@@ -806,31 +779,6 @@
         "years_unknown"
       ],
       "description_excerpt": "Implementation Manager leading healthcare revenue-cycle onboarding for Prochant Implementation Manager leading DME/Infusion client onboarding and revenue-cycle implementations for Prochant, an outsourced U.S. healthcare billing service."
-    },
-    {
-      "id": "busright-implementation-specialist",
-      "company": "BusRight",
-      "title": "Implementation Specialist",
-      "role_type": "Customer Success",
-      "url": "https://apply.workable.com/busright/j/C7A5AEAE03",
-      "ats": "workable",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-05",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/busright/jobs/implementation-specialist-united-states-remote/"
-      },
-      "flags": [],
-      "description_excerpt": "Implementation Specialist helping BusRight deploy K–12 student transportation software Implementation Specialist guiding school districts through BusRight software deployment. Configuring customer systems, coordinating training, and handing implementations to Customer Success."
     },
     {
       "id": "hettich-america-account-manager",
@@ -1453,6 +1401,171 @@
       "description_excerpt": "At Commure, we're building the AI Operating System for healthcare, the foundation that defines how care is delivered, documented, and financed. Our platform spans the full care journey: Ambient AI and Dictation eliminating documentation burden at the point of care, intelligent Agents automating patient and revenue workflows, and autonomous RCM processing billions in claims, all on a single AI-native platform integrated with 60+ EHRs. Healthcare carries a $1 trillion administrative burden and we're at the center of transforming it. Today, 500,000+ clinicians across 500+ healthcare organizations"
     },
     {
+      "id": "brightplan-customer-success-specialist",
+      "company": "Brightplan",
+      "title": "Customer Success Specialist",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/E472D8BE8A",
+      "ats": "workable",
+      "location": "Atlanta, Georgia, United States",
+      "work_mode": "Remote",
+      "pay": "$55,000 – $65,000",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2 years of relative experience in customer success, client services, account coordinati",
+      "tools": [],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable",
+        "Remote Rocketship"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/brightplan/jobs/customer-success-specialist-georgia-remote/"
+      },
+      "flags": [
+        "state_limited_check"
+      ],
+      "description_excerpt": "About BrightPlan BrightPlan is a unique opportunity to launch your career, grow professionally, and make a meaningful difference. BrightPlan helps employers demonstrate their commitment to their employees' overall wellness by providing financial education, technology, and advisors to support employees on their journey to financial wellness. With a mission of providing financial wellness to everyone everywhere, BrightPlan supports employers across the globe. About the Role Our Customer Success team builds long-term relationships with our customers, successfully launches them on BrightPlan, and "
+    },
+    {
+      "id": "busright-implementation-specialist",
+      "company": "BusRight",
+      "title": "Implementation Specialist",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/C7A5AEAE03",
+      "ats": "workable",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "1–3 years of experience in a customer-facing role such as customer success, onboarding, s",
+      "tools": [],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable",
+        "Remote Rocketship"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/busright/jobs/implementation-specialist-united-states-remote/"
+      },
+      "flags": [],
+      "description_excerpt": "About the role BusRight is building the modern operating system for K–12 student transportation, and we're building the team to support it. As an Implementation Specialist, you'll guide our SMB and mid-market customers through implementation from start to finish: running kickoff, configuring their instance, getting their data in, getting their training scheduled, and handing them off to their Customer Success Manager ready to succeed. This is an early-career role with real ownership. You'll be the main point of contact for each customer you implement, working from a defined playbook with coach"
+    },
+    {
+      "id": "evolv-technologies-customer-success-manager-central",
+      "company": "Evolv Technologies",
+      "title": "Customer Success Manager, Central",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/3C49BB44B6",
+      "ats": "workable",
+      "location": "Chicago, Illinois, United States",
+      "work_mode": "Remote",
+      "pay": "$79,000- $129,000",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "years_unknown",
+        "state_limited_check"
+      ],
+      "description_excerpt": "The Elevator Pitch If you are an excellent relationship builder, passionate about the customer experience, and inspired to help make the world a safer place, then this is the role for you! Customer success is vital to Evolv’s long-term mission and profitability. Our customers must experience clear, measurable value from their Evolv systems, not only at deployment, but throughout their lifecycle. As a Customer Success Manager (CSM), you will build strong relationships with your portfolio of customers and ensure they onboard successfully, adopt consistently, operate confidently and realize meani"
+    },
+    {
+      "id": "ottimate-customer-success-manager-2-mid-market",
+      "company": "Ottimate",
+      "title": "Customer Success Manager 2 - Mid Market",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/6E08C9C47A",
+      "ats": "workable",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$80,000-115,000K",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2-4 years of Customer Success Manager experience, in an Accounting and/or FinTech SaaS co",
+      "tools": [
+        "Salesforce"
+      ],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable",
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/ottimate/jobs/customer-success-manager-2-mid-market"
+      },
+      "flags": [],
+      "description_excerpt": "US-Remote, Travel Required The Role As a Mid-Market Customer Success Manager (CSM) at Ottimate , you will be at the cross-functional intersection of our organization. In this role, you drive the success of our growth and expansion mandate, with a diligent eye towards net retention targets and overall client health. You are responsible for nurturing and growing relationships with our Mid-Market clients, driving revenue, and ensuring customer success through an integrative, holistic understanding of your clients’ needs. Responsibilities Relationship Management: Manage a portfolio of Mid-Market c"
+    },
+    {
+      "id": "prochant-us-revenue-cycle-implementation-manager-dme-infusion",
+      "company": "Prochant US",
+      "title": "Revenue Cycle Implementation Manager- DME/Infusion",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/B62518817C",
+      "ats": "workable",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Front",
+        "Excel"
+      ],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "years_unknown"
+      ],
+      "description_excerpt": "Prochant, a leading outsourced billing service in the U.S. healthcare industry, is seeking a qualified Implementation Manager to join our team. In this role, you will lead the onboarding of new clients to our revenue cycle management (RCM) services and implement new processes for existing clients. Our Implementation Managers drive onboarding and implementation projects to successful completion—on time, within scope, and on or under budget—while maintaining clear, consistent communication to support the adoption of best practices. You will collaborate with a wide range of stakeholders, includin"
+    },
+    {
+      "id": "statusphere-customer-success-manager",
+      "company": "Statusphere",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://statusphere.breezy.hr/p/a230fccd3d1f-customer-success-manager",
+      "ats": "breezy",
+      "location": "Orlando, FL",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Breezy",
+        "Remote Rocketship"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/joinstatus/jobs/customer-success-manager-united-states-remote-2/"
+      },
+      "flags": [
+        "years_unknown",
+        "state_limited_check"
+      ],
+      "description_excerpt": "Customer Success Manager driving retention and growth for Statusphere’s influencer-marketing platform Customer Success Manager owning enterprise brand accounts for Statusphere’s influencer-marketing technology platform. Driving onboarding, campaign insights, retention, expansion, and client advocacy."
+    },
+    {
       "id": "samsara-digital-customer-success-manager-ai-and-automation",
       "company": "Samsara",
       "title": "Digital Customer Success Manager, AI & Automation",
@@ -1746,35 +1859,6 @@
         "years_unknown"
       ],
       "description_excerpt": "Marek Health is built around a simple vision: help people reach a level of health and performance they did not think was possible. Our expert clinical team creates a clear path to higher energy, stronger bodies, sharper minds, and a longer, fuller life. We do this through personalized, clinician-guided care grounded in advanced diagnostics and evidence-based treatments, including hormone optimization, peptides, nutrition, and lifestyle support. Our goal is to become the partner that guides people to the healthiest, most capable version of themselves. We are hiring a Lifecycle Marketing Manager"
-    },
-    {
-      "id": "ottimate-customer-success-manager-2-mid-market",
-      "company": "Ottimate",
-      "title": "Customer Success Manager 2 - Mid Market",
-      "role_type": "Customer Success",
-      "url": "https://himalayas.app/companies/ottimate/jobs/customer-success-manager-2-mid-market",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$80K–$115K/yr",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2-4 years of Customer Success Manager experience, in an Accounting and/or FinTech SaaS co",
-      "tools": [
-        "Salesforce"
-      ],
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/ottimate/jobs/customer-success-manager-2-mid-market"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "US-Remote, Travel Required The Role As a Mid-Market Customer Success Manager (CSM) at Ottimate , you will be at the cross-functional intersection of our organization. In this role, you drive the success of our growth and expansion mandate, with a diligent eye towards net retention targets and overall client health. You are responsible for nurturing and growing relationships with our Mid-Market clients, driving revenue, and ensuring customer success through an integrative, holistic understanding of your clients’ needs. Responsibilities Relationship Management: Manage a portfolio of Mid-Market c"
     },
     {
       "id": "scorpion-account-manager",
@@ -2154,33 +2238,6 @@
         "years_unknown"
       ],
       "description_excerpt": "Ottimate Customer Success Manager growing retention and revenue for finance automation SaaS clients Customer Success Manager helping Ottimate’s finance automation SaaS clients grow usage, retention, and revenue. Managing Mid-Market accounts, business reviews, renewals, and expansion opportunities."
-    },
-    {
-      "id": "statusphere-customer-success-manager",
-      "company": "Statusphere",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://statusphere.breezy.hr/p/a230fccd3d1f-customer-success-manager",
-      "ats": "breezy",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/joinstatus/jobs/customer-success-manager-united-states-remote-2/"
-      },
-      "flags": [
-        "years_unknown"
-      ],
-      "description_excerpt": "Customer Success Manager driving retention and growth for Statusphere’s influencer-marketing platform Customer Success Manager owning enterprise brand accounts for Statusphere’s influencer-marketing technology platform. Driving onboarding, campaign insights, retention, expansion, and client advocacy."
     },
     {
       "id": "pursuit-customer-onboarding-and-enablement-specialist",
@@ -2610,33 +2667,6 @@
       "description_excerpt": ""
     },
     {
-      "id": "evolv-technologies-customer-success-manager-central",
-      "company": "Evolv Technologies",
-      "title": "Customer Success Manager, Central",
-      "role_type": "Customer Success",
-      "url": "https://apply.workable.com/j/3C49BB44B6",
-      "ats": "workable",
-      "location": "Chicago, Illinois, United States",
-      "work_mode": "Remote",
-      "pay": "$79,000- $129,000",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Workable"
-      ],
-      "board_links": {},
-      "flags": [
-        "years_unknown",
-        "state_limited_check",
-        "carried_over"
-      ],
-      "description_excerpt": "The Elevator Pitch If you are an excellent relationship builder, passionate about the customer experience, and inspired to help make the world a safer place, then this is the role for you! Customer success is vital to Evolv’s long-term mission and profitability. Our customers must experience clear, measurable value from their Evolv systems, not only at deployment, but throughout their lifecycle. As a Customer Success Manager (CSM), you will build strong relationships with your portfolio of customers and ensure they onboard successfully, adopt consistently, operate confidently and realize meani"
-    },
-    {
       "id": "fieldwire-renewal-specialist",
       "company": "Fieldwire",
       "title": "Renewal Specialist",
@@ -2732,9 +2762,9 @@
       "company": "Versaterm",
       "title": "Customer Success Manager",
       "role_type": "Customer Success",
-      "url": "https://job-boards.greenhouse.io/versaterm/jobs/5500099008",
+      "url": "https://job-boards.greenhouse.io/versaterm/jobs/5500097008",
       "ats": "greenhouse",
-      "location": "Ottawa, Ontario, Canada; Arizona (Mesa), Canada (Remote), Ontario (Ottawa), U.S. (Remote)",
+      "location": "Mesa, Arizona, United States; Arizona (Mesa), Canada (Remote), Ontario (Ottawa), U.S. (Remote)",
       "work_mode": "Remote",
       "pay": "$85,000",
       "experience": "3+ years",
@@ -2818,6 +2848,33 @@
       },
       "flags": [],
       "description_excerpt": "About Valdera Every physical product you touch starts with raw materials & chemicals that someone has to find, qualify, and buy. The soap you wash your hands with, the laptop you’re looking at right now, and even the concrete sidewalk under your feet. That’s a $6T industry. Most of it still runs on spreadsheets, phone calls, and trade shows. Valdera is the leading AI platform for chemicals and raw materials. Our agents help procurement teams find savings, reduce supply risk, and source from qualified suppliers. We also help suppliers find and win the right customers. We work with some of the l"
+    },
+    {
+      "id": "ae-perkins-client-success-specialist",
+      "company": "AE Perkins",
+      "title": "Client Success Specialist",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/42822CB862",
+      "ats": "workable",
+      "location": "Dallas, Texas, United States",
+      "work_mode": "Remote",
+      "pay": "$55,000.00",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3+ years of account management experience preferred, with a demonstrated focus on onboar",
+      "tools": [
+        "Excel"
+      ],
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "state_limited_check"
+      ],
+      "description_excerpt": "Candidate Authenticity Statement We recognize that AI tools are increasingly used in professional settings. However, during our assessment and interview process, we ask candidates to complete all responses independently, without the use of AI-generated assistance. This ensures we can accurately assess your individual skills, communication style, and problem-solving approach. Submissions or responses that appear AI-generated may be considered misaligned with our evaluation standards. Remote-First with In-Person Training: This position is remote following successful completion of onboarding. New"
     },
     {
       "id": "dropbox-customer-success-business-operations-manager",
@@ -3591,6 +3648,31 @@
       "board_links": {},
       "flags": [],
       "description_excerpt": "BUILD A SAFER WORLD. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Deployment Strategist team at TRM Labs is dedicated to ensuring government and regulatory customers achieve their desired outcomes with TRM's blockchain intelligence platform. As a Customer Success Manager on the Deploymen"
+    },
+    {
+      "id": "ae-perkins-email-marketing-specialist",
+      "company": "AE Perkins",
+      "title": "Email Marketing Specialist",
+      "role_type": "Lifecycle / Email",
+      "url": "https://apply.workable.com/j/B90C0B3AD6",
+      "ats": "workable",
+      "location": "Dallas, Texas, United States",
+      "work_mode": "Remote",
+      "pay": "$55,000.00 - $65,000.00",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3-5 years of experience in email marketing or content writing preferred",
+      "tools": [],
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "state_limited_check"
+      ],
+      "description_excerpt": "Candidate Authenticity Statement We recognize that AI tools are increasingly used in professional settings. However, during our assessment and interview process, we ask candidates to complete all responses independently, without the use of AI-generated assistance. This ensures we can accurately assess your individual skills, communication style, and problem-solving approach. Submissions or responses that appear AI-generated may be considered misaligned with our evaluation standards. Remote-First with In-Person Training: This position is remote following successful completion of onboarding. New"
     },
     {
       "id": "samsara-customer-success-account-manager-digital",
@@ -4393,6 +4475,89 @@
       "description_excerpt": "Join Vetcove and help modernize the future of veterinary software and the pet parent healthcare experience. Our suite of platforms features a market-leading procurement marketplace, an ultra-modern home delivery ecommerce experience, and a next-generation practice management system. More than 25,000 hospitals across all 50 states rely on Vetcove daily, supporting tens of thousands of veterinarians who care for tens of millions of pets each year. We are modernizing the 50 billion dollar plus animal health industry by giving veterinary organizations the tools to focus more on patient care. Backe"
     },
     {
+      "id": "chirohd-onboarding-specialist",
+      "company": "ChiroHD",
+      "title": "Onboarding Specialist",
+      "role_type": "Customer Success",
+      "url": "https://chirohd.breezy.hr/p/0197388fea46-onboarding-specialist",
+      "ats": "breezy",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Breezy",
+        "Remote Rocketship"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/chirohd/jobs/onboarding-specialist-united-states-remote/"
+      },
+      "flags": [],
+      "description_excerpt": "Onboarding Specialist helping chiropractic practices adopt ChiroHD’s cloud-based practice management platform Onboarding Specialist guiding chiropractic practices through self-led setup, training, and go-live. Supporting adoption of ChiroHD’s cloud-based practice management platform."
+    },
+    {
+      "id": "cognizo-customer-success-manager",
+      "company": "Cognizo",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://cognizo.breezy.hr/p/ff3ec9da51ce-customer-success-manager",
+      "ats": "breezy",
+      "location": "Indianapolis, IN",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Breezy",
+        "Remote Rocketship"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/cognizo-ai/jobs/customer-success-manager-united-states-remote/"
+      },
+      "flags": [
+        "years_unknown",
+        "state_limited_check"
+      ],
+      "description_excerpt": "Customer Success Manager helping Cognizo clients improve AI-generated brand visibility and growth Customer Success Manager owning client relationships, onboarding, renewals, and growth for Cognizo’s AI-generated brand visibility platform. Translating visibility data into marketing recommendations and customer outcomes."
+    },
+    {
+      "id": "machinio-saas-onboarding-coordinator",
+      "company": "Machinio",
+      "title": "SaaS Onboarding Coordinator, North America",
+      "role_type": "Customer Success",
+      "url": "https://machinio.breezy.hr/p/ca4bfd5f77d9-saas-onboarding-coordinator-north-america",
+      "ats": "breezy",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$62,000 – $65,000 / year",
+      "experience": "Early career",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Breezy",
+        "Remote Rocketship",
+        "Remote OK"
+      ],
+      "board_links": {
+        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/machinio/jobs/saas-onboarding-coordinator-united-states-remote/",
+        "Remote OK": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622"
+      },
+      "flags": [],
+      "description_excerpt": "(This role is for candidates based in Central or Eastern Timezones, please only apply if you reside in one of these time zones). The Position The Onboarding Coordinator role at Machinio plays a key part in the growth of Machinio System , our fastest-growing product and all-in-one software solution that powers websites and CRMs for dealers and service providers. In this role, you will manage the onboarding process for newly acquired clients, helping them get their websites and CRMs up and running through project coordination, website design, data migration, system setup, and client training. Yo"
+    },
+    {
       "id": "okx-vip-relationship-manager-taiwan",
       "company": "OKX",
       "title": "VIP Relationship Manager (Taiwan)",
@@ -4449,33 +4614,6 @@
         "board_link_only"
       ],
       "description_excerpt": "Remote | Starts fractional (part-time), can become full-time | Paid per brand CULTLIKE is an email and retention agency for beauty DTC brands. We are growing fast. We work in pods: one Account Manager owns a set of brands, supported by our designer, copywriter and Klaviyo technician. We are looking for an Account Manager to own our new beauty brands. What you will own • Client relationships end to end: Slack, weekly updates, monthly calls • Email & Retention strategy: campaign calendars, flows, segmentation, testing • Briefs to our copywriter and designer, and approval of every asset • Final Q"
-    },
-    {
-      "id": "machinio-saas-onboarding-coordinator",
-      "company": "Machinio",
-      "title": "SaaS Onboarding Coordinator",
-      "role_type": "Customer Success",
-      "url": "https://machinio.breezy.hr/p/ca4bfd5f77d9-saas-onboarding-coordinator-north-america",
-      "ats": "breezy",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$62,000 - $65,000 per year",
-      "experience": "Early career",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship",
-        "Remote OK"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/machinio/jobs/saas-onboarding-coordinator-united-states-remote/",
-        "Remote OK": "https://remoteOK.com/remote-jobs/remote-saas-onboarding-coordinator-north-america-machinio-1138622"
-      },
-      "flags": [],
-      "description_excerpt": "(This role is for candidates based in Central or Eastern Timezones, please only apply if you reside in one of these time zones). The Position The Onboarding Coordinator role at Machinio plays a key part in the growth of Machinio System , our fastest-growing product and all-in-one software solution that powers websites and CRMs for dealers and service providers. In this role, you will manage the onboarding process for newly acquired clients, helping them get their websites and CRMs up and running through project coordination, website design, data migration, system setup, and client training. Yo"
     },
     {
       "id": "sanford-health-customer-success-strategist",
@@ -5238,33 +5376,6 @@
       "description_excerpt": "Customer Success Specialist managing orders and customer accounts for industrial parts manufacturer Customer Success Specialist managing high-volume orders, cases, and account risks for an industrial parts manufacturer. Coordinating customer support with Sales, Operations, Quality, and Engineering."
     },
     {
-      "id": "cognizo-customer-success-manager",
-      "company": "Cognizo",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://cognizo.breezy.hr/p/ff3ec9da51ce-customer-success-manager",
-      "ats": "breezy",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/cognizo-ai/jobs/customer-success-manager-united-states-remote/"
-      },
-      "flags": [
-        "years_unknown"
-      ],
-      "description_excerpt": "Customer Success Manager helping Cognizo clients improve AI-generated brand visibility and growth Customer Success Manager owning client relationships, onboarding, renewals, and growth for Cognizo’s AI-generated brand visibility platform. Translating visibility data into marketing recommendations and customer outcomes."
-    },
-    {
       "id": "exactcare-onboarding-coordinator",
       "company": "ExactCare",
       "title": "Onboarding Coordinator",
@@ -5550,6 +5661,33 @@
       "description_excerpt": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable , part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants thrive. Our world-class technology empowers restaurants to focus on what matters most – their team, their guests, and their bottom line – while enabling diners to discover and book the perfect restaurant for every occasion. Every employee at OpenTable has a tangible impact on what we do and how we do it. You’ll also be part of a global team and its portfolio of metasearch brands. Hospitality is "
     },
     {
+      "id": "busright-customer-success-manager",
+      "company": "BusRight",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://apply.workable.com/j/2BF80B7E27",
+      "ats": "workable",
+      "location": "Los Angeles, California, United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3 to 5 years of experience as a Customer Success Manager at a SaaS company, managing your ow",
+      "tools": [
+        "Salesforce"
+      ],
+      "posted": "2026-11-25",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "state_limited_check"
+      ],
+      "description_excerpt": "About the Role BusRight builds routing and transportation software that helps school districts get students to school and home safely. As a Customer Success Manager, you’ll own a book of districts and be responsible for one thing above all: making sure every one of them gets real, measurable results from BusRight and wants to keep working with us year after year. You’ll be the person each district trusts most at BusRight. You’ll learn their goals, build a success plan with them, track progress against it, and show them the return they’re getting. When a district starts to struggle, you’ll see "
+    },
+    {
       "id": "samsara-customer-success-manager-scale",
       "company": "Samsara",
       "title": "Customer Success Manager, Scale",
@@ -5818,6 +5956,37 @@
       "description_excerpt": "Onboarding Specialists guide new customers through setup, launch, and early adoption, helping them reach their first meaningful result and transition smoothly to their long-term account team. This role combines hands-on setup guidance and training with a consultative approach: understanding what each business wants to achieve and tailoring onboarding to get them there. Success requires strong communication, organization, and problem-solving skills, along with a genuine commitment to customer outcomes. Reports To: Manager, Customer Onboarding Location: US - Remote Type: Full-Time Compensation: "
     },
     {
+      "id": "disco-lifecycle-marketing-manager-onboarding-and-retention",
+      "company": "DISCO",
+      "title": "Lifecycle Marketing Manager (Onboarding & Retention)",
+      "role_type": "Lifecycle / Email",
+      "url": "https://apply.workable.com/j/1922C27C4B",
+      "ats": "workable",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3+ years of experience running lifecycle programs for existing users of a subscription o",
+      "tools": [
+        "HubSpot",
+        "Intercom",
+        "Braze",
+        "Segment",
+        "Mixpanel"
+      ],
+      "posted": "2026-11-24",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "state_limited_check"
+      ],
+      "description_excerpt": "What is DISCO? DISCO is the industry standard for managing, organizing and sharing music and other media. We make music and media workflow fast, intuitive and simple, directly connecting people and their work to save time. Today we count UMG, Sony, Warner Music, Netflix, Amazon among our customers, and over 250,000 people interact with DISCO each month. Our customers are super passionate about our product. Location Remote, USA only The Role We're hiring a Lifecycle Marketing Manager to turn DISCO trial users into satisfied, long-term customers. You'll own every message someone gets from us, fr"
+    },
+    {
       "id": "thread-onboarding-specialist-customer-enablement",
       "company": "Thread",
       "title": "Onboarding Specialist – Customer Enablement",
@@ -5874,36 +6043,32 @@
       "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Hewlett Packard Enterprise Jobs Territory Account Manager - SLED Hewlett Packard Enterprise Territory Account Manager - SLED Posted 12 Days Ago Be an Early Applicant Hiring Remotely in Arizona, USA Remote 231K-543K Annually Expert/Leader Artificial Intelligence • Cloud • Information Technology • Consulting The Role Leads and grows state, local government, and higher education accounts across Arizona by selling HPE Networking solutions. Develops account plans, builds executive relationships, manages complex sales opportunities and "
     },
     {
-      "id": "disco-lifecycle-marketing-manager-onboarding-and-retention",
-      "company": "DISCO",
-      "title": "Lifecycle Marketing Manager (Onboarding & Retention)",
+      "id": "hustler-marketing-copywriter-ecommerce-email-marketing-agency",
+      "company": "Hustler Marketing",
+      "title": "Copywriter - eCommerce Email Marketing Agency",
       "role_type": "Lifecycle / Email",
-      "url": "https://apply.workable.com/j/1922C27C4B",
+      "url": "https://apply.workable.com/j/A6B288517A",
       "ats": "workable",
-      "location": "United States",
+      "location": "Knoxville, Tennessee, United States",
       "work_mode": "Remote",
       "pay": "Not listed",
-      "experience": "3+ years",
-      "years_asked": 3,
-      "years_phrase": "3+ years of experience running lifecycle programs for existing users of a subscription o",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
       "tools": [
-        "HubSpot",
-        "Intercom",
-        "Braze",
-        "Segment",
-        "Mixpanel"
+        "Asana",
+        "Klaviyo"
       ],
-      "posted": "2026-11-24",
+      "posted": "2026-11-23",
       "first_seen": "2026-12-06",
       "found_on": [
         "Workable"
       ],
       "board_links": {},
       "flags": [
-        "state_limited_check",
-        "carried_over"
+        "state_limited_check"
       ],
-      "description_excerpt": "What is DISCO? DISCO is the industry standard for managing, organizing and sharing music and other media. We make music and media workflow fast, intuitive and simple, directly connecting people and their work to save time. Today we count UMG, Sony, Warner Music, Netflix, Amazon among our customers, and over 250,000 people interact with DISCO each month. Our customers are super passionate about our product. Location Remote, USA only The Role We're hiring a Lifecycle Marketing Manager to turn DISCO trial users into satisfied, long-term customers. You'll own every message someone gets from us, fr"
+      "description_excerpt": "The main purpose of the Copywriter is to work on copy-related tasks for your assigned clients and stores as part of the Service Department, with the responsibility to create quality, effective, well-written, error-free, and impactful email marketing campaigns that convert and drive sales for our clients. As our Copywriter, this will include writing the copy for a variety of clients’ marketing campaigns in a way that reflects their message, brand, and tone of voice, while also coming up with innovative and catchy copy ideas for clients’ marketing campaigns, and ensuring that your copywriting wo"
     },
     {
       "id": "work-truck-solutions-email-marketing-specialist",
@@ -6070,35 +6235,6 @@
         "board_link_only"
       ],
       "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Rubrik Jobs Customer Resilience Manager - Customer Success (Remote) Rubrik Customer Resilience Manager - Customer Success (Remote) Posted 13 Days Ago Hiring Remotely in US Remote 149K-222K Annually Senior level Artificial Intelligence • Big Data • Cloud • Information Technology • Software • Cybersecurity • Data Privacy Rubrik is on a mission to secure and accelerate the world's AI transformation. The Role Owns the post-sales lifecycle for enterprise customers, serving as their advocate and primary Rubrik contact. Responsibilities "
-    },
-    {
-      "id": "hustler-marketing-copywriter-ecommerce-email-marketing-agency",
-      "company": "Hustler Marketing",
-      "title": "Copywriter - eCommerce Email Marketing Agency",
-      "role_type": "Lifecycle / Email",
-      "url": "https://apply.workable.com/j/A6B288517A",
-      "ats": "workable",
-      "location": "Knoxville, Tennessee, United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [
-        "Asana",
-        "Klaviyo"
-      ],
-      "posted": "2026-11-23",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Workable"
-      ],
-      "board_links": {},
-      "flags": [
-        "state_limited_check",
-        "carried_over"
-      ],
-      "description_excerpt": "The main purpose of the Copywriter is to work on copy-related tasks for your assigned clients and stores as part of the Service Department, with the responsibility to create quality, effective, well-written, error-free, and impactful email marketing campaigns that convert and drive sales for our clients. As our Copywriter, this will include writing the copy for a variety of clients’ marketing campaigns in a way that reflects their message, brand, and tone of voice, while also coming up with innovative and catchy copy ideas for clients’ marketing campaigns, and ensuring that your copywriting wo"
     },
     {
       "id": "keeper-security-customer-success-manager",
@@ -6475,31 +6611,6 @@
       },
       "flags": [],
       "description_excerpt": "CUSTOMER ONBOARDING MANAGER Location: Remote, United States Experience: 3–5 years ABOUT TESSERA LABS Tessera Labs is redefining how enterprises modernize their most complex systems. Backed by Foundation Capital and built by leaders in AI (Artificial Intelligence) and enterprise transformation, Tessera delivers governed, multi-agent AI built specifically for ERP (Enterprise Resource Planning) modernization. Tessera compresses ERP modernization from years to weeks. ABOUT THE ROLE The Customer Onboarding Manager owns every new customer's path from the first handoff by our GTM (Go-To-Market) team "
-    },
-    {
-      "id": "chirohd-onboarding-specialist",
-      "company": "ChiroHD",
-      "title": "Onboarding Specialist",
-      "role_type": "Customer Success",
-      "url": "https://chirohd.breezy.hr/p/0197388fea46-onboarding-specialist",
-      "ats": "breezy",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-20",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/chirohd/jobs/onboarding-specialist-united-states-remote/"
-      },
-      "flags": [],
-      "description_excerpt": "Onboarding Specialist helping chiropractic practices adopt ChiroHD’s cloud-based practice management platform Onboarding Specialist guiding chiropractic practices through self-led setup, training, and go-live. Supporting adoption of ChiroHD’s cloud-based practice management platform."
     },
     {
       "id": "lytx-client-onboarding-manager-ii",
@@ -8092,6 +8203,32 @@
       "description_excerpt": "WHY SOCURE? Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day. We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity "
     },
     {
+      "id": "hustler-marketing-amazon-account-manager-hustler-marketing",
+      "company": "Hustler Marketing",
+      "title": "Amazon Account Manager - Hustler Marketing",
+      "role_type": "Account Manager",
+      "url": "https://apply.workable.com/j/99C1EE2662",
+      "ats": "workable",
+      "location": "Belgrade, Vojvodina, Serbia",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-11-09",
+      "first_seen": "2026-12-06",
+      "found_on": [
+        "Workable"
+      ],
+      "board_links": {},
+      "flags": [
+        "years_unknown",
+        "region_unclear"
+      ],
+      "description_excerpt": "The Amazon Account Manager runs day-to-day operations of Seller Central and Vendor Central accounts for Hustler Marketing's clients, manages Amazon PPC advertising, and owns the client relationship. The goal is simple: help each client sell more, profitably, on Amazon. You will work across multiple brands and marketplaces, mainly the UK, EU, and US, as well as Canada, Mexico, Australia, and Japan. You will analyze sales, inventory, and advertising data, find what is limiting growth, recommend what to do, and make it happen. You will also be the client’s main point of contact. Amazon changes co"
+    },
+    {
       "id": "overflow-renewals-specialist",
       "company": "Overflow",
       "title": "Renewals Specialist",
@@ -8117,33 +8254,6 @@
       },
       "flags": [],
       "description_excerpt": "Renewals Specialist retaining church and nonprofit partners for fintech SaaS platform Overflow Renewals Specialist managing retention, collections, and partner health for Overflow, a fintech SaaS platform serving churches and nonprofits. Running HubSpot renewal workflows and identifying churn and upsell opportunities."
-    },
-    {
-      "id": "hustler-marketing-amazon-account-manager-hustler-marketing",
-      "company": "Hustler Marketing",
-      "title": "Amazon Account Manager - Hustler Marketing",
-      "role_type": "Account Manager",
-      "url": "https://apply.workable.com/j/99C1EE2662",
-      "ats": "workable",
-      "location": "Belgrade, Vojvodina, Serbia",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-09",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Workable"
-      ],
-      "board_links": {},
-      "flags": [
-        "years_unknown",
-        "region_unclear",
-        "carried_over"
-      ],
-      "description_excerpt": "The Amazon Account Manager runs day-to-day operations of Seller Central and Vendor Central accounts for Hustler Marketing's clients, manages Amazon PPC advertising, and owns the client relationship. The goal is simple: help each client sell more, profitably, on Amazon. You will work across multiple brands and marketplaces, mainly the UK, EU, and US, as well as Canada, Mexico, Australia, and Japan. You will analyze sales, inventory, and advertising data, find what is limiting growth, recommend what to do, and make it happen. You will also be the client’s main point of contact. Amazon changes co"
     },
     {
       "id": "human-interest-partner-account-manager-new-york-city",
@@ -8301,114 +8411,6 @@
         "work_mode_unclear"
       ],
       "description_excerpt": "We’re looking for an Onboarding Manager / Product Specialist to join Sequence https://www.sequencehq.com/ (now Intuit) and become the beating heart of our customer's product and implementation journey. Working closely with our Product, GTM and Engineering teams, you'll help us build and scale our customer onboarding playbook, with all the thrill and pace of building from scratch, and the resources to grow quickly to become a category leading revenue automation platform, now with the backing of Intuit. You’ll help Sequence scale, be responsible for developing and executing global strategies for"
-    },
-    {
-      "id": "superhuman-lifecycle-marketing-specialist-portfolio-growth",
-      "company": "Superhuman",
-      "title": "Lifecycle Marketing Specialist, Portfolio Growth",
-      "role_type": "Lifecycle / Email",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/f1b3c85a-add3-4b61-a8e1-8f73a3dee097",
-      "ats": "ashby",
-      "location": "Remote - United States",
-      "work_mode": "Remote",
-      "pay": "$85K – $130K • Offers Equity • Multiple Ranges",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2+ years of experience with lifecycle, CRM, or growth marketing, bonus if in a product-l",
-      "tools": [
-        "HubSpot",
-        "Iterable"
-      ],
-      "posted": "2026-11-06",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Ashby",
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/superhuman-3/jobs/lifecycle-marketing-specialist-portfolio-growth-united-states-remote/"
-      },
-      "flags": [],
-      "description_excerpt": "Superhuman offers a dynamic hybrid model, and candidates in this role can be based remotely. You may be expected to travel to meet in person during your team’s scheduled collaboration weeks. Managers will determine in-person time according to business needs. This hybrid approach helps foster trust, innovation, and a strong team culture, with the flexibility of working from home, whenever you need focus time. ABOUT SUPERHUMAN Superhuman is an AI productivity suite that makes AI work for everyone. Over 40 million people rely on it daily to get work done. A recognized leader in productivity tools"
-    },
-    {
-      "id": "comptia-lifecycle-marketing-manager",
-      "company": "CompTIA",
-      "title": "Lifecycle Marketing Manager",
-      "role_type": "Lifecycle / Email",
-      "url": "https://jobs.dayforcehcm.com/comptiainc/candidateportal/jobs/2053",
-      "ats": "employer_site",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$84,000 - $97,000 per year",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-06",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/comptia-org/jobs/lifecycle-marketing-manager-united-states-remote/"
-      },
-      "flags": [
-        "years_unknown"
-      ],
-      "description_excerpt": "Lifecycle Marketing Manager driving customer journeys for CompTIA’s IT industry advocacy and certification organization Lifecycle Marketing Manager building automated customer journeys, personalization, and email programs for CompTIA’s IT certification and technology ecosystem. Optimizing engagement, conversion, retention, and revenue across consumer markets."
-    },
-    {
-      "id": "talkshoplive-performance-marketing-and-crm-manager",
-      "company": "TalkShopLive®",
-      "title": "Performance Marketing & CRM Manager",
-      "role_type": "Lifecycle / Email",
-      "url": "https://talkshoplive.bamboohr.com/careers/29",
-      "ats": "employer_site",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-06",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/talkshoplive-live/jobs/performance-marketing-crm-manager-united-states-remote/"
-      },
-      "flags": [
-        "years_unknown"
-      ],
-      "description_excerpt": "TalkShopLive Performance Marketing & CRM Manager growing celebrity-commerce Marketplace sales Performance Marketing & CRM Manager growing TalkShopLive’s celebrity-commerce Marketplace. Driving paid acquisition, CRM revenue, and repeat purchases across exclusive books, music, merchandise, and collectibles."
-    },
-    {
-      "id": "efeso-management-consultants-email-marketing-coordinator",
-      "company": "EFESO Management Consultants",
-      "title": "Email Marketing Coordinator",
-      "role_type": "Lifecycle / Email",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4643610",
-      "ats": "employer_site",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$30 - $45 per hour",
-      "experience": "Early career",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-11-06",
-      "first_seen": "2026-12-06",
-      "found_on": [
-        "Remote Rocketship"
-      ],
-      "board_links": {
-        "Remote Rocketship": "https://www.remoterocketship.com/publicjobs/company/efeso-management-consultants/jobs/email-marketing-coordinator-united-states-remote/"
-      },
-      "flags": [],
-      "description_excerpt": "Email Marketing Coordinator running Zoho campaigns for global operations consultancy EFESO Email Marketing Coordinator running Zoho email campaigns for EFESO, a global operations strategy consultancy. Managing automations, segmentation, lead generation, and performance reporting."
     }
   ]
 }

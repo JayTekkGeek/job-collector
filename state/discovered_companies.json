@@ -810,7 +810,7 @@
     "token": "toggl",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "ashby:trm-labs": {
     "name": "TRM Labs",
@@ -888,7 +888,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "ashby:whop": {
     "name": "Whop",
@@ -903,7 +903,7 @@
     "token": "withcherry",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "ashby:withclutch": {
     "name": "Clutch",
@@ -1570,7 +1570,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
