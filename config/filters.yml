@@ -1,0 +1,430 @@
+# ---------------------------------------------------------------------------
+# Filters: which roles make it into feed/candidates.json.
+#
+# Edit the lists below and save; the next run uses them. No code changes needed.
+# All matching ignores upper/lower case. A phrase matches whole words, so
+# "lead" matches "Team Lead" but not "Leadership".
+#
+# The collector filters LOOSELY: if a rule can't be checked from the listing,
+# the role is kept and flagged so the daily scan can decide.
+# ---------------------------------------------------------------------------
+
+# 1. ROLE TYPE -- a title must contain one of these phrases to be kept.
+#    The first group that matches becomes the role's "role_type".
+role_types:
+  Customer Success:
+    - customer success
+    - client success
+    - csm
+    - customer onboarding
+    - onboarding specialist
+    - onboarding manager
+    - onboarding coordinator
+    - onboarding consultant
+    - implementation specialist
+    - implementation coordinator
+    - implementation consultant
+    - implementation manager
+    - customer adoption
+    - adoption specialist
+    - adoption manager
+    - renewals
+    - renewal specialist
+    - renewal manager
+    - scaled cs
+    - digital cs
+    - customer experience manager
+    - customer engagement manager
+    - client engagement manager
+    - customer outcomes
+  Account Manager:
+    - account manager
+    - account management
+    - account coordinator
+    - account specialist
+    - client manager
+    - client account manager
+    - expansion manager
+    - expansion specialist
+    - relationship manager
+  Lifecycle / Email:
+    - lifecycle
+    - crm marketing
+    - crm manager
+    - crm specialist
+    - crm marketing manager
+    - retention marketing
+    - retention manager
+    - retention specialist
+    - email marketing
+    - email specialist
+    - marketing automation specialist
+    - marketing automation manager
+
+# Titles containing any of these are dropped even if they matched above.
+exclude_titles:
+  - support specialist
+  - support engineer
+  - support representative
+  - support agent
+  - technical support
+  - customer support
+  - help desk
+  - sdr
+  - bdr
+  - sales development
+  - business development
+  - account executive
+  - ae
+  - inside sales
+  - designer
+  - engineer
+  - engineering
+  - developer
+  - solutions consultant
+  - sales consultant
+  - pre-sales
+  - presales
+  - technical account manager
+  - key account manager
+  - national account
+  - global account
+  - major account
+  - recruiter
+  - intern
+  - internship
+  - nurse
+  - pharmacy
+  - insurance agent
+  - loan officer
+  - mortgage
+  - bank teller
+  - banker
+  - wealth
+  - financial advisor
+  - property manager
+  - leasing
+  - store manager
+  - retail associate
+  - warehouse
+  - driver
+  - call center
+  - german
+  - french
+  - spanish speaking
+  - japanese
+  - dutch
+  - italian
+  - portuguese
+  - mandarin
+
+# 2. LEVEL
+# Titles with any of these words are dropped.
+exclude_levels:
+  - senior
+  - sr
+  - lead
+  - principal
+  - staff
+  - enterprise
+  - strategic
+  - director
+  - head
+  - vp
+  - vice president
+  - chief
+  - executive
+  - iii
+  - iv
+  - team lead
+  - supervisor
+  - architect
+
+# Titles with these words count as early-career.
+early_levels:
+  - associate
+  - junior
+  - jr
+  - entry
+  - entry level
+  - specialist
+  - coordinator
+  - representative
+  - rep
+  - i
+  - ii
+  - 1
+  - 2
+  - analyst
+
+# Most years of experience a posting may ask for. "4+ years" is dropped.
+max_years: 3
+
+# A "Manager" title (e.g. "Customer Success Manager") is kept only when the
+# posting asks for max_years or fewer. If no years are mentioned it is kept
+# and flagged "years_unknown".
+manager_words:
+  - manager
+
+# 3. LOCATION
+# Remote roles must be open to the US (US + Canada is fine).
+# Remote roles limited to these regions only are dropped:
+non_us_regions:
+  - europe
+  - emea
+  - eu
+  - uk
+  - united kingdom
+  - england
+  - ireland
+  - germany
+  - france
+  - spain
+  - portugal
+  - italy
+  - netherlands
+  - poland
+  - romania
+  - sweden
+  - denmark
+  - norway
+  - finland
+  - switzerland
+  - austria
+  - belgium
+  - czech
+  - greece
+  - turkey
+  - israel
+  - india
+  - pakistan
+  - philippines
+  - indonesia
+  - vietnam
+  - thailand
+  - malaysia
+  - singapore
+  - japan
+  - korea
+  - china
+  - hong kong
+  - taiwan
+  - australia
+  - new zealand
+  - apac
+  - asia
+  - latam
+  - latin america
+  - south america
+  - mexico
+  - brazil
+  - argentina
+  - colombia
+  - chile
+  - peru
+  - costa rica
+  - africa
+  - nigeria
+  - kenya
+  - south africa
+  - egypt
+  - middle east
+  - uae
+  - dubai
+  - saudi
+  - canada only
+  - ontario
+  - toronto
+  - mississauga
+  - ottawa
+  - vancouver
+  - british columbia
+  - montreal
+  - quebec
+  - alberta
+  - calgary
+  - edmonton
+  - winnipeg
+  - halifax
+  - berlin
+  - madrid
+  - barcelona
+  - lisbon
+  - amsterdam
+  - sydney
+  - melbourne
+  - bangalore
+  - bengaluru
+  - manila
+  - sao paulo
+  - buenos aires
+  - bogota
+  - mexico city
+  - tel aviv
+
+# Words that mean "open to the US".
+us_words:
+  - us
+  - usa
+  - u.s.
+  - united states
+  - americas
+  - north america
+  - us & canada
+  - anywhere
+  - worldwide
+  - global
+
+# Hybrid roles are kept only when the location mentions one of these places.
+hybrid_ok_places:
+  - new york
+  - nyc
+  - manhattan
+  - brooklyn
+  - queens
+  - long island city
+  - westchester
+  - white plains
+  - yonkers
+  - new rochelle
+  - stamford
+  - greenwich
+  - jersey city
+  - hoboken
+  - newark
+  - morristown
+  - parsippany
+  - paramus
+  - hackensack
+  - montclair
+  - secaucus
+  - fort lee
+  - weehawken
+  - florham park
+  - short hills
+  - livingston
+  - summit
+  - berkeley heights
+  - mahwah
+  - northern new jersey
+  - north jersey
+
+# 4. DATE
+max_age_days: 30          # drop listings posted longer ago than this
+feed_window_days: 7       # feed shows roles first seen in the last N days
+feed_max_roles: 300
+
+# 5. COMPANY
+# Staffing agencies: dropped.
+staffing_agencies:
+  - robert half
+  - insight global
+  - teksystems
+  - randstad
+  - adecco
+  - kforce
+  - aerotek
+  - apex systems
+  - manpower
+  - manpowergroup
+  - kelly services
+  - kelly
+  - hays
+  - michael page
+  - page personnel
+  - motion recruitment
+  - beacon hill
+  - collabera
+  - cybercoders
+  - jobot
+  - hirequest
+  - creative circle
+  - vaco
+  - aquent
+  - 24 seven
+  - the judge group
+  - judge group
+  - akkodis
+  - modis
+  - experis
+  - talentify
+  - lhh
+  - korn ferry
+  - addison group
+  - mondo
+  - procom
+  - hire velocity
+  - crossover
+  - toptal
+  - braintrust
+  - turing
+  - mercor
+  - micro1
+  - outlier
+  - dataannotation
+  - alignerr
+  - lemon.io
+
+# Postings that hide the employer ("our client", "confidential") are dropped.
+# (checked in the title and the first ~800 characters of the description)
+unnamed_client_phrases:
+  - on behalf of our client
+  - our client is a
+  - our client is an
+  - our client, a
+  - our client, an
+  - confidential client
+  - client of ours
+  - stealth client
+  - recruiting for a
+unnamed_company_names:
+  - confidential
+  - confidential company
+  - stealth
+  - stealth startup
+  - stealth company
+  - undisclosed
+  - hiring company
+  - private company
+  - anonymous
+  - n/a
+
+# Tools to pick out of descriptions for the tracker's "tools" field.
+tools:
+  - Salesforce
+  - HubSpot
+  - Gainsight
+  - ChurnZero
+  - Totango
+  - Vitally
+  - Planhat
+  - Catalyst
+  - Zendesk
+  - Intercom
+  - Freshdesk
+  - Front
+  - Jira
+  - Asana
+  - Notion
+  - Slack
+  - Looker
+  - Tableau
+  - SQL
+  - Excel
+  - Google Sheets
+  - Braze
+  - Iterable
+  - Klaviyo
+  - Customer.io
+  - Marketo
+  - Pardot
+  - Mailchimp
+  - Attentive
+  - Segment
+  - Amplitude
+  - Mixpanel
+  - Pendo
+  - Outreach
+  - Salesloft
+  - Gong
+  - Zoom

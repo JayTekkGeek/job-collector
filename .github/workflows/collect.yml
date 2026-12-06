@@ -1,0 +1,61 @@
+name: collect
+
+on:
+  schedule:
+    # GitHub cron is UTC: 10:30 UTC = 5:30 AM ET in winter, 6:30 AM ET in summer.
+    - cron: "30 10 * * *"
+  workflow_dispatch: {}      # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Collect
+        id: collect
+        continue-on-error: true
+        run: python -m collector.run
+
+      - name: Commit feed and state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/ state/
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          MSG="${{ steps.collect.outputs.message }}"
+          [ -z "$MSG" ] && MSG="collect: run failed before writing a summary"
+          git commit -m "$MSG"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Mark the run failed if every source failed
+        if: steps.collect.outcome != 'success'
+        run: |
+          echo "The collector failed (every source failed, or it crashed). Yesterday's feed was kept."
+          exit 1

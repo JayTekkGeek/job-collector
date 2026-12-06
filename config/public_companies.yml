@@ -1,0 +1,108 @@
+# Publicly traded companies. A role at one of these gets the flag
+# "possibly_public" (it is still kept; the daily scan confirms).
+# Add a line "- name: Company Name" (and optional aliases/ticker) to grow it.
+# Names are matched case-insensitively after removing "Inc", "LLC" and similar.
+companies:
+  - {name: Adobe, ticker: ADBE}
+  - {name: Alphabet, ticker: GOOGL, aliases: [Google, YouTube]}
+  - {name: Amazon, ticker: AMZN, aliases: [Amazon Web Services, AWS, Audible, Twitch]}
+  - {name: Amplitude, ticker: AMPL}
+  - {name: AppFolio, ticker: APPF}
+  - {name: Appian, ticker: APPN}
+  - {name: Apple, ticker: AAPL}
+  - {name: Asana, ticker: ASAN}
+  - {name: Atlassian, ticker: TEAM}
+  - {name: Autodesk, ticker: ADSK}
+  - {name: Automatic Data Processing, ticker: ADP, aliases: [ADP]}
+  - {name: Bill Holdings, ticker: BILL, aliases: [BILL, Bill.com]}
+  - {name: BigCommerce, ticker: BIGC, aliases: [Commerce]}
+  - {name: Bigbear.ai, ticker: BBAI, aliases: [BigBear.ai]}
+  - {name: Blackbaud, ticker: BLKB}
+  - {name: BlackLine, ticker: BL}
+  - {name: Block, ticker: XYZ, aliases: [Square, Cash App, Afterpay, Tidal]}
+  - {name: Box, ticker: BOX}
+  - {name: Braze, ticker: BRZE}
+  - {name: C3.ai, ticker: AI}
+  - {name: Cisco, ticker: CSCO, aliases: [Webex]}
+  - {name: Cloudflare, ticker: NET}
+  - {name: Confluent, ticker: CFLT}
+  - {name: Coursera, ticker: COUR}
+  - {name: Coupang, ticker: CPNG}
+  - {name: CrowdStrike, ticker: CRWD}
+  - {name: Datadog, ticker: DDOG}
+  - {name: DigitalOcean, ticker: DOCN}
+  - {name: DocuSign, ticker: DOCU}
+  - {name: DoorDash, ticker: DASH}
+  - {name: Dropbox, ticker: DBX}
+  - {name: Duolingo, ticker: DUOL}
+  - {name: Dynatrace, ticker: DT}
+  - {name: Elastic, ticker: ESTC}
+  - {name: Etsy, ticker: ETSY}
+  - {name: Expensify, ticker: EXFY}
+  - {name: Fastly, ticker: FSLY}
+  - {name: Five9, ticker: FIVN}
+  - {name: Freshworks, ticker: FRSH}
+  - {name: GitLab, ticker: GTLB}
+  - {name: GoDaddy, ticker: GDDY}
+  - {name: HubSpot, ticker: HUBS}
+  - {name: IBM, ticker: IBM, aliases: [HashiCorp]}
+  - {name: Intuit, ticker: INTU, aliases: [Mailchimp, QuickBooks, TurboTax, Credit Karma]}
+  - {name: Klaviyo, ticker: KVYO}
+  - {name: Lightspeed Commerce, ticker: LSPD}
+  - {name: LivePerson, ticker: LPSN}
+  - {name: Lyft, ticker: LYFT}
+  - {name: Meta, ticker: META, aliases: [Meta Platforms, Facebook, Instagram, WhatsApp]}
+  - {name: Microsoft, ticker: MSFT, aliases: [LinkedIn, GitHub]}
+  - {name: monday.com, ticker: MNDY, aliases: [monday]}
+  - {name: MongoDB, ticker: MDB}
+  - {name: nCino, ticker: NCNO}
+  - {name: NerdWallet, ticker: NRDS}
+  - {name: Nutanix, ticker: NTNX}
+  - {name: Okta, ticker: OKTA}
+  - {name: Oracle, ticker: ORCL, aliases: [NetSuite]}
+  - {name: Palantir, ticker: PLTR}
+  - {name: Paychex, ticker: PAYX, aliases: [Paycor]}
+  - {name: Paycom, ticker: PAYC}
+  - {name: Paylocity, ticker: PCTY}
+  - {name: PayPal, ticker: PYPL, aliases: [Venmo]}
+  - {name: Pinterest, ticker: PINS}
+  - {name: Procore, ticker: PCOR}
+  - {name: PROS Holdings, ticker: PRO, aliases: [PROS]}
+  - {name: Q2 Holdings, ticker: QTWO, aliases: [Q2]}
+  - {name: Qualys, ticker: QLYS}
+  - {name: Rapid7, ticker: RPD}
+  - {name: Reddit, ticker: RDDT}
+  - {name: RingCentral, ticker: RNG}
+  - {name: Robinhood, ticker: HOOD}
+  - {name: Roblox, ticker: RBLX}
+  - {name: Roku, ticker: ROKU}
+  - {name: Rubrik, ticker: RBRK}
+  - {name: Salesforce, ticker: CRM, aliases: [Slack, Tableau, MuleSoft]}
+  - {name: Samsara, ticker: IOT}
+  - {name: SEMrush, ticker: SEMR, aliases: [Semrush]}
+  - {name: SentinelOne, ticker: S}
+  - {name: ServiceNow, ticker: NOW}
+  - {name: Shopify, ticker: SHOP}
+  - {name: Snap, ticker: SNAP, aliases: [Snapchat]}
+  - {name: Snowflake, ticker: SNOW}
+  - {name: SoundHound, ticker: SOUN}
+  - {name: Spotify, ticker: SPOT}
+  - {name: Sprinklr, ticker: CXM}
+  - {name: Sprout Social, ticker: SPT}
+  - {name: SPS Commerce, ticker: SPSC}
+  - {name: Toast, ticker: TOST}
+  - {name: Twilio, ticker: TWLO, aliases: [SendGrid, Segment]}
+  - {name: Uber, ticker: UBER}
+  - {name: Udemy, ticker: UDMY}
+  - {name: UiPath, ticker: PATH}
+  - {name: Unity, ticker: U, aliases: [Unity Technologies]}
+  - {name: Upwork, ticker: UPWK}
+  - {name: Veeva Systems, ticker: VEEV, aliases: [Veeva]}
+  - {name: Wix, ticker: WIX, aliases: [Wix.com]}
+  - {name: Workday, ticker: WDAY}
+  - {name: Workiva, ticker: WK}
+  - {name: Yext, ticker: YEXT}
+  - {name: Zillow, ticker: Z}
+  - {name: Zoom, ticker: ZM, aliases: [Zoom Communications, Zoom Video Communications]}
+  - {name: ZoomInfo, ticker: GTM}
+  - {name: Zscaler, ticker: ZS}

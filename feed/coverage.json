@@ -1,0 +1,386 @@
+{
+  "generated_at": "2026-12-06T16:09:29+00:00",
+  "run_date": "2026-12-06",
+  "run_status": "ok",
+  "duration_seconds": 155.2,
+  "requests_made": 579,
+  "sources_ok": 18,
+  "sources_failed": [
+    "Breezy",
+    "Remote.co",
+    "SmartRecruiters",
+    "Wellfound",
+    "Workable"
+  ],
+  "new_board_tokens_discovered": 0,
+  "sources": {
+    "greenhouse": {
+      "name": "Greenhouse",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 12423,
+      "matches_kept": 57,
+      "detail_pages_opened": 0,
+      "seconds": 145.7,
+      "error": null,
+      "notes": [
+        "132/133 boards read"
+      ],
+      "board_errors": 1,
+      "board_error_examples": {
+        "pomelocare": "FetchError: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/pomelocare/jobs?content=true"
+      }
+    },
+    "lever": {
+      "name": "Lever",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 2031,
+      "matches_kept": 8,
+      "detail_pages_opened": 0,
+      "seconds": 113.0,
+      "error": null,
+      "notes": [
+        "31/31 boards read"
+      ]
+    },
+    "ashby": {
+      "name": "Ashby",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 7966,
+      "matches_kept": 25,
+      "detail_pages_opened": 0,
+      "seconds": 152.3,
+      "error": null,
+      "notes": [
+        "141/144 boards read"
+      ],
+      "board_errors": 3,
+      "board_error_examples": {
+        "toggl": "FetchError: HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/toggl?includeCompensation=true",
+        "whatnot": "FetchError: HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/whatnot?includeCompensation=true",
+        "withcherry": "FetchError: HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/withcherry?includeCompensation=true"
+      }
+    },
+    "workable": {
+      "name": "Workable",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "failed",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 4.3,
+      "error": "all 26 Workable boards failed",
+      "notes": [
+        "stopped after a rate-limit (HTTP 429) at board 8am"
+      ],
+      "board_errors": 1,
+      "board_error_examples": {
+        "8am": "Blocked: HTTP 429 from apply.workable.com"
+      }
+    },
+    "smartrecruiters": {
+      "name": "SmartRecruiters",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "blocked",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 0.2,
+      "error": "robots.txt on api.smartrecruiters.com disallows crawlers"
+    },
+    "rippling": {
+      "name": "Rippling",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 898,
+      "matches_kept": 31,
+      "detail_pages_opened": 0,
+      "seconds": 18.3,
+      "error": null
+    },
+    "breezy": {
+      "name": "Breezy",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "failed",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 7.3,
+      "error": "all 15 Breezy boards failed",
+      "board_errors": 15,
+      "board_error_examples": {
+        "bad-marketing": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://bad-marketing.breezy.hr/json)",
+        "chirohd": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://chirohd.breezy.hr/json)",
+        "cognizo": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://cognizo.breezy.hr/json)",
+        "envisio": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://envisio.breezy.hr/json)",
+        "fabstation": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://fabstation.breezy.hr/json)",
+        "fuelerate": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://fuelerate.breezy.hr/json)",
+        "machinio": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://machinio.breezy.hr/json)",
+        "ninjaholdings": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://ninjaholdings.breezy.hr/json)",
+        "pagefreezer-software-inc": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://pagefreezer-software-inc.breezy.hr/json)",
+        "plan-left-llc": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://plan-left-llc.breezy.hr/json)"
+      }
+    },
+    "personio": {
+      "name": "Personio",
+      "method": "XML feed",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "skipped",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 0.0,
+      "error": "no Personio companies in config/companies.yml yet"
+    },
+    "careerhound": {
+      "name": "Career Hound",
+      "method": "HTML (public samples)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 20,
+      "matches_kept": 2,
+      "detail_pages_opened": 0,
+      "seconds": 4.7,
+      "error": null
+    },
+    "nodesk": {
+      "name": "NoDesk",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 280,
+      "matches_kept": 2,
+      "detail_pages_opened": 25,
+      "seconds": 35.6,
+      "error": null
+    },
+    "wellfound": {
+      "name": "Wellfound",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "blocked",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 1.4,
+      "error": "redirected to https://wellfound.com/remote (role pages not served to bots)"
+    },
+    "weworkremotely": {
+      "name": "We Work Remotely",
+      "method": "RSS",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 1209,
+      "matches_kept": 27,
+      "detail_pages_opened": 40,
+      "seconds": 58.0,
+      "error": null
+    },
+    "remotive": {
+      "name": "Remotive",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 86,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 5.0,
+      "error": null
+    },
+    "himalayas": {
+      "name": "Himalayas",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 437,
+      "matches_kept": 61,
+      "detail_pages_opened": 3,
+      "seconds": 31.9,
+      "error": null,
+      "notes": [
+        "stopped opening job pages: the site refused 3 in a row"
+      ]
+    },
+    "remoteok": {
+      "name": "Remote OK",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 99,
+      "matches_kept": 1,
+      "detail_pages_opened": 1,
+      "seconds": 2.9,
+      "error": null
+    },
+    "workingnomads": {
+      "name": "Working Nomads",
+      "method": "API",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 37,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 1.4,
+      "error": null
+    },
+    "jobspresso": {
+      "name": "Jobspresso",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 72,
+      "matches_kept": 1,
+      "detail_pages_opened": 4,
+      "seconds": 9.6,
+      "error": null
+    },
+    "dynamitejobs": {
+      "name": "Dynamite Jobs",
+      "method": "HTML (needs JavaScript)",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "skipped",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 1.6,
+      "error": "job list is drawn by JavaScript; no listings in the HTML (skipped by design)"
+    },
+    "justremote": {
+      "name": "JustRemote",
+      "method": "HTML (embedded JSON)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 82,
+      "matches_kept": 1,
+      "detail_pages_opened": 1,
+      "seconds": 6.1,
+      "error": null
+    },
+    "remoteco": {
+      "name": "Remote.co",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "failed",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 91.7,
+      "error": "ReadTimeout on https://remote.co/remote-jobs/customer-service/"
+    },
+    "remoterocketship": {
+      "name": "Remote Rocketship",
+      "method": "HTML (embedded JSON)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 448,
+      "matches_kept": 154,
+      "detail_pages_opened": 0,
+      "seconds": 29.8,
+      "error": null
+    },
+    "builtin": {
+      "name": "Built In",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 141,
+      "matches_kept": 30,
+      "detail_pages_opened": 40,
+      "seconds": 55.4,
+      "error": null
+    },
+    "ycombinator": {
+      "name": "YC Jobs",
+      "method": "HTML (embedded JSON)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 163,
+      "matches_kept": 2,
+      "detail_pages_opened": 0,
+      "seconds": 10.3,
+      "error": null
+    },
+    "vc_getro": {
+      "name": "VC boards (Getro)",
+      "method": "HTML (embedded JSON)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 433,
+      "matches_kept": 8,
+      "detail_pages_opened": 0,
+      "seconds": 53.9,
+      "error": null,
+      "notes": [
+        "3 fund boards read"
+      ]
+    },
+    "vc_a16z": {
+      "name": "VC boards (a16z)",
+      "method": "HTML (embedded JSON)",
+      "date": "2026-12-06",
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 166,
+      "matches_kept": 8,
+      "detail_pages_opened": 0,
+      "seconds": 10.7,
+      "error": null
+    },
+    "vc_consider": {
+      "name": "VC boards (Consider and others)",
+      "method": "HTML",
+      "date": "2026-12-06",
+      "loaded": false,
+      "status": "skipped",
+      "listings_read": 0,
+      "matches_kept": 0,
+      "detail_pages_opened": 0,
+      "seconds": 8.0,
+      "error": "no readable listings; blocked: Greylock, Base10; JavaScript-only: Sequoia, Bessemer, Lightspeed, Index Ventures",
+      "notes": [
+        "Sequoia: page loads but its jobs are drawn by JavaScript",
+        "Bessemer: page loads but its jobs are drawn by JavaScript",
+        "Lightspeed: page loads but its jobs are drawn by JavaScript",
+        "Index Ventures: page loads but its jobs are drawn by JavaScript"
+      ],
+      "board_errors": 2,
+      "board_error_examples": {
+        "Greylock": "FetchError: ProxyError: 403 Forbidden (agent proxy: no rule or network setting allows this host) (https://jobs.greylock.com/jobs)",
+        "Base10": "FetchError: ProxyError: 502 Bad Gateway (https://jobs.base10.vc/jobs)"
+      }
+    }
+  }
+}

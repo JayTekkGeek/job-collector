@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# Companies whose whole job board is read on every run.
+#
+# To add a company, add a line under "companies:" like:
+#   - {name: Acme, ats: greenhouse, token: acme}
+#
+# How to find the ATS and token: open one of the company's job postings.
+#   job-boards.greenhouse.io/<token>/jobs/123   -> ats: greenhouse
+#   jobs.lever.co/<token>/abc-123               -> ats: lever
+#   jobs.ashbyhq.com/<token>/abc-123            -> ats: ashby
+#   apply.workable.com/<token>/j/ABC123         -> ats: workable
+#   jobs.smartrecruiters.com/<token>/123        -> ats: smartrecruiters
+#   ats.rippling.com/<token>/jobs/abc-123       -> ats: rippling
+#   <token>.breezy.hr                           -> ats: breezy
+#   <token>.jobs.personio.de                    -> ats: personio
+#
+# The collector also adds companies on its own: whenever any board links to a
+# Greenhouse, Lever or Ashby posting, that company's token is saved to
+# state/discovered_companies.json and its whole board is read on later runs.
+# Set "enabled: false" on a line to stop reading a board.
+# ---------------------------------------------------------------------------
+companies:
+  # --- from the tracker ---
+  - {name: Process Street, ats: greenhouse, token: processstreet}
+  - {name: ClearGov, ats: greenhouse, token: cleargov}
+  - {name: Connecteam, ats: greenhouse, token: connecteam}
+  - {name: Motus, ats: greenhouse, token: motus}
+  - {name: Osano, ats: greenhouse, token: osano}
+  - {name: Cherry, ats: greenhouse, token: cherry}
+  - {name: Pursuit, ats: ashby, token: pursuit}
+  - {name: Bazaarvoice, ats: lever, token: bazaarvoice}
+  - {name: 8am, ats: workable, token: 8am}               # board exists, 0 jobs listed on 2026-12-06
+  - {name: Toggl, ats: workable, token: toggl}           # Toggl mostly posts on toggl.com/jobs; its roles also reach WWR and Dynamite Jobs
+  - {name: UserTesting, ats: workable, token: usertesting}  # board exists, 0 jobs listed on 2026-12-06
+  # Vanco: ATS not found yet (not on Greenhouse, Lever or Ashby). Add it here once known.
+
+  # --- other private SaaS companies that hire CS / AM / lifecycle roles ---
+  - {name: Gusto, ats: greenhouse, token: gusto}
+  - {name: Airtable, ats: greenhouse, token: airtable}
+  - {name: Brex, ats: greenhouse, token: brex}
+  - {name: Calendly, ats: greenhouse, token: calendly}
+  - {name: Attentive, ats: greenhouse, token: attentive}
+  - {name: SeatGeek, ats: greenhouse, token: seatgeek}
+  - {name: Lattice, ats: greenhouse, token: lattice}
+  - {name: Pendo, ats: greenhouse, token: pendo}
+  - {name: Intercom, ats: greenhouse, token: intercom}
+  - {name: Mercury, ats: greenhouse, token: mercury}
+  - {name: Vercel, ats: greenhouse, token: vercel}
+  - {name: Airship, ats: greenhouse, token: airship}
+  - {name: Customer.io, ats: greenhouse, token: customerio}
+  - {name: Vanta, ats: ashby, token: vanta}
+  - {name: Webflow, ats: ashby, token: webflow}
+  - {name: ClickUp, ats: ashby, token: clickup}
+  - {name: Chili Piper, ats: ashby, token: chilipiper}
+  - {name: Ramp, ats: ashby, token: ramp}
+  - {name: Notion, ats: ashby, token: notion}
+  - {name: Linear, ats: ashby, token: linear}
+  - {name: Zapier, ats: ashby, token: zapier}
+  - {name: Owner, ats: ashby, token: owner}
+  - {name: Iterable, ats: ashby, token: iterable}
+  - {name: Hex, ats: ashby, token: hex}
+  - {name: Outreach, ats: lever, token: outreach}
+  - {name: Kinsta, ats: lever, token: kinsta}
+  - {name: Hive, ats: lever, token: hive}
+  - {name: Rippling, ats: rippling, token: rippling}
+  - {name: Faro Health, ats: workable, token: faro}

@@ -1,0 +1,91 @@
+# Per-source settings. "enabled: false" turns a source off.
+# "max_details" = how many of a board's matching listings we open to find the
+# employer's own posting (each costs one polite request, ~1 second).
+# Search terms used by boards that support searching:
+search_terms:
+  - customer success
+  - account manager
+  - onboarding specialist
+  - implementation specialist
+  - renewals
+  - lifecycle marketing
+  - crm marketing
+  - email marketing
+  - retention marketing
+
+sources:
+  greenhouse: {enabled: true, max_boards: 400}
+  lever: {enabled: true, max_boards: 200}
+  ashby: {enabled: true, max_boards: 300}
+  workable: {enabled: true}
+  smartrecruiters: {enabled: true}
+  rippling: {enabled: true}
+  breezy: {enabled: true}
+  personio: {enabled: true}
+  careerhound:
+    enabled: true
+    pages: [customer-success, marketing, marketing/entry-level, hiring-now]
+  nodesk:
+    enabled: true
+    categories: [customer-success, customer-support, marketing, sales, entry-level, non-tech]
+    max_details: 40
+  wellfound:
+    enabled: true
+    roles: [customer-success-manager, account-manager]
+  weworkremotely:
+    enabled: true
+    feeds: [remote-customer-support-jobs, remote-sales-and-marketing-jobs, remote-management-and-finance-jobs, all-other-remote-jobs]
+    max_details: 40
+  remotive:
+    enabled: true
+    categories: [customer-service, marketing, sales, all-others]
+  himalayas: {enabled: true, max_pages: 3}
+  remoteok: {enabled: true}
+  workingnomads: {enabled: true}
+  jobspresso:
+    enabled: true
+    pages: [remote-customer-service-jobs, remote-marketing-jobs, remote-sales-jobs, remote-work]
+    max_details: 30
+  dynamitejobs: {enabled: true}
+  justremote:
+    enabled: true
+    pages: [remote-customer-service-jobs, remote-marketing-jobs, remote-sales-jobs, remote-business-jobs]
+    max_details: 30
+  remoteco:
+    enabled: true
+    pages: [customer-service, marketing, sales, account-management]
+  remoterocketship:
+    enabled: true
+    job_titles: [Customer Success Manager, Customer Success Associate, Customer Success Specialist, Onboarding Specialist, Implementation Specialist, Account Manager, Renewals Manager, Lifecycle Marketing Manager, CRM Manager, Email Marketing Manager, Email Marketing Specialist, Retention Marketing Manager]
+    max_pages: 3
+  builtin:
+    enabled: true
+    pages:
+      - /jobs/remote/customer-success
+      - /jobs/remote/marketing/email-marketing
+      - /jobs/remote/sales/account-management
+      - /jobs/customer-success?city=New+York&state=New+York&country=USA
+      - /jobs/sales/account-management?city=New+York&state=New+York&country=USA
+      - /jobs/marketing/email-marketing?city=New+York&state=New+York&country=USA
+    max_pages: 2
+    max_details: 40
+  ycombinator:
+    enabled: true
+    roles: [sales-manager, marketing, support, operations]
+  vc_getro:
+    enabled: true
+    boards:
+      - {name: Accel, url: "https://jobs.accel.com"}
+      - {name: General Catalyst, url: "https://jobs.generalcatalyst.com"}
+      - {name: Insight Partners, url: "https://jobs.insightpartners.com"}
+  vc_a16z:
+    enabled: true
+  vc_consider:
+    enabled: true
+    boards:
+      - {name: Sequoia, url: "https://jobs.sequoiacap.com"}
+      - {name: Bessemer, url: "https://jobs.bvp.com"}
+      - {name: Lightspeed, url: "https://jobs.lsvp.com"}
+      - {name: Greylock, url: "https://jobs.greylock.com"}
+      - {name: Index Ventures, url: "https://www.indexventures.com/startup-jobs"}
+      - {name: Base10, url: "https://jobs.base10.vc"}
