@@ -6,6 +6,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "ashby:abacum": {
+    "name": "Abacum",
+    "ats": "ashby",
+    "token": "abacum",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:acorns": {
     "name": "Acorns",
     "ats": "ashby",
@@ -76,6 +83,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-08"
   },
+  "ashby:arbor": {
+    "name": "Arbor",
+    "ats": "ashby",
+    "token": "arbor",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:armadin": {
     "name": "Armadin",
     "ats": "ashby",
@@ -125,6 +139,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:boredm": {
+    "name": "BoreDM",
+    "ats": "ashby",
+    "token": "boredm",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:bounce": {
     "name": "Bounce",
     "ats": "ashby",
@@ -138,6 +159,13 @@
     "token": "Braintrust",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "ashby:brinc": {
+    "name": "BRINC Drones",
+    "ats": "ashby",
+    "token": "brinc",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "ashby:camunda": {
     "name": "Camunda",
@@ -405,6 +433,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:hackerone": {
+    "name": "HackerOne",
+    "ats": "ashby",
+    "token": "hackerone",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:hadrian-automation": {
     "name": "Hadrian",
     "ats": "ashby",
@@ -516,6 +551,13 @@
     "token": "legora",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:lumaai": {
+    "name": "Luma AI",
+    "ats": "ashby",
+    "token": "lumaai",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
   },
   "ashby:lunar-solar-group": {
     "name": "Lunar Solar Group",
@@ -629,6 +671,20 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "ashby:palmstreet": {
+    "name": "Palmstreet",
+    "ats": "ashby",
+    "token": "palmstreet",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-09"
+  },
+  "ashby:partsbase": {
+    "name": "PartsBase Inc.",
+    "ats": "ashby",
+    "token": "partsbase",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:payabli": {
     "name": "Payabli",
     "ats": "ashby",
@@ -685,6 +741,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "ashby:protegrity": {
+    "name": "Protegrity",
+    "ats": "ashby",
+    "token": "protegrity",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:pylon": {
     "name": "Pylon",
     "ats": "ashby",
@@ -699,12 +762,26 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:quadric": {
+    "name": "Quadric",
+    "ats": "ashby",
+    "token": "quadric",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:qumulo": {
     "name": "Qumulo",
     "ats": "ashby",
     "token": "qumulo",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:quo": {
+    "name": "Quo",
+    "ats": "ashby",
+    "token": "quo",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "ashby:rarecandy": {
     "name": "Rare Candy",
@@ -762,6 +839,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
   },
+  "ashby:sailorhealth": {
+    "name": "Sailor Health",
+    "ats": "ashby",
+    "token": "sailorhealth",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:sardine": {
     "name": "Sardine",
     "ats": "ashby",
@@ -803,6 +887,13 @@
     "token": "silnahealth.com",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:sitecore": {
+    "name": "Sitecore",
+    "ats": "ashby",
+    "token": "sitecore",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "ashby:skydio": {
     "name": "Skydio",
@@ -852,6 +943,13 @@
     "token": "stuut-ai",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "ashby:superdial": {
+    "name": "SuperDial",
+    "ats": "ashby",
+    "token": "superdial",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "ashby:superhuman platform inc": {
     "name": "Superhuman",
@@ -929,7 +1027,7 @@
     "token": "toggl",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07",
-    "failures": 1
+    "failures": 2
   },
   "ashby:trm-labs": {
     "name": "TRM Labs",
@@ -980,6 +1078,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:vectorsolutions": {
+    "name": "Vector Solutions",
+    "ats": "ashby",
+    "token": "VectorSolutions",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
+  },
   "ashby:veho-tech-inc": {
     "name": "Veho",
     "ats": "ashby",
@@ -1021,7 +1126,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-07",
-    "failures": 1
+    "failures": 2
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1045,6 +1150,20 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:workyard": {
+    "name": "Workyard",
+    "ats": "ashby",
+    "token": "workyard",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
+  "ashby:wrapbook": {
+    "name": "Wrapbook",
+    "ats": "ashby",
+    "token": "wrapbook",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "ashby:writer": {
     "name": "Writer",
     "ats": "ashby",
@@ -1058,6 +1177,13 @@
     "token": "XDOF",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "ashby:zip security": {
+    "name": "Zip Security",
+    "ats": "ashby",
+    "token": "Zip Security",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
   },
   "breezy:alasco": {
     "name": "Alasco",
@@ -1108,12 +1234,26 @@
     "found_via": "We Work Remotely",
     "added": "2026-12-06"
   },
+  "breezy:fbs-financial-business-systems": {
+    "name": "FBS",
+    "ats": "breezy",
+    "token": "fbs-financial-business-systems",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "breezy:fuelerate": {
     "name": "Fuelerate",
     "ats": "breezy",
     "token": "fuelerate",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "breezy:impact-chw": {
+    "name": "IMPaCT Care",
+    "ats": "breezy",
+    "token": "impact-chw",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "breezy:kaipod-learning": {
     "name": "KaiPod Learning",
@@ -1177,6 +1317,13 @@
     "token": "swyft-filings",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "breezy:topo-advisors": {
+    "name": "Topo",
+    "ats": "breezy",
+    "token": "topo-advisors",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "breezy:vald": {
     "name": "VALD",
@@ -1261,6 +1408,13 @@
     "token": "applovin",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "greenhouse:arvaintelligence": {
+    "name": "Arva Intelligence",
+    "ats": "greenhouse",
+    "token": "arvaintelligence",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "greenhouse:assemblyai": {
     "name": "AssemblyAI",
@@ -1388,6 +1542,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:concerthealth": {
+    "name": "Concert Health",
+    "ats": "greenhouse",
+    "token": "concerthealth",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:consensuscloudservices": {
     "name": "Consensus Cloud Solutions",
     "ats": "greenhouse",
@@ -1401,6 +1562,13 @@
     "token": "constantcontact",
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
+  },
+  "greenhouse:convera": {
+    "name": "Convera",
+    "ats": "greenhouse",
+    "token": "convera",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "greenhouse:cookunity": {
     "name": "CookUnity",
@@ -1416,6 +1584,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:coursera": {
+    "name": "Coursera",
+    "ats": "greenhouse",
+    "token": "coursera",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:cresta": {
     "name": "Cresta",
     "ats": "greenhouse",
@@ -1429,7 +1604,7 @@
     "token": "cribl",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:datavant2": {
     "name": "Datavant",
@@ -1507,6 +1682,13 @@
     "token": "eve",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "greenhouse:everdriven": {
+    "name": "EverDriven",
+    "ats": "greenhouse",
+    "token": "everdriven",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "greenhouse:everlaw": {
     "name": "Everlaw",
@@ -1592,6 +1774,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:givecampus": {
+    "name": "GiveCampus",
+    "ats": "greenhouse",
+    "token": "givecampus",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:gofundme": {
     "name": "GoFundMe.org",
     "ats": "greenhouse",
@@ -1634,6 +1823,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:heartflowinc": {
+    "name": "HeartFlow, Inc",
+    "ats": "greenhouse",
+    "token": "heartflowinc",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:housecall": {
     "name": "Housecall Pro",
     "ats": "greenhouse",
@@ -1669,6 +1865,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:interpayments": {
+    "name": "InterPayments",
+    "ats": "greenhouse",
+    "token": "interpayments",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:ixllearning": {
     "name": "Wyzant",
     "ats": "greenhouse",
@@ -1676,12 +1879,26 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:jamf": {
+    "name": "Jamf",
+    "ats": "greenhouse",
+    "token": "jamf",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:keepersecurity": {
     "name": "Keeper Security",
     "ats": "greenhouse",
     "token": "keepersecurity",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "greenhouse:ketch": {
+    "name": "Ketch",
+    "ats": "greenhouse",
+    "token": "ketch",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "greenhouse:keyfactorinc": {
     "name": "Keyfactor",
@@ -1795,6 +2012,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:natera": {
+    "name": "Natera",
+    "ats": "greenhouse",
+    "token": "natera",
+    "found_via": "Remotive",
+    "added": "2026-12-09"
+  },
   "greenhouse:netskope": {
     "name": "Netskope",
     "ats": "greenhouse",
@@ -1837,6 +2061,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:orcasecurity": {
+    "name": "Orca Security",
+    "ats": "greenhouse",
+    "token": "orcasecurity",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:pagerduty": {
     "name": "PagerDuty",
     "ats": "greenhouse",
@@ -1872,6 +2103,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:planitroillc": {
+    "name": "PlanITROI",
+    "ats": "greenhouse",
+    "token": "planitroillc",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "greenhouse:podium81": {
     "name": "Podium",
     "ats": "greenhouse",
@@ -1885,7 +2123,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-07",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -1942,6 +2180,13 @@
     "token": "raptortechnologies",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "greenhouse:recidiviz": {
+    "name": "Recidiviz",
+    "ats": "greenhouse",
+    "token": "recidiviz",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "greenhouse:reddit": {
     "name": "Reddit",
@@ -2146,6 +2391,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:torq": {
+    "name": "Torq",
+    "ats": "greenhouse",
+    "token": "torq",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
+  },
   "greenhouse:twilio": {
     "name": "Twilio",
     "ats": "greenhouse",
@@ -2194,6 +2446,13 @@
     "token": "versaterm",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "greenhouse:vinteden": {
+    "name": "Vinted",
+    "ats": "greenhouse",
+    "token": "vinteden",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
   },
   "greenhouse:vts": {
     "name": "VTS",
@@ -2278,6 +2537,13 @@
     "token": "zscaler",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "lever:15five": {
+    "name": "15Five",
+    "ats": "lever",
+    "token": "15five",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "lever:airslate": {
     "name": "airSlate",
@@ -2419,6 +2685,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "lever:peoplegrove": {
+    "name": "PeopleGrove",
+    "ats": "lever",
+    "token": "peoplegrove",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "lever:pigment": {
     "name": "Stacks",
     "ats": "lever",
@@ -2446,6 +2719,13 @@
     "token": "sonatype",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "lever:thinkahead": {
+    "name": "Think Ahead",
+    "ats": "lever",
+    "token": "thinkahead",
+    "found_via": "We Work Remotely",
+    "added": "2026-12-09"
   },
   "lever:tryjeeves": {
     "name": "Jeeves",
@@ -2480,7 +2760,8 @@
     "ats": "personio",
     "token": "encentive",
     "found_via": "VC boards (Getro)",
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "failures": 1
   },
   "personio:open": {
     "name": "&Open",
@@ -2488,6 +2769,13 @@
     "token": "open",
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
+  },
+  "rippling:ampa": {
+    "name": "Ampa",
+    "ats": "rippling",
+    "token": "ampa",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "rippling:blanchard": {
     "name": "Blanchard",
@@ -2558,6 +2846,13 @@
     "token": "nikohealth",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "rippling:nutrient": {
+    "name": "Nutrient",
+    "ats": "rippling",
+    "token": "nutrient",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-09"
   },
   "rippling:orderco": {
     "name": "Order.co",
@@ -2755,6 +3050,20 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "smartrecruiters:nearmap": {
+    "name": "Nearmap",
+    "ats": "smartrecruiters",
+    "token": "nearmap",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
+  "smartrecruiters:onthestage": {
+    "name": "On The Stage",
+    "ats": "smartrecruiters",
+    "token": "onthestage",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "smartrecruiters:progroupx": {
     "name": "proGroupX",
     "ats": "smartrecruiters",
@@ -2775,6 +3084,13 @@
     "token": "redwingshoecompany",
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
+  },
+  "smartrecruiters:rrdonnelley": {
+    "name": "RR Donnelley",
+    "ats": "smartrecruiters",
+    "token": "rrdonnelley",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "smartrecruiters:sportradar": {
     "name": "Sportradar",
@@ -2797,6 +3113,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
   },
+  "smartrecruiters:veoliaenvironnementsa": {
+    "name": "Veolia",
+    "ats": "smartrecruiters",
+    "token": "veoliaenvironnementsa",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "smartrecruiters:wisersolutions": {
     "name": "Wiser Solutions, Inc.",
     "ats": "smartrecruiters",
@@ -2817,6 +3140,13 @@
     "token": "ae-perkins",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "workable:booksy-1": {
+    "name": "Booksy",
+    "ats": "workable",
+    "token": "booksy-1",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "workable:brightplan": {
     "name": "BrightPlan",
@@ -2845,6 +3175,13 @@
     "token": "consumeraffairs-1",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "workable:crewbloom": {
+    "name": "CrewBloom",
+    "ats": "workable",
+    "token": "crewbloom",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "workable:disco": {
     "name": "DISCO",
@@ -2902,6 +3239,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "workable:limitless-agency": {
+    "name": "Limitless Agency",
+    "ats": "workable",
+    "token": "limitless-agency",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
+  },
   "workable:ottimate": {
     "name": "Ottimate",
     "ats": "workable",
@@ -2922,6 +3266,13 @@
     "token": "pareto-publishing",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "workable:practicetek": {
+    "name": "PracticeTek",
+    "ats": "workable",
+    "token": "practicetek",
+    "found_via": "Remote Rocketship",
+    "added": "2026-12-09"
   },
   "workable:privy-2": {
     "name": "Privy",
