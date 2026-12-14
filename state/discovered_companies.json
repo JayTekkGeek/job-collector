@@ -1316,7 +1316,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-11",
-    "failures": 1
+    "failures": 2
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2468,6 +2468,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-10"
   },
+  "greenhouse:okx": {
+    "name": "OKX",
+    "ats": "greenhouse",
+    "token": "okx",
+    "found_via": "Jobspresso",
+    "added": "2026-12-13"
+  },
   "greenhouse:olipop": {
     "name": "OLIPOP PBC",
     "ats": "greenhouse",
@@ -2572,7 +2579,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-11",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3076,7 +3083,8 @@
     "ats": "lever",
     "token": "aeratechnology",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "failures": 1
   },
   "lever:airslate": {
     "name": "airSlate",
@@ -3405,7 +3413,8 @@
     "ats": "personio",
     "token": "encentive",
     "found_via": "VC boards (Getro)",
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "failures": 1
   },
   "personio:open": {
     "name": "&Open",
