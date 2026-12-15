@@ -748,6 +748,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:odyssey": {
+    "name": "Odyssey",
+    "ats": "ashby",
+    "token": "odyssey",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-15"
+  },
   "ashby:onebrief": {
     "name": "Onebrief",
     "ats": "ashby",
@@ -1316,7 +1323,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-11",
-    "failures": 2
+    "failures": 3
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1689,6 +1696,13 @@
     "token": "beyondfinance",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "greenhouse:blackoretechnologiesinc": {
+    "name": "Black Ore Technologies",
+    "ats": "greenhouse",
+    "token": "blackoretechnologiesinc",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-15"
   },
   "greenhouse:block": {
     "name": "Block",
@@ -2579,7 +2593,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-11",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3083,8 +3097,7 @@
     "ats": "lever",
     "token": "aeratechnology",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-11",
-    "failures": 1
+    "added": "2026-12-11"
   },
   "lever:airslate": {
     "name": "airSlate",
@@ -3414,7 +3427,7 @@
     "token": "encentive",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-12",
-    "failures": 1
+    "failures": 2
   },
   "personio:open": {
     "name": "&Open",
