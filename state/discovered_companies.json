@@ -223,6 +223,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
   },
+  "ashby:carwow": {
+    "name": "Carwow",
+    "ats": "ashby",
+    "token": "carwow",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-15"
+  },
   "ashby:catalant": {
     "name": "Catalant",
     "ats": "ashby",
@@ -607,6 +614,13 @@
     "token": "illumio",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "ashby:immersivelabs": {
+    "name": "Immersive Labs",
+    "ats": "ashby",
+    "token": "immersivelabs",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-15"
   },
   "ashby:infinitus": {
     "name": "Infinitus Systems, Inc.",
@@ -1036,6 +1050,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:shield": {
+    "name": "Shield AI",
+    "ats": "ashby",
+    "token": "shield",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-15"
+  },
   "ashby:silnahealth.com": {
     "name": "Silna",
     "ats": "ashby",
@@ -1098,6 +1119,13 @@
     "token": "stacks",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:standardbots": {
+    "name": "Standard Bots",
+    "ats": "ashby",
+    "token": "StandardBots",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-15"
   },
   "ashby:stuut-ai": {
     "name": "Stuut",
@@ -1322,8 +1350,7 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-11",
-    "failures": 3
+    "added": "2026-12-15"
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1585,6 +1612,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-10"
   },
+  "greenhouse:acquia": {
+    "name": "Acquia",
+    "ats": "greenhouse",
+    "token": "acquia",
+    "found_via": "Jobspresso",
+    "added": "2026-12-15"
+  },
   "greenhouse:affinipay1": {
     "name": "8am",
     "ats": "greenhouse",
@@ -1752,6 +1786,13 @@
     "token": "bridgebio",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "greenhouse:bringg": {
+    "name": "Bringg",
+    "ats": "greenhouse",
+    "token": "bringg",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-15"
   },
   "greenhouse:cafortune": {
     "name": "C.A. Fortune",
@@ -2592,8 +2633,7 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-11",
-    "failures": 3
+    "added": "2026-12-15"
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3027,7 +3067,8 @@
     "ats": "greenhouse",
     "token": "workboard",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "failures": 1
   },
   "greenhouse:workera": {
     "name": "Workera AI",
@@ -3427,7 +3468,7 @@
     "token": "encentive",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-12",
-    "failures": 2
+    "failures": 3
   },
   "personio:open": {
     "name": "&Open",

@@ -67,6 +67,14 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
   },
+  "acquia-regional-account-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "activtrak-scaled-customer-success-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "acu-serve-client-success-manager": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-09"
@@ -171,6 +179,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
   },
+  "anthropic-scaled-adoption-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "apco-holdings-retention-specialist": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
@@ -242,6 +254,10 @@
   "avient-account-manager": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07"
+  },
+  "aya-healthcare-account-manager-locums": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "azuria-water-solutions-commercial-account-manager": {
     "first_seen": "2026-12-06",
@@ -447,6 +463,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
   },
+  "box-customer-success-manager-higher-ed": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "brady-inside-territory-account-manager": {
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09"
@@ -605,7 +625,7 @@
   },
   "civicplus-customer-success-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13"
+    "last_seen": "2026-12-15"
   },
   "cjk-group-marketing-account-manager": {
     "first_seen": "2026-12-11",
@@ -719,6 +739,10 @@
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-15"
   },
+  "corsearch-customer-success-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "council-on-legal-education-opportunity-cleo-customer-success-manager": {
     "first_seen": "2026-12-10",
     "last_seen": "2026-12-12"
@@ -750,6 +774,10 @@
   "current-cas-onboarding-manager": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-12"
+  },
+  "data-nation-customer-success-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "datavant-client-success-manager": {
     "first_seen": "2026-12-15",
@@ -923,6 +951,10 @@
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07"
   },
+  "eplus-technology-customer-success-coordinator-req-1507": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "esendex-customer-success-manager": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-11"
@@ -1062,6 +1094,10 @@
   "fetch-onboarding-manager": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-12"
+  },
+  "fico-partner-account-manager-payment-processors-fintech": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "fieldwire-by-hilti-renewal-specialist": {
     "first_seen": "2026-12-06",
@@ -1483,6 +1519,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
   },
+  "howden-re-howden-middle-market-private-client-account-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "human-interest-client-relationship-manager-i": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06"
@@ -1665,6 +1705,14 @@
   },
   "jobgether-email-and-crm-marketing-specialist": {
     "first_seen": "2026-12-06",
+    "last_seen": "2026-12-15"
+  },
+  "jobgether-scaled-customer-success-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "jobgether-technical-sales-and-customer-onboarding-specialist-ai-saas-digital-marketing": {
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-15"
   },
   "jonas-software-implementation-specialist": {
@@ -1967,6 +2015,10 @@
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-15"
   },
+  "n8n-renewals-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "n8n-renewals-specialist": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
@@ -2005,7 +2057,7 @@
   },
   "new-relic-account-manager-renewals-west": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-15"
   },
   "nexcess-customer-success-manager-i": {
     "first_seen": "2026-12-06",
@@ -2069,6 +2121,10 @@
   },
   "on-the-stage-customer-success-manager": {
     "first_seen": "2026-12-09",
+    "last_seen": "2026-12-15"
+  },
+  "onebrief-marketing-automation-specialist": {
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-15"
   },
   "onesource-virtual-renewals-manager": {
@@ -2221,7 +2277,7 @@
   },
   "pearson-specialist-customer-success": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-15"
   },
   "pearson-vue-customer-success-specialist": {
     "first_seen": "2026-12-06",
@@ -2230,6 +2286,10 @@
   "peloton-interactive-manager-lifecycle-marketing": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-10"
+  },
+  "pencil-customer-success-partnership-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "permitflow-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -2275,12 +2335,20 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-11"
   },
+  "practicetek-customer-success-advisor": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "practicetek-customer-success-advisor-mid-market": {
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-15"
   },
   "practicetek-customer-success-advisor-small-market": {
     "first_seen": "2026-12-10",
+    "last_seen": "2026-12-15"
+  },
+  "practicetek-customer-success-manager": {
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-15"
   },
   "practicetek-onboarding-specialist-dental-ortho": {
@@ -2531,6 +2599,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
   },
+  "rippling-manager-technical-account-management-key-accounts": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "rippling-mid-market-account-manager-channel": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-15"
@@ -2549,6 +2621,10 @@
   },
   "rithum-linkedin-board-client-success-manager": {
     "first_seen": "2026-12-06",
+    "last_seen": "2026-12-15"
+  },
+  "rivel-account-manager": {
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-15"
   },
   "rkd-group-account-manager": {
@@ -2807,6 +2883,10 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06"
   },
+  "standard-bots-customer-success-manager": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
   "stats-perform-implementation-consultant": {
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-10"
@@ -2870,6 +2950,10 @@
   "symplr-account-manager": {
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08"
+  },
+  "syndigo-account-manager-smb-brands": {
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "talkshoplive-performance-marketing-and-crm-manager": {
     "first_seen": "2026-12-06",
@@ -3041,6 +3125,10 @@
   },
   "uneekor-account-manager-reseller": {
     "first_seen": "2026-12-09",
+    "last_seen": "2026-12-15"
+  },
+  "unimarket-customer-success-manager": {
+    "first_seen": "2026-12-15",
     "last_seen": "2026-12-15"
   },
   "unitedhealth-group-client-service-account-manager": {

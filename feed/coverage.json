@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-15T07:57:05+00:00",
+  "generated_at": "2026-12-16T04:54:10+00:00",
   "run_date": "2026-12-15",
   "run_status": "ok",
-  "duration_seconds": 253.1,
-  "requests_made": 819,
-  "sources_ok": 19,
+  "duration_seconds": 266.6,
+  "requests_made": 825,
+  "sources_ok": 20,
   "sources_failed": [
-    "Jobspresso",
     "Remote Rocketship",
     "Remote.co",
     "SmartRecruiters",
     "Wellfound"
   ],
-  "new_board_tokens_discovered": 2,
+  "new_board_tokens_discovered": 8,
   "sources": {
     "greenhouse": {
       "name": "Greenhouse",
@@ -20,17 +19,17 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 18346,
-      "matches_kept": 93,
+      "listings_read": 18351,
+      "matches_kept": 92,
       "detail_pages_opened": 0,
-      "seconds": 248.7,
+      "seconds": 259.9,
       "error": null,
       "notes": [
         "233/234 boards read"
       ],
       "board_errors": 1,
       "board_error_examples": {
-        "pomelocare": "FetchError: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/pomelocare/jobs?content=true"
+        "workboard": "FetchError: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/workboard/jobs?content=true"
       }
     },
     "lever": {
@@ -39,10 +38,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 2874,
-      "matches_kept": 14,
+      "listings_read": 2876,
+      "matches_kept": 13,
       "detail_pages_opened": 0,
-      "seconds": 98.4,
+      "seconds": 78.8,
       "error": null,
       "notes": [
         "52/52 boards read"
@@ -54,18 +53,14 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 9431,
+      "listings_read": 9398,
       "matches_kept": 37,
       "detail_pages_opened": 0,
-      "seconds": 211.7,
+      "seconds": 228.0,
       "error": null,
       "notes": [
-        "205/206 boards read"
-      ],
-      "board_errors": 1,
-      "board_error_examples": {
-        "whatnot": "FetchError: HTTP 404 from https://api.ashbyhq.com/posting-api/job-board/whatnot?includeCompensation=true"
-      }
+        "206/206 boards read"
+      ]
     },
     "workable": {
       "name": "Workable",
@@ -73,10 +68,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 3541,
-      "matches_kept": 39,
+      "listings_read": 3517,
+      "matches_kept": 31,
       "detail_pages_opened": 0,
-      "seconds": 180.3,
+      "seconds": 184.4,
       "error": null,
       "notes": [
         "44/44 boards read"
@@ -91,7 +86,7 @@
       "listings_read": 0,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 0.0,
+      "seconds": 0.2,
       "error": "robots.txt on api.smartrecruiters.com disallows crawlers"
     },
     "rippling": {
@@ -100,10 +95,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 1080,
+      "listings_read": 1077,
       "matches_kept": 42,
       "detail_pages_opened": 0,
-      "seconds": 34.4,
+      "seconds": 33.2,
       "error": null
     },
     "breezy": {
@@ -112,10 +107,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 197,
+      "listings_read": 198,
       "matches_kept": 17,
       "detail_pages_opened": 0,
-      "seconds": 26.6,
+      "seconds": 33.5,
       "error": null
     },
     "personio": {
@@ -124,10 +119,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 74,
+      "listings_read": 76,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 3.1,
+      "seconds": 4.8,
       "error": null,
       "board_errors": 1,
       "board_error_examples": {
@@ -140,10 +135,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 18,
-      "matches_kept": 3,
+      "listings_read": 20,
+      "matches_kept": 4,
       "detail_pages_opened": 0,
-      "seconds": 4.6,
+      "seconds": 4.9,
       "error": null
     },
     "nodesk": {
@@ -155,7 +150,7 @@
       "listings_read": 284,
       "matches_kept": 3,
       "detail_pages_opened": 26,
-      "seconds": 37.8,
+      "seconds": 40.9,
       "error": null
     },
     "wellfound": {
@@ -176,10 +171,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 1274,
+      "listings_read": 1329,
       "matches_kept": 25,
       "detail_pages_opened": 40,
-      "seconds": 62.5,
+      "seconds": 61.5,
       "error": null
     },
     "remotive": {
@@ -189,9 +184,9 @@
       "loaded": true,
       "status": "ok",
       "listings_read": 85,
-      "matches_kept": 2,
-      "detail_pages_opened": 3,
-      "seconds": 7.3,
+      "matches_kept": 1,
+      "detail_pages_opened": 2,
+      "seconds": 7.0,
       "error": null
     },
     "himalayas": {
@@ -200,10 +195,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 428,
+      "listings_read": 431,
       "matches_kept": 58,
       "detail_pages_opened": 3,
-      "seconds": 34.0,
+      "seconds": 35.0,
       "error": null,
       "notes": [
         "stopped opening job pages: the site refused 3 in a row"
@@ -217,8 +212,8 @@
       "status": "ok",
       "listings_read": 100,
       "matches_kept": 0,
-      "detail_pages_opened": 1,
-      "seconds": 2.7,
+      "detail_pages_opened": 3,
+      "seconds": 5.6,
       "error": null
     },
     "workingnomads": {
@@ -227,23 +222,23 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 38,
+      "listings_read": 40,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 1.1,
+      "seconds": 1.6,
       "error": null
     },
     "jobspresso": {
       "name": "Jobspresso",
       "method": "HTML",
       "date": "2026-12-15",
-      "loaded": false,
-      "status": "blocked",
-      "listings_read": 0,
-      "matches_kept": 0,
-      "detail_pages_opened": 0,
-      "seconds": 1.1,
-      "error": "HTTP 403 from jobspresso.co"
+      "loaded": true,
+      "status": "ok",
+      "listings_read": 72,
+      "matches_kept": 2,
+      "detail_pages_opened": 2,
+      "seconds": 7.9,
+      "error": null
     },
     "dynamitejobs": {
       "name": "Dynamite Jobs",
@@ -254,7 +249,7 @@
       "listings_read": 0,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 1.2,
+      "seconds": 1.5,
       "error": "job list is drawn by JavaScript; no listings in the HTML (skipped by design)"
     },
     "justremote": {
@@ -263,10 +258,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 80,
+      "listings_read": 83,
       "matches_kept": 1,
       "detail_pages_opened": 1,
-      "seconds": 5.6,
+      "seconds": 6.8,
       "error": null
     },
     "remoteco": {
@@ -278,7 +273,7 @@
       "listings_read": 0,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 91.1,
+      "seconds": 91.2,
       "error": "ReadTimeout on https://remote.co/remote-jobs/customer-service/"
     },
     "remoterocketship": {
@@ -290,7 +285,7 @@
       "listings_read": 0,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 1.2,
+      "seconds": 1.3,
       "error": "HTTP 403 from www.remoterocketship.com"
     },
     "builtin": {
@@ -299,10 +294,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 141,
-      "matches_kept": 36,
+      "listings_read": 142,
+      "matches_kept": 38,
       "detail_pages_opened": 40,
-      "seconds": 55.5,
+      "seconds": 53.2,
       "error": null
     },
     "ycombinator": {
@@ -311,10 +306,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 169,
+      "listings_read": 167,
       "matches_kept": 1,
       "detail_pages_opened": 0,
-      "seconds": 10.0,
+      "seconds": 9.6,
       "error": null
     },
     "vc_getro": {
@@ -323,10 +318,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 443,
-      "matches_kept": 14,
+      "listings_read": 440,
+      "matches_kept": 12,
       "detail_pages_opened": 0,
-      "seconds": 40.2,
+      "seconds": 45.8,
       "error": null,
       "notes": [
         "3 fund boards read"
@@ -338,10 +333,10 @@
       "date": "2026-12-15",
       "loaded": true,
       "status": "ok",
-      "listings_read": 168,
-      "matches_kept": 10,
+      "listings_read": 169,
+      "matches_kept": 9,
       "detail_pages_opened": 0,
-      "seconds": 13.3,
+      "seconds": 13.2,
       "error": null
     },
     "vc_consider": {
@@ -353,13 +348,13 @@
       "listings_read": 0,
       "matches_kept": 0,
       "detail_pages_opened": 0,
-      "seconds": 6.6,
+      "seconds": 14.3,
       "error": "no readable listings; blocked: Base10; JavaScript-only: Sequoia, Bessemer, Lightspeed, Greylock, Index Ventures",
       "notes": [
         "Sequoia: page loads but its jobs are drawn by JavaScript",
         "Bessemer: page loads but its jobs are drawn by JavaScript",
         "Lightspeed: page loads but its jobs are drawn by JavaScript",
-        "Greylock: page loads but its jobs are drawn by JavaScript (example link https://job-boards.greenhouse.io/obsidiansecurity/jobs/5508637008)",
+        "Greylock: page loads but its jobs are drawn by JavaScript (example link https://jobs.ashbyhq.com/netic/5082d411-ea35-4214-8535-6eb0c86a3fbe)",
         "Index Ventures: page loads but its jobs are drawn by JavaScript"
       ],
       "board_errors": 1,
