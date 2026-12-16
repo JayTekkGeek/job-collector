@@ -90,6 +90,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:apollo-graphql": {
+    "name": "Apollo GraphQL",
+    "ats": "ashby",
+    "token": "apollo-graphql",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
+  },
   "ashby:applied": {
     "name": "Applied Intuition",
     "ats": "ashby",
@@ -152,6 +159,13 @@
     "token": "atomic-financial",
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
+  },
+  "ashby:avoca": {
+    "name": "Avoca Ai",
+    "ats": "ashby",
+    "token": "avoca",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
   },
   "ashby:base-power": {
     "name": "Base Power",
@@ -1233,6 +1247,13 @@
     "added": "2026-12-07",
     "failures": 3
   },
+  "ashby:traba": {
+    "name": "Traba",
+    "ats": "ashby",
+    "token": "traba",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
+  },
   "ashby:trm-labs": {
     "name": "TRM Labs",
     "ats": "ashby",
@@ -1350,7 +1371,8 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "failures": 1
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1668,6 +1690,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:amperity": {
+    "name": "Amperity",
+    "ats": "greenhouse",
+    "token": "amperity",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
+  },
   "greenhouse:andgosystems": {
     "name": "Andgo Systems",
     "ats": "greenhouse",
@@ -1926,6 +1955,13 @@
     "token": "constantcontact",
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
+  },
+  "greenhouse:contentstack": {
+    "name": "Contentstack",
+    "ats": "greenhouse",
+    "token": "contentstack",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
   },
   "greenhouse:convera": {
     "name": "Convera",
@@ -2633,7 +2669,8 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "failures": 1
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3068,7 +3105,7 @@
     "token": "workboard",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:workera": {
     "name": "Workera AI",
@@ -3467,8 +3504,7 @@
     "ats": "personio",
     "token": "encentive",
     "found_via": "VC boards (Getro)",
-    "added": "2026-12-12",
-    "failures": 3
+    "added": "2026-12-16"
   },
   "personio:open": {
     "name": "&Open",
@@ -3679,6 +3715,13 @@
     "token": "youscience",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "smartrecruiters:abbvie": {
+    "name": "AbbVie",
+    "ats": "smartrecruiters",
+    "token": "AbbVie",
+    "found_via": "Remotive",
+    "added": "2026-12-16"
   },
   "smartrecruiters:acumatica": {
     "name": "Acumatica",
@@ -4099,6 +4142,13 @@
     "token": "prochant-us",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "workable:propeller": {
+    "name": "Propeller",
+    "ats": "workable",
+    "token": "propeller",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-16"
   },
   "workable:righthookdigital": {
     "name": "Right Hook Digital",
