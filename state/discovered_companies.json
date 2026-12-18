@@ -657,6 +657,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:ispeedtolead": {
+    "name": "iSpeedToLead",
+    "ats": "ashby",
+    "token": "ispeedtolead",
+    "found_via": "Remotive",
+    "added": "2026-12-18"
+  },
   "ashby:jerry.ai": {
     "name": "Jerry",
     "ats": "ashby",
@@ -867,6 +874,13 @@
     "token": "payscale",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "ashby:pencil": {
+    "name": "Pencil",
+    "ats": "ashby",
+    "token": "pencil",
+    "found_via": "Remotive",
+    "added": "2026-12-18"
   },
   "ashby:perk": {
     "name": "TravelPerk",
@@ -1126,6 +1140,13 @@
     "token": "socialscout",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:socket": {
+    "name": "Socket",
+    "ats": "ashby",
+    "token": "socket",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-18"
   },
   "ashby:socure": {
     "name": "Socure",
@@ -1407,7 +1428,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-15",
-    "failures": 2
+    "failures": 3
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1437,6 +1458,13 @@
     "token": "withwisdom",
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
+  },
+  "ashby:wordsmith": {
+    "name": "Wordsmith AI",
+    "ats": "ashby",
+    "token": "wordsmith",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-18"
   },
   "ashby:workyard": {
     "name": "Workyard",
@@ -1871,6 +1899,13 @@
     "token": "cafortune",
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
+  },
+  "greenhouse:calm": {
+    "name": "Calm",
+    "ats": "greenhouse",
+    "token": "calm",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-18"
   },
   "greenhouse:canonical": {
     "name": "Canonical",
@@ -2559,6 +2594,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-17"
   },
+  "greenhouse:mitratech": {
+    "name": "Mitratech",
+    "ats": "greenhouse",
+    "token": "mitratech",
+    "found_via": "Remotive",
+    "added": "2026-12-18"
+  },
   "greenhouse:mixpanel": {
     "name": "Mixpanel",
     "ats": "greenhouse",
@@ -2733,7 +2775,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-15",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3244,8 +3286,7 @@
     "ats": "lever",
     "token": "airslate",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-06",
-    "failures": 1
+    "added": "2026-12-06"
   },
   "lever:anchorage": {
     "name": "Anchorage",
@@ -3582,7 +3623,7 @@
     "token": "encentive",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-16",
-    "failures": 1
+    "failures": 2
   },
   "personio:open": {
     "name": "&Open",
