@@ -671,6 +671,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "ashby:kaizenlabs": {
+    "name": "Kaizen",
+    "ats": "ashby",
+    "token": "kaizenlabs",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-19"
+  },
   "ashby:kayak": {
     "name": "KAYAK",
     "ats": "ashby",
@@ -775,6 +782,13 @@
     "token": "n8n",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:nace.ai": {
+    "name": "Nace.AI",
+    "ats": "ashby",
+    "token": "nace.ai",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-19"
   },
   "ashby:netspend-careers-page": {
     "name": "Netspend",
@@ -1427,8 +1441,7 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-15",
-    "failures": 3
+    "added": "2026-12-19"
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1739,6 +1752,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "greenhouse:algolia": {
+    "name": "Algolia",
+    "ats": "greenhouse",
+    "token": "algolia",
+    "found_via": "Remotive",
+    "added": "2026-12-19"
+  },
   "greenhouse:allego": {
     "name": "Allego",
     "ats": "greenhouse",
@@ -1794,6 +1814,13 @@
     "token": "applovin",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "greenhouse:arcboatcompany": {
+    "name": "Arc",
+    "ats": "greenhouse",
+    "token": "arcboatcompany",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-19"
   },
   "greenhouse:arvaintelligence": {
     "name": "Arva Intelligence",
@@ -2005,6 +2032,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "greenhouse:comfrt": {
+    "name": "Comfrt",
+    "ats": "greenhouse",
+    "token": "comfrt",
+    "found_via": "Remotive",
+    "added": "2026-12-19"
+  },
   "greenhouse:commercetools": {
     "name": "commercetools",
     "ats": "greenhouse",
@@ -2060,6 +2094,13 @@
     "token": "corelight",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "greenhouse:coreview": {
+    "name": "CoreView",
+    "ats": "greenhouse",
+    "token": "coreview",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-19"
   },
   "greenhouse:coursera": {
     "name": "Coursera",
@@ -2774,8 +2815,7 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-15",
-    "failures": 3
+    "added": "2026-12-19"
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -2874,6 +2914,13 @@
     "token": "rithumliboard",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "greenhouse:roller": {
+    "name": "ROLLER",
+    "ats": "greenhouse",
+    "token": "roller",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-19"
   },
   "greenhouse:saasgroup": {
     "name": "saas.group",
@@ -3337,6 +3384,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-10"
   },
+  "lever:canarytechnologies": {
+    "name": "Canary Technologies",
+    "ats": "lever",
+    "token": "canarytechnologies",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-19"
+  },
   "lever:charitywater": {
     "name": "charity: water",
     "ats": "lever",
@@ -3623,7 +3677,7 @@
     "token": "encentive",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-16",
-    "failures": 2
+    "failures": 3
   },
   "personio:open": {
     "name": "&Open",
