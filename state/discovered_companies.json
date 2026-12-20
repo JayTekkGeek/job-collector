@@ -279,6 +279,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:classpass": {
+    "name": "ClassPass",
+    "ats": "ashby",
+    "token": "ClassPass",
+    "found_via": "Jobspresso",
+    "added": "2026-12-20"
+  },
   "ashby:clickhouse": {
     "name": "ClickHouse",
     "ats": "ashby",
@@ -740,6 +747,13 @@
     "token": "meter",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:mindbody": {
+    "name": "Playlist",
+    "ats": "ashby",
+    "token": "mindbody",
+    "found_via": "Jobspresso",
+    "added": "2026-12-20"
   },
   "ashby:mintlify": {
     "name": "Mintlify",
@@ -1441,7 +1455,8 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "failures": 1
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2815,7 +2830,8 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "failures": 1
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -4063,6 +4079,13 @@
     "token": "sportradar",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "smartrecruiters:swiggy": {
+    "name": "Swiggy",
+    "ats": "smartrecruiters",
+    "token": "SWIGGY",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-20"
   },
   "smartrecruiters:thenielsencompany": {
     "name": "Nielsen",
