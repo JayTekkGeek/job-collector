@@ -1,11 +1,700 @@
 {
-  "generated_at": "2026-12-20T15:50:21+00:00",
-  "run_date": "2026-12-20",
+  "generated_at": "2026-12-21T19:58:16+00:00",
+  "run_date": "2026-12-21",
   "window_days": 7,
-  "count": 101,
-  "new_today": 21,
+  "count": 114,
+  "new_today": 24,
   "carried_over": 0,
   "roles": [
+    {
+      "id": "customer-io-customer-success-manager-scale",
+      "company": "Customer.io",
+      "title": "Customer Success Manager, Scale",
+      "role_type": "Customer Success",
+      "url": "https://job-boards.greenhouse.io/customerio/jobs/8505928",
+      "ats": "greenhouse",
+      "location": "Americas Remote",
+      "work_mode": "Remote",
+      "pay": "$65,000 - $70,000",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "1-3 years in customer success, account management, support, or a related customer-facing",
+      "tools": [
+        "Salesforce",
+        "Gainsight",
+        "Vitally",
+        "Customer.io",
+        "Outreach",
+        "Zoom"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Greenhouse"
+      ],
+      "board_links": {},
+      "flags": [],
+      "description_excerpt": "About Customer.io Over 9,000 companies, from scrappy startups to global brands, use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. About the role Hi, my name is Murray, Director, Customer Success at Customer.io , and I'm looking for a Scale Customer Success Manager to join our Global Scale team. You'll own a large 1:many book of customers and use data, signals, and scalable outreach"
+    },
+    {
+      "id": "alphasense-account-manager-life-sciences",
+      "company": "AlphaSense",
+      "title": "Account Manager, Life Sciences",
+      "role_type": "Account Manager",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8885511002",
+      "ats": "greenhouse",
+      "location": "Remote - United States",
+      "work_mode": "Remote",
+      "pay": "$100,000 — $120,000",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "at least three years of experience in an account management role where you owned retention and growt",
+      "tools": [
+        "Excel",
+        "Outreach"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Greenhouse"
+      ],
+      "board_links": {},
+      "flags": [],
+      "description_excerpt": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and "
+    },
+    {
+      "id": "red-oak-isd-key-client-success-manager",
+      "company": "Red Oak ISD",
+      "title": "Key Client Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://jobs.ashbyhq.com/red-oak/9d317af9-2c1f-4c7b-a9b6-248709dfd843",
+      "ats": "ashby",
+      "location": "Austin HQ (United States)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Salesforce",
+        "Gong"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Ashby"
+      ],
+      "board_links": {},
+      "flags": [
+        "years_unknown"
+      ],
+      "description_excerpt": "OVERVIEW Red Oak is the sole-source, integrated compliance and distribution platform for regulated financial services. 37 of the top 40 global asset managers are Red Oak clients, including Fidelity, BNY, Blackstone, and JP Morgan, across $101 trillion in AUM. We're one of the fastest-growing companies in compliance tech. Our mission: we give compliance the speed to say yes, so growth never has to wait. This is the second of two Key CSM seats covering Tier 1 — Red Oak's most complex, highest-value customer relationships. You'll own an assigned book of these accounts end to end — success plans, "
+    },
+    {
+      "id": "threshold-360-customer-success-manager",
+      "company": "Threshold 360",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://www.careerhound.io/remote/jobs/customer-success/",
+      "ats": "",
+      "location": "Remote",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Career Hound"
+      ],
+      "board_links": {
+        "Career Hound": "https://www.careerhound.io/remote/jobs/customer-success/"
+      },
+      "flags": [
+        "years_unknown",
+        "region_unclear",
+        "board_link_only"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "workjam-customer-success-manager",
+      "company": "WorkJam",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://www.careerhound.io/remote/jobs/customer-success/",
+      "ats": "",
+      "location": "Remote",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Career Hound"
+      ],
+      "board_links": {
+        "Career Hound": "https://www.careerhound.io/remote/jobs/customer-success/"
+      },
+      "flags": [
+        "years_unknown",
+        "region_unclear",
+        "board_link_only"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "keywords-studios-customer-success-manager",
+      "company": "Keywords Studios",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://remotive.com/remote/jobs/customer-service/customer-success-manager-6957646",
+      "ats": "",
+      "location": "Remote (IE)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3+ years of experience supporting Game Industry customers",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Remotive"
+      ],
+      "board_links": {
+        "Remotive": "https://remotive.com/remote/jobs/customer-service/customer-success-manager-6957646"
+      },
+      "flags": [
+        "region_unclear",
+        "board_link_only"
+      ],
+      "description_excerpt": "Role Description The Customer Success Manager will be responsible for driving product adoption and supporting customer retention and growth across a portfolio of mid-market clients. Working in close partnership with Account Managers, this role focuses on enabling customers to achieve their business objectives through effective use of the Helpshift platform, delivering measurable outcomes through a data-driven and strategic approach. As part of a global organization, the role requires strong cross-functional collaboration across diverse teams and cultures. The ideal candidate brings demonstrate"
+    },
+    {
+      "id": "a-level-crm-manager",
+      "company": "A-LEVEL",
+      "title": "CRM Manager",
+      "role_type": "Lifecycle / Email",
+      "url": "https://remotive.com/remote/jobs/marketing/crm-manager-6957514",
+      "ats": "",
+      "location": "Remote (DE; CH; AT)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Excel",
+        "Klaviyo"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Remotive"
+      ],
+      "board_links": {
+        "Remotive": "https://remotive.com/remote/jobs/marketing/crm-manager-6957514"
+      },
+      "flags": [
+        "years_unknown",
+        "state_limited_check",
+        "board_link_only"
+      ],
+      "description_excerpt": "Role Description Du baust als erste CRM-Person das Retention-Ressort einer Supplement-Marke mit über 200.000 Kund:innen auf — von null, mit eigenem Budget und Tool-Stack. Über 200.000 Menschen haben bei Wehle Sports, eine Marke der Supplement Hub Gruppe, schon bestellt. Die Marke wächst im Direktgeschäft um rund 60 % pro Jahr — getragen vor allem von der Neukundengewinnung. Was nach dem ersten Kauf passiert, wurde bisher über Agenturen gesteuert. Genau dort liegt der nächste große Hebel: Die ersten 90 Tage nach dem Erstkauf entscheiden, ob aus Kund:innen Stammkund:innen werden. Dafür gibt es d"
+    },
+    {
+      "id": "valtech-marketing-automation-specialist",
+      "company": "Valtech",
+      "title": "Marketing Automation Specialist",
+      "role_type": "Lifecycle / Email",
+      "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5079633101",
+      "ats": "greenhouse",
+      "location": "Remote (MK)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "At least 2 years of experience working on an enterprise-level marketing automation platform eg M",
+      "tools": [
+        "Salesforce",
+        "Marketo"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Remotive"
+      ],
+      "board_links": {
+        "Remotive": "https://remotive.com/remote/jobs/marketing/marketing-automation-specialist-6957983"
+      },
+      "flags": [
+        "region_unclear"
+      ],
+      "description_excerpt": "Role Description We are looking for a Marketing Automation Consultant to join our global team of 6,000 professionals in more than 60 offices worldwide. As our newest member of the MarTech team, you’ll be spearheading our efforts within marketing automation and AI, and empowering marketing teams worldwide. Within the Martech team, we take care of streamlining processes across marketing and sales, automate manual workflows, and set up measurement tools that generate actionable insights. We manage a multi-product ecosystem that contributes to Valtech's bottom line. The tech stack covers our websi"
+    },
+    {
+      "id": "payjunction-manager-account-management",
+      "company": "PayJunction",
+      "title": "Manager, Account Management",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/payjunction/jobs/manager-account-management",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$135K–$150K/yr",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Salesforce",
+        "Outreach"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/payjunction/jobs/manager-account-management"
+      },
+      "flags": [
+        "years_unknown",
+        "board_link_only"
+      ],
+      "description_excerpt": "We read every application. No AI screening. A real person reviews your materials. PayJunction is seeking a Manager of Account Management to coach a small account management team and build the systems and processes that keep and grow the merchants behind billions of dollars in payments a year. Why PayJunction ? PayJunction is relentless and emphatical about helping others. We exist to drive the success of our partners. Specifically, the developers who connect to us, businesses who process payments through us, and all of our team members who work with us at PayJunction . We believe dreams inspir"
+    },
+    {
+      "id": "cehas-plan-administrators-employee-benefits-account-manager",
+      "company": "CEHAS Plan Administrators",
+      "title": "Employee Benefits Account Manager",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/cehas-plan-administrators-llc/jobs/employee-benefits-account-manager",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$60K–$65K/yr",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Excel"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/cehas-plan-administrators-llc/jobs/employee-benefits-account-manager"
+      },
+      "flags": [
+        "years_unknown",
+        "board_link_only"
+      ],
+      "description_excerpt": "Reports To: Director of Implementation & Account Management Department: Plan Operations Location: Remote About CEHAS CEHAS Plan Administrators is a full-service, technology-first third-party administrator focused on making healthcare work better for America’s workforce. We help partners and employers provide practical healthcare solutions for working people and their families. Our mission is to simplify healthcare through technology that improves plan delivery and helps reduce unnecessary costs without losing sight of the people using it. Inside CEHAS this role is called the SIMRP Account Mana"
+    },
+    {
+      "id": "amerisourcebergen-account-coordinator",
+      "company": "AmerisourceBergen",
+      "title": "Account Coordinator",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/amerisourcebergen/jobs/account-coordinator",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$52K–$82K/yr",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3+ years of experience in customer support, customer service, account management, client",
+      "tools": [
+        "Salesforce",
+        "HubSpot"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/amerisourcebergen/jobs/account-coordinator"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "Our team members are at the heart of everything we do. At Cencora, we are united in our responsibility to create healthier futures, and every person here is essential to us being able to deliver on that purpose. If you want to make a difference at the center of health, come join our innovative company and help us improve the lives of people and animals everywhere. Apply today! Job Details The Account Coordinator (AC) will manage the day-to-day operational needs of CRLTC customers by owning requests through resolution, conducting research, engaging the appropriate internal partners, maintaining"
+    },
+    {
+      "id": "sisense-customer-success-manager",
+      "company": "Sisense",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://jobs.ashbyhq.com/sisense/bc191477-f0b5-494c-b88d-a4b08fc8bd32/application",
+      "ats": "ashby",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$55K–$90K/yr",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "Minimum of 1-3 years of experience as a CSM, with a proven track record of supporting small/mid-scal",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Jobspresso"
+      ],
+      "board_links": {
+        "Jobspresso": "https://jobspresso.co/job/customer-success-manager-sisense/"
+      },
+      "flags": [],
+      "description_excerpt": "About Sisense Sisense is a leading AI-powered Analytics Platform as a Service (AnPaaS) that empowers product teams and developers to embed conversational, predictive, and agentic intelligence directly into applications and workflows. Our API-first, developer-first platform turns complex data into faster, smarter, actionable decisions for over 2,000 global customers across industries. With our cutting-edge AI portfolio, including the Sisense Intelligence assistant, automated narratives, and advanced machine learning modeling, we are accelerating the future of embedded analytics at scale. Why yo"
+    },
+    {
+      "id": "podium-regional-customer-success-manager-automotive",
+      "company": "Podium",
+      "title": "Regional Customer Success Manager (Automotive)",
+      "role_type": "Customer Success",
+      "url": "https://job-boards.greenhouse.io/podium81/jobs/8260073?utm_source=jobspresso",
+      "ats": "greenhouse",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2+ years in a customer-facing role, such as Customer Success Manager, Account Manager, o",
+      "tools": [
+        "Segment"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Jobspresso"
+      ],
+      "board_links": {
+        "Jobspresso": "https://jobspresso.co/job/regional-customer-success-manager-automotive-podium/"
+      },
+      "flags": [],
+      "description_excerpt": "At Podium, we build an AI Workforce that helps local businesses turn every conversation into revenue. More than 60,000 businesses across Auto, Home Services, and Aesthetics trust Podium to drive growth 24/7, from capturing new leads to re-engaging past customers. Two and a half years ago, we made a deliberate shift from building software for local businesses to building AI Employees that work for them. Every local business struggles to answer every call, lead, and follow-up. Our AI Operating System and AI Workforce fill that gap. We’ve crossed $150M in AI ARR, deployed more than 20,000 AI Empl"
+    },
+    {
+      "id": "web-travel-group-customer-success-manager",
+      "company": "Web Travel Group",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://builtin.com/job/customer-success-manager/13818416",
+      "ats": "",
+      "location": "United States (Remote)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Built In"
+      ],
+      "board_links": {
+        "Built In": "https://builtin.com/job/customer-success-manager/13818416"
+      },
+      "flags": [
+        "years_unknown",
+        "board_link_only"
+      ],
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Web Travel Group Jobs Customer Success Manager Web Travel Group Customer Success Manager Posted 53 Minutes Ago Hiring Remotely in United States Remote Entry level eCommerce • Travel The Role Manage B2B customer accounts from onboarding through ongoing development across North America. Responsibilities include driving account activation, supporting API integrations, optimizing trading performance, identifying revenue opportunities, maintaining customer relationships, and coordinating with cross-functional teams. The role uses custo"
+    },
+    {
+      "id": "hirevue-customer-success-manager-fully-remote-us",
+      "company": "HireVue",
+      "title": "Customer Success Manager | Fully Remote US",
+      "role_type": "Customer Success",
+      "url": "https://builtin.com/job/customer-success-manager-fully-remote-us/13817862",
+      "ats": "",
+      "location": "Sandy, UT, USA (In-Office or Remote)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2+ years in Customer Success, Account Management, SaaS/Tech consulting, or project/chang",
+      "tools": [
+        "Salesforce"
+      ],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Built In"
+      ],
+      "board_links": {
+        "Built In": "https://builtin.com/job/customer-success-manager-fully-remote-us/13817862"
+      },
+      "flags": [
+        "state_limited_check",
+        "board_link_only"
+      ],
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers HireVue Jobs Customer Success Manager | Fully Remote US HireVue Customer Success Manager | Fully Remote US Posted An Hour Ago Be an Early Applicant Hiring Remotely in Sandy, UT, USA In-Office or Remote Junior Artificial Intelligence • HR Tech • Software The Role Manage adoption, retention, and growth for a portfolio of 200+ mid-market SaaS customers. Develop scalable customer programs, use data-driven interventions, handle inquiries and escalations, maintain Salesforce records, and improve customer experience metrics. Advise custo"
+    },
+    {
+      "id": "freudenberg-group-account-manager",
+      "company": "Freudenberg Group",
+      "title": "Account Manager",
+      "role_type": "Account Manager",
+      "url": "https://builtin.com/job/account-manager/13820472",
+      "ats": "",
+      "location": "United States of America (Remote)",
+      "work_mode": "Remote",
+      "pay": "120K-120K/yr",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Built In"
+      ],
+      "board_links": {
+        "Built In": "https://builtin.com/job/account-manager/13820472"
+      },
+      "flags": [
+        "years_unknown",
+        "board_link_only"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "fortive-regional-account-manager-northeast",
+      "company": "Fortive",
+      "title": "Regional Account Manager - Northeast",
+      "role_type": "Account Manager",
+      "url": "https://builtin.com/job/regional-account-manager-northeast/13818984",
+      "ats": "",
+      "location": "2 Locations (In-Office or Remote)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Built In"
+      ],
+      "board_links": {
+        "Built In": "https://builtin.com/job/regional-account-manager-northeast/13818984"
+      },
+      "flags": [
+        "years_unknown",
+        "region_unclear",
+        "board_link_only"
+      ],
+      "description_excerpt": ""
+    },
+    {
+      "id": "human-interest-customer-success-advocate",
+      "company": "Human Interest",
+      "title": "Customer Success Advocate",
+      "role_type": "Customer Success",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8502268",
+      "ats": "greenhouse",
+      "location": "United States, Remote",
+      "work_mode": "Remote",
+      "pay": "$60,000 - $65,000",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "1-3 years of 401(k) Industry experience QKA certification recommended will need to obtain",
+      "tools": [],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Greenhouse",
+        "JustRemote",
+        "Built In"
+      ],
+      "board_links": {
+        "JustRemote": "https://justremote.co/remote-customer-service-jobs/customer-success-advocate-human-interest",
+        "Built In": "https://builtin.com/job/customer-success-advocate/13807785"
+      },
+      "flags": [],
+      "description_excerpt": "Human Interest is on a mission to ensure that people in all lines of work have access to retirement benefits. Nearly half of all working Americans are not saving enough for their future. Too often it’s because they are employed by a company that doesn’t offer a retirement plan. Human Interest is changing that by making it affordable and accessible for small and medium-sized businesses to offer employees a path to financial independence through retirement savings. We’re a high-growth tech company changing the retirement industry. We are backed by a number of investors. Most recently, this inclu"
+    },
+    {
+      "id": "everbridge-account-manager",
+      "company": "Everbridge",
+      "title": "Account Manager",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/everbridge/jobs/account-manager-7614736804",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$84K–$100K/yr",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/everbridge/jobs/account-manager-7614736804"
+      },
+      "flags": [
+        "years_unknown",
+        "board_link_only"
+      ],
+      "description_excerpt": "Everbridge seeks an experienced and customer-focused Account Manager to take ownership of retaining and renewing existing accounts. The AM will develop strategic relationships at multiple levels within customer accounts. The AM will need to maintain a keen understanding of customers’ businesses and service requirements to ensure the alignment of the Everbridge suite of products. The role is essential for the success of Everbridge ’s largest and most strategic accounts and is held accountable for the customer’s satisfaction and successful deployment of the platform. The goal is to retain the cu"
+    },
+    {
+      "id": "guideline-customer-success-manager",
+      "company": "Guideline",
+      "title": "Customer Success Manager",
+      "role_type": "Customer Success",
+      "url": "https://himalayas.app/companies/guideline/jobs/customer-success-manager",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "3+ years",
+      "years_asked": 3,
+      "years_phrase": "3–5 years of experience in a customer-facing role, ideally in B2B SaaS customer success,",
+      "tools": [
+        "Salesforce",
+        "Jira",
+        "Excel",
+        "Pendo",
+        "Gong"
+      ],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/guideline/jobs/customer-success-manager"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "About Guideline Guideline is a global provider of ad intelligence and media plan management technology, powering the strategy, planning, and management of advertising buying and selling for the world’s leading enterprises. Our solutions deliver the industry’s most comprehensive and timely insights, enabling publishers, agencies, brands, investors, and consulting firms to optimize media performance and drive superior business outcomes. Guideline ’s proprietary spend and pricing data represents approximately $200 billion in annual media investment across 65 countries, providing the most complete"
+    },
+    {
+      "id": "nps-prism-account-specialist-internal-partnerships",
+      "company": "NPS Prism",
+      "title": "Account Specialist, Internal Partnerships",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/nps-prism/jobs/account-specialist-internal-partnerships",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2+ years of experience in corporate strategy, client success or account management, a re",
+      "tools": [
+        "HubSpot",
+        "Excel"
+      ],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/nps-prism/jobs/account-specialist-internal-partnerships"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "ABOUT THE JOB Remote job based in the USA. WHO WE ARE & WHAT MAKES US A GREAT PLACE TO WORK NPS Prism , owned by Bain & Company, is a leading cloud-based CX benchmarking platform. We provide actionable insights that help clients create exceptional customer experiences. Since our launch in 2019, we've grown to over 200 team members and serve clients worldwide. As part of Bain & Company, recognized globally for its great work environment, we value diversity, inclusion, and collaboration. We nurture exceptional talent, helping you thrive both professionally and personally. WHERE YOU'LL FIT WITHIN"
+    },
+    {
+      "id": "jane-technologies-account-manager-brand-media",
+      "company": "Jane Technologies",
+      "title": "Account Manager, Brand Media",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/jane-technologies/jobs/account-manager-brand-media",
+      "ats": "",
+      "location": "Canada, United States",
+      "work_mode": "Remote",
+      "pay": "$75K–$98K/yr",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2-5 years of experience in advertising, media, or ad tech Experience with CRM platforms a",
+      "tools": [
+        "Excel"
+      ],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/jane-technologies/jobs/account-manager-brand-media"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "Company Overview: Jane Technologies is an MIT-founded eCommerce company in the cannabis industry experiencing rapid growth. We believe in cannabis's ability to bring well-being, health, and love to the world, and our mission is to bring confidence to the online cannabis shopping experience. Our platform connects consumers with local dispensaries and brands, creating a seamless shopping experience and delivering industry-leading insights to our retail, brand, and integration partners. Dispensaries use Jane to sell cannabis products compliantly and efficiently. Brands plug into the platform to r"
+    },
+    {
+      "id": "classpass-corporate-account-manager",
+      "company": "ClassPass",
+      "title": "Corporate Account Manager",
+      "role_type": "Account Manager",
+      "url": "https://jobs.ashbyhq.com/ClassPass/ea304e4d-d168-49eb-9f6a-827cdb3c9a08",
+      "ats": "ashby",
+      "location": "United States - Remote",
+      "work_mode": "Remote",
+      "pay": "$52,125 – $69,500 • Offers Commission",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2+ years of experience in account management or a sales-related role",
+      "tools": [
+        "Salesforce"
+      ],
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Ashby"
+      ],
+      "board_links": {},
+      "flags": [],
+      "description_excerpt": "At Playlist, life's richest moments happen when people step away from screens to move, connect, explore, and play. We're building the definitive platform for intentional living, connecting people with inspiring experiences in fitness, wellness, and beyond. With popular brands like Mindbody and ClassPass, Playlist empowers businesses and individuals, making it effortless for aspirations to become actions. Join us in reshaping technology's role to foster meaningful, real-world connections. ClassPass offers thousands of fitness and wellness experiences worldwide, helping people lead active, balan"
+    },
+    {
+      "id": "rippling-implementation-manager-hr-services",
+      "company": "Rippling",
+      "title": "Implementation Manager, HR Services",
+      "role_type": "Customer Success",
+      "url": "https://ats.rippling.com/rippling/jobs/52d5cdbb-a959-4e8e-8ee0-c8af5c06a23c",
+      "ats": "rippling",
+      "location": "Remote (United States)",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [],
+      "posted": null,
+      "first_seen": "2026-12-21",
+      "found_on": [
+        "Rippling"
+      ],
+      "board_links": {},
+      "flags": [
+        "years_unknown",
+        "no_date"
+      ],
+      "description_excerpt": ""
+    },
     {
       "id": "exponent-partners-client-engagement-manager",
       "company": "Exponent Partners",
@@ -152,94 +841,6 @@
       "description_excerpt": "Papa is the most comprehensive and strategic in-home care platform, connecting health plan members and employees with highly vetted companions called Papa Pals. Our core companion care model provides personalized, hyper-local support on a national scale, addressing the root social needs that impact a person's health and well-being. Papa Plus builds on this foundation by combining companion care with targeted quality programs to create a single, comprehensive benefit. Built on human connection and validated through millions of visits and dozens of studies, Papa ’s first-of-its-kind care model h"
     },
     {
-      "id": "rankings-io-account-manager-digital-marketing",
-      "company": "Rankings.io",
-      "title": "Account Manager (Digital Marketing)",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/rankings-io/jobs/account-manager-digital-marketing-1393369305",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$70K–$85K/yr",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2-3 years of experience in an Account Management role within a digital marketing agency",
-      "tools": [
-        "Zoom"
-      ],
-      "posted": "2026-12-20",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/rankings-io/jobs/account-manager-digital-marketing-1393369305"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "Description If you thrive on turning client relationships into measurable growth, this role is built for you. We're seeking a proactive and strategic Digital Agency Account Manager to oversee a dedicated client portfolio. In this role, you will be instrumental in fostering strong client relationships, facilitating clear communication across teams, and identifying strategic opportunities to optimize campaign return on investment. While our specialized teams manage campaign build-out, fulfillment and execution, your expertise will be crucial in analyzing account performance and developing innova"
-    },
-    {
-      "id": "nantworks-account-manager-remote-airstrip",
-      "company": "NantWorks",
-      "title": "Account Manager | Remote | AirStrip",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/nantworks/jobs/account-manager-remote-airstrip",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$61K–$78K/yr",
-      "experience": "3+ years",
-      "years_asked": 3,
-      "years_phrase": "3 years’ experience in related field Sales and Account Management experience preferred",
-      "tools": [
-        "Salesforce",
-        "Excel"
-      ],
-      "posted": "2026-12-20",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/nantworks/jobs/account-manager-remote-airstrip"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "AirStrip is adding an Account Manager to our product development team. As an Account Manager you foster and manage the relationship with our clients and are responsible for advancing the utilization and operational efficiency of AirStrip systems and solutions. In this role, you'll ensure the services and support that you provide contribute to the success of our Company mission. You'll gain fulfillment by coordinating with and supporting the account and project management activities required to deliver valuable relevant solutions and you'll directly impact the development of project schedules a"
-    },
-    {
-      "id": "cargill-account-manager-wayzata-minnesota-us-united-states",
-      "company": "Cargill",
-      "title": "Account Manager (Open to remote in the US) (Wayzata, Minnesota, US United States",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/cargill/jobs/account-manager-open-to-remote-in-the-us-wayzata-minnesota-us-united-states",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$80K–$110K/yr",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "Minimum two years of sales experience, preferably in food ingredients or a related industry Stron",
-      "tools": [
-        "Salesforce"
-      ],
-      "posted": "2026-12-20",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/cargill/jobs/account-manager-open-to-remote-in-the-us-wayzata-minnesota-us-united-states"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "Cargill is a family company committed to providing food and agricultural solutions to nourish the world in a safe, responsible, and sustainable way. We sit at the heart of the supply chain, partnering with producers and customers to source, make and deliver products that are vital for living. By providing customers with life’s essentials, we enable businesses to grow, communities to prosper, and consumers to live well. This position is in our Food Enterprise where we are committed to serving food manufacturers, food service customers, and retailers with a complete range of innovative ingredien"
-    },
-    {
       "id": "talkny-therapy-recruiting-and-onboarding-specialist",
       "company": "TalkNY Therapy",
       "title": "Recruiting and Onboarding Specialist",
@@ -349,35 +950,6 @@
         "board_link_only"
       ],
       "description_excerpt": "Who is PureCars ? PureCars is transforming automotive marketing through advanced audience management, customer data curation, and AI-driven intelligence. We help dealerships and OEMs move beyond standard ad placement toward strategic insight and activation, so they can build deeper customer connections and run high-precision marketing in a fast-changing industry. With more than 19 years of expertise, we’re a certified provider for 30+ OEMs across the U.S. and Canada and the trusted partner of North America’s largest dealer groups. Behind that work is a team of curious, driven people who like s"
-    },
-    {
-      "id": "fuze-health-customer-success-manager",
-      "company": "Fuze Health",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://www.careerhound.io/remote/jobs/customer-success/",
-      "ats": "",
-      "location": "Washington & United States (remote)",
-      "work_mode": "Remote",
-      "pay": "$108,800–$136,000 YEAR",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Career Hound"
-      ],
-      "board_links": {
-        "Career Hound": "https://www.careerhound.io/remote/jobs/customer-success/"
-      },
-      "flags": [
-        "years_unknown",
-        "state_limited_check",
-        "board_link_only"
-      ],
-      "description_excerpt": ""
     },
     {
       "id": "cordance-onboarding-specialist",
@@ -500,23 +1072,20 @@
       "description_excerpt": "Become a part of our caring community With over 10 million sales interactions each year, Humana understands that while great products are important, it’s the quality of our service that truly defines us. We know that when our members and prospects have delightful and memorable experiences, it strengthens their connection with us and enables us to deliver on our purpose of helping people achieve their best health. After all, a health services company that has multiple ways to improve the lives of its customers is uniquely positioned to put those customers at the center of everything it does. Hu"
     },
     {
-      "id": "esko-customer-success-manager-mid-market-west-usa",
-      "company": "Esko",
-      "title": "Customer Success Manager, Mid-Market - West USA",
+      "id": "bennie-customer-experience-manager-select-market",
+      "company": "Bennie",
+      "title": "Customer Experience Manager, Select Market",
       "role_type": "Customer Success",
-      "url": "https://himalayas.app/companies/esko/jobs/customer-success-manager-mid-market-west-usa",
+      "url": "https://himalayas.app/companies/bennie/jobs/customer-experience-manager-select-market",
       "ats": "",
       "location": "United States",
       "work_mode": "Remote",
-      "pay": "$67K–$75K/yr",
+      "pay": "$85K–$110K/yr",
       "experience": "3+ years",
       "years_asked": 3,
-      "years_phrase": "3–5 years of experience in Customer Success, Account Management, or a similar client-faci",
+      "years_phrase": "3 years of benefit account management experience supporting a benefit consulting team w",
       "tools": [
-        "Salesforce",
-        "Gainsight",
-        "ChurnZero",
-        "Segment"
+        "Excel"
       ],
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
@@ -524,12 +1093,12 @@
         "Himalayas"
       ],
       "board_links": {
-        "Himalayas": "https://himalayas.app/companies/esko/jobs/customer-success-manager-mid-market-west-usa"
+        "Himalayas": "https://himalayas.app/companies/bennie/jobs/customer-experience-manager-select-market"
       },
       "flags": [
         "board_link_only"
       ],
-      "description_excerpt": "Imagine yourself… Doing meaningful work that makes an everyday impact on the world around you Growing your expertise and expanding your skillset with every project Collaborating with a vibrant, inclusive, global team It’s all possible with a role at Esko . Esko , a Veralto company, is a global provider of integrated software and hardware solutions that accelerate the go-to-market process of packaged goods. Our integrated platform and comprehensive tools empower retailers, pre-media and trade shops, manufacturers, and converters to manage best-in-class packaging design and print processes. Inno"
+      "description_excerpt": "About Bennie Bennie () is an employee benefits services and technology firm that helps companies create a healthier workplace. Bennie provides services and technology that are beyond what growing companies typically receive, yet exactly what they need. Bennie has built the ultimate benefits platform that connects disparate systems across the benefits supply chain to deliver a complete experience for employees, employers, and partners. Bennie ’s technology, benefit plans, and service model are designed to enable employers and their employees to experience best-in-class outcomes that reduce over"
     },
     {
       "id": "jonas-software-account-manager",
@@ -561,85 +1130,33 @@
       "description_excerpt": "Job Description: Company Profile AscenteVMS Software Group, a division of The CORA Group, is a leading provider of enterprise software for service and construction contractors, including HVAC, Plumbing, PEI (Petroleum Equipment Installation), and other trades. Our platform brings together field operations and back-office processes into a single, integrated system, combining service management, dispatching, job costing, inventory, payroll, and full accounting functionality. This enables our clients to streamline operations, improve communication, and gain real-time visibility into their busines"
     },
     {
-      "id": "eso-account-manager",
-      "company": "ESO",
-      "title": "Account Manager",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/eso/jobs/account-manager",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "Not listed",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2+ years in SaaS direct selling or account management role · Ability to meet and exceed",
-      "tools": [],
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/eso/jobs/account-manager"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "How You’ll Support Our Mission: As an Account Manager (AM), you are directly responsible for managing the ongoing relationship and upsell opportunities with our existing customer base within the EMS healthcare market. Your focus will be to ensure their continued success with ESO and you will engage in networking and lead generation activities to grow existing business and develop sales pipeline. This role will report to the Director of Sales (East) What You’ll be Doing - the day to day: · Manage a sales pipeline for a territory of named accounts in the United States. · Build and maintain relat"
-    },
-    {
-      "id": "bennie-customer-experience-manager-select-market",
-      "company": "Bennie",
-      "title": "Customer Experience Manager, Select Market",
+      "id": "epiq-associate-customer-success-manager",
+      "company": "Epiq",
+      "title": "Associate Customer Success Manager",
       "role_type": "Customer Success",
-      "url": "https://himalayas.app/companies/bennie/jobs/customer-experience-manager-select-market",
+      "url": "https://himalayas.app/companies/epiq/jobs/associate-customer-success-manager",
       "ats": "",
       "location": "United States",
       "work_mode": "Remote",
-      "pay": "$85K–$110K/yr",
-      "experience": "3+ years",
-      "years_asked": 3,
-      "years_phrase": "3 years of benefit account management experience supporting a benefit consulting team w",
+      "pay": "$80K–$90K/yr",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "1–2 years of experience in customer success, account management, client services, custome",
       "tools": [
-        "Excel"
+        "Salesforce"
       ],
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-20",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/bennie/jobs/customer-experience-manager-select-market"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "About Bennie Bennie () is an employee benefits services and technology firm that helps companies create a healthier workplace. Bennie provides services and technology that are beyond what growing companies typically receive, yet exactly what they need. Bennie has built the ultimate benefits platform that connects disparate systems across the benefits supply chain to deliver a complete experience for employees, employers, and partners. Bennie ’s technology, benefit plans, and service model are designed to enable employers and their employees to experience best-in-class outcomes that reduce over"
-    },
-    {
-      "id": "algolia-customer-success-manager",
-      "company": "Algolia",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://job-boards.greenhouse.io/algolia/jobs/6288672004",
-      "ats": "greenhouse",
-      "location": "Remote (US)",
-      "work_mode": "Remote",
-      "pay": "usd 115,000 - 145,000 per year",
-      "experience": "3+ years",
-      "years_asked": 3,
-      "years_phrase": "3+ years relevant work experience in customer success, account management, digital consu",
-      "tools": [],
-      "posted": "2026-12-20",
+      "posted": "2026-12-21",
       "first_seen": "2026-12-19",
       "found_on": [
-        "Remotive"
+        "Himalayas"
       ],
       "board_links": {
-        "Remotive": "https://remotive.com/remote/jobs/customer-service/customer-success-manager-6950112"
+        "Himalayas": "https://himalayas.app/companies/epiq/jobs/associate-customer-success-manager"
       },
-      "flags": [],
-      "description_excerpt": "Role Description At Algolia, we are passionate about our customers so we’re looking for an all star Customer Success Manager who is ready to join our team and help support our growing AMER customer base. We’re looking for a strategic, business-minded Customer Success Manager with direct ecommerce experience who thrives in a fast-paced, customer-first environment. In this role, you’ll partner with our most strategic customers as their trusted business consultant, helping them turn Algolia’s platform into measurable business outcomes such as conversion, average order value, product discoverabili"
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "At Epiq , your work contributes to complex, global legal outcomes. You’ll join a values‑driven community where integrity guides decisions, relentless service sets the bar, and we thrive on big challenges together. We invest in your growth with enterprise‑wide learning and mobility. We celebrate who you are, and we respect life beyond work with flexibility that’s recognized externally. Enabled by modern platforms and AI, you’ll do the most meaningful work of your career and see your impact at scale. Job Description: Epiq is seeking an Associate Customer Success Manager to help customers success"
     },
     {
       "id": "brilliant-creative-account-manager",
@@ -747,12 +1264,9 @@
       "posted": "2026-12-19",
       "first_seen": "2026-12-19",
       "found_on": [
-        "Greenhouse",
-        "Remotive"
+        "Greenhouse"
       ],
-      "board_links": {
-        "Remotive": "https://remotive.com/remote/jobs/marketing/lifecycle-marketing-crm-specialist-6950138"
-      },
+      "board_links": {},
       "flags": [
         "region_unclear"
       ],
@@ -813,35 +1327,7 @@
         "years_unknown",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers DeepScribe Jobs Customer Success Manager DeepScribe Customer Success Manager Posted Yesterday Hiring Remotely in United States Remote 75K-105K Annually Entry level Healthtech The Role Own a portfolio of healthcare customer accounts, driving retention, renewals, onboarding, adoption, utilization, and organic expansion. Build trusted relationships with clinicians and administrators, monitor engagement metrics, resolve questions, communicate product updates, identify risks, advocate for customer needs, and translate clinical workflow"
-    },
-    {
-      "id": "epiq-associate-customer-success-manager",
-      "company": "Epiq",
-      "title": "Associate Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://builtin.com/job/associate-customer-success-manager/13791533",
-      "ats": "",
-      "location": "4 Locations (In-Office or Remote)",
-      "work_mode": "Remote",
-      "pay": "80K-90K/yr",
-      "experience": "1+ years",
-      "years_asked": 1,
-      "years_phrase": "1–2 years of experience in customer success, account management, client serv",
-      "tools": [],
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-19",
-      "found_on": [
-        "Built In"
-      ],
-      "board_links": {
-        "Built In": "https://builtin.com/job/associate-customer-success-manager/13791533"
-      },
-      "flags": [
-        "region_unclear",
-        "board_link_only"
-      ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Epiq Jobs Associate Customer Success Manager Epiq Associate Customer Success Manager Posted Yesterday 4 Locations In-Office or Remote 80K-90K Annually Junior Legal Tech The Role Supports customers using Epiq’s legal technology solutions by managing accounts, guiding onboarding, conducting training and demonstrations, answering questions, coordinating issue resolution, and promoting product adoption. The role builds customer relationships, communicates product functionality to varied audiences, gathers feedback, maintains resources"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers DeepScribe Jobs Customer Success Manager DeepScribe Customer Success Manager Posted 2 Days Ago Hiring Remotely in United States Remote 75K-105K Annually Entry level Healthtech The Role Own a portfolio of healthcare customer accounts, driving retention, renewals, onboarding, adoption, utilization, and organic expansion. Build trusted relationships with clinicians and administrators, monitor engagement metrics, resolve questions, communicate product updates, identify risks, advocate for customer needs, and translate clinical workflo"
     },
     {
       "id": "raspberry-pi-foundation-customer-success-manager-georgia",
@@ -872,38 +1358,7 @@
         "state_limited_check",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Raspberry Pi Foundation Jobs Customer Success Manager (Georgia) Raspberry Pi Foundation Customer Success Manager (Georgia) Posted Yesterday Be an Early Applicant Hiring Remotely in Georgia, USA Remote 72K-78K Annually Entry level Edtech • Social Impact The Role Manage and grow partnerships with North American K-12 school districts and boards, guiding them from initial interest through implementation, adoption, retention, expansion, and advocacy. Develop account plans, manage the customer journey, coordinate with internal teams, co"
-    },
-    {
-      "id": "mews-customer-success-manager",
-      "company": "Mews",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://builtin.com/job/customer-success-manager/13785276",
-      "ats": "",
-      "location": "2 Locations (Remote)",
-      "work_mode": "Remote",
-      "pay": "82K-109K/yr",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [
-        "Outreach"
-      ],
-      "posted": "2026-12-19",
-      "first_seen": "2026-12-19",
-      "found_on": [
-        "Built In"
-      ],
-      "board_links": {
-        "Built In": "https://builtin.com/job/customer-success-manager/13785276"
-      },
-      "flags": [
-        "years_unknown",
-        "region_unclear",
-        "board_link_only"
-      ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Mews Jobs Customer Success Manager Mews Customer Success Manager Posted Yesterday 2 Locations Remote 82K-109K Annually Entry level Software The Role Own retention, growth, renewals, and Mews OS conversions across a portfolio of hotel customers. Proactively identify account risks, conduct business reviews and check-ins, explain product value, and coordinate with Support, Product, Onboarding, and Sales to resolve issues. Use AI to analyze customer health signals, prioritize outreach, and prepare account reviews while validating AI-g"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Raspberry Pi Foundation Jobs Customer Success Manager (Georgia) Raspberry Pi Foundation Customer Success Manager (Georgia) Posted 2 Days Ago Be an Early Applicant Hiring Remotely in Georgia, USA Remote 72K-78K Annually Entry level Edtech • Social Impact The Role Manage and grow partnerships with North American K-12 school districts and boards, guiding them from initial interest through implementation, adoption, retention, expansion, and advocacy. Develop account plans, manage the customer journey, coordinate with internal teams, c"
     },
     {
       "id": "h1-account-manager-digital-health",
@@ -1045,6 +1500,37 @@
       "description_excerpt": "Onboarding Specialist Job Summary The Onboarding Specialist loves to drive results and promote the highest level of client satisfaction by turning a client into a true partner and developing real, authentic relationships. Client success is top of mind and as such we empower our employees to drive that message home with our clients. You constantly are looking to identify & cultivate business growth opportunities while ensuring a high level of continuous client satisfaction. Your clients must be real relationships you value, and you would do anything to maintain a high level of trust with them. "
     },
     {
+      "id": "clearway-health-talent-and-onboarding-specialist",
+      "company": "Clearway Health",
+      "title": "Talent & Onboarding Specialist",
+      "role_type": "Customer Success",
+      "url": "https://himalayas.app/companies/clearway-health/jobs/talent-onboarding-specialist",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "$61K–$74K/yr",
+      "experience": "Not listed",
+      "years_asked": null,
+      "years_phrase": "",
+      "tools": [
+        "Excel",
+        "Google Sheets",
+        "Zoom"
+      ],
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/clearway-health/jobs/talent-onboarding-specialist"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "Welcome to Clearway Health - At Clearway Health , we’ve been recognized as a Great Place to Work® for four years in a row—and we’re just getting started. We’re redefining specialty pharmacy by improving access to care, delivering personalized support, and helping patients navigate complex medication needs. Our award-winning culture is built on empowering our people to grow, contribute, and make a difference every day. If you’re driven to create meaningful change and thrive in a collaborative, purpose-driven environment, you’ll fit right in. If you’re looking for a role where you can truly make"
+    },
+    {
       "id": "wansom-ai-customer-success-manager-legal-teams",
       "company": "Wansom AI",
       "title": "Customer Success Manager (Legal Teams)",
@@ -1100,64 +1586,6 @@
         "board_link_only"
       ],
       "description_excerpt": "About This Posting: This is an evergreen posting for our Sales team. We may hire Account Managers throughout the year and use this posting to build a pipeline of qualified candidates for current and upcoming openings. Applications are reviewed on a rolling basis. If your background is a strong match, a member of our Talent Acquisition team will reach out. If there isn't an immediate opening, we'll keep your application on file and contact you when a role becomes available. About Assembly Software When you join Assembly Software , you’re joining a team that genuinely cares about you, your caree"
-    },
-    {
-      "id": "billtrust-customer-success-manager",
-      "company": "Billtrust",
-      "title": "Customer Success Manager",
-      "role_type": "Customer Success",
-      "url": "https://himalayas.app/companies/billtrust/jobs/customer-success-manager",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$84K–$105K/yr",
-      "experience": "3+ years",
-      "years_asked": 3,
-      "years_phrase": "3+ years of experience in management consulting and/or value selling (internal strategy/",
-      "tools": [],
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/billtrust/jobs/customer-success-manager"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "Who We Are Finance leaders choose Billtrust to get paid faster, control costs, and maximize customer satisfaction. As the leader in B2B accounts receivable workflow and payment software, we provide the world’s leading brands with AI-powered solutions across the full AR lifecycle—from invoice presentment and payment processing to cash application and collections. With over 2,600 global customers, more than $1 trillion in invoice dollars processed, and a proprietary network of 13 million buyers, Billtrust delivers business value through deep industry expertise and a culture relentlessly focused "
-    },
-    {
-      "id": "clearway-health-talent-and-onboarding-specialist",
-      "company": "Clearway Health",
-      "title": "Talent & Onboarding Specialist",
-      "role_type": "Customer Success",
-      "url": "https://himalayas.app/companies/clearway-health/jobs/talent-onboarding-specialist",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$61K–$74K/yr",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [
-        "Excel",
-        "Google Sheets",
-        "Zoom"
-      ],
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/clearway-health/jobs/talent-onboarding-specialist"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "Welcome to Clearway Health - At Clearway Health , we’ve been recognized as a Great Place to Work® for four years in a row—and we’re just getting started. We’re redefining specialty pharmacy by improving access to care, delivering personalized support, and helping patients navigate complex medication needs. Our award-winning culture is built on empowering our people to grow, contribute, and make a difference every day. If you’re driven to create meaningful change and thrive in a collaborative, purpose-driven environment, you’ll fit right in. If you’re looking for a role where you can truly make"
     },
     {
       "id": "global-business-travel-association-contractor-email-marketing-specialist",
@@ -1216,7 +1644,7 @@
         "region_unclear",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers NetBox Labs Jobs Channel Account Manager- West NetBox Labs Channel Account Manager- West Posted 2 Days Ago 2 Locations Remote 120K-160K Annually Senior level Cloud • Software NetBox Labs makes it easier to build, run, and govern complex networks and infrastructure, for both humans and AI agents The Role Drive partner-sourced revenue through VAR, SI, consulting, and technology partners. Responsibilities include prospecting, partner recruitment and onboarding, pipeline ownership and forecasting, co-selling, deal strategy, partner en"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers NetBox Labs Jobs Channel Account Manager- West NetBox Labs Channel Account Manager- West Posted 3 Days Ago 2 Locations Remote 120K-160K Annually Senior level Cloud • Software NetBox Labs makes it easier to build, run, and govern complex networks and infrastructure, for both humans and AI agents The Role Drive partner-sourced revenue through VAR, SI, consulting, and technology partners. Responsibilities include prospecting, partner recruitment and onboarding, pipeline ownership and forecasting, co-selling, deal strategy, partner en"
     },
     {
       "id": "netbox-labs-channel-account-manager-central",
@@ -1244,7 +1672,7 @@
         "years_unknown",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers NetBox Labs Jobs Channel Account Manager- Central NetBox Labs Channel Account Manager- Central Posted 2 Days Ago Be an Early Applicant Hiring Remotely in US Remote 120K-160K Annually Senior level Cloud • Software NetBox Labs makes it easier to build, run, and govern complex networks and infrastructure, for both humans and AI agents The Role Drive partner-sourced revenue through VAR, SI, consulting, and technology partner channels. Responsibilities include recruiting and qualifying partners, building pipeline, forecasting, co-selli"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers NetBox Labs Jobs Channel Account Manager- Central NetBox Labs Channel Account Manager- Central Posted 3 Days Ago Be an Early Applicant Hiring Remotely in US Remote 120K-160K Annually Senior level Cloud • Software NetBox Labs makes it easier to build, run, and govern complex networks and infrastructure, for both humans and AI agents The Role Drive partner-sourced revenue through VAR, SI, consulting, and technology partner channels. Responsibilities include recruiting and qualifying partners, building pipeline, forecasting, co-selli"
     },
     {
       "id": "monday-com-customer-success-manager",
@@ -1299,6 +1727,36 @@
       "description_excerpt": "At Mitratech, we are a team of innovators focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available"
     },
     {
+      "id": "hirevue-scaled-customer-success-manager-fully-remote-us",
+      "company": "HireVue",
+      "title": "Scaled Customer Success Manager | Fully Remote US",
+      "role_type": "Customer Success",
+      "url": "https://himalayas.app/companies/hirevue-inc/jobs/scaled-customer-success-manager-fully-remote-us",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2+ years in Customer Success, Account Management, SaaS/Tech consulting, or project/chang",
+      "tools": [
+        "Salesforce",
+        "Segment"
+      ],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-18",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/hirevue-inc/jobs/scaled-customer-success-manager-fully-remote-us"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "As a Scaled Customer Success Manager (CSM) you will be responsible for driving adoption, retention and growth across a large portfolio of customers through proactive, structured, one to many engagement rather than traditional 1:1 account management. This role owns a segment of 200+ customers, using automated workflows and campaigns, group enablement sessions and data informed interventions to ensure every customer receives the right guidance at the right time. Success is measured by the CSM’s ability to build and run scalable, repeatable programs that reach the portfolio efficiently, reserving"
+    },
+    {
       "id": "raydar-customer-success-manager",
       "company": "Raydar",
       "title": "Customer Success Manager",
@@ -1323,7 +1781,7 @@
       "flags": [
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Raydar Jobs Customer Success Manager Raydar Customer Success Manager Posted 11 Hours Ago Be an Early Applicant Hiring Remotely in United States Remote 125K-190K Annually Entry level Professional Services • Consulting The Role Serve as the primary contact for enterprise customers, leading onboarding, stakeholder alignment, training, adoption, account health, renewals, and expansion. Build the customer success function from the ground up, resolve rollout issues, gather product feedback, and develop relationships supporting retention"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Raydar Jobs Customer Success Manager Raydar Customer Success Manager Posted Yesterday Hiring Remotely in United States Remote 125K-190K Annually Entry level Professional Services • Consulting The Role Serve as the primary contact for enterprise customers, leading onboarding, stakeholder alignment, training, adoption, account health, renewals, and expansion. Build the customer success function from the ground up, resolve rollout issues, gather product feedback, and develop relationships supporting retention and growth. The role req"
     },
     {
       "id": "allego-account-manager-mid-market",
@@ -1658,36 +2116,6 @@
       "description_excerpt": "SUMMARY Responsible for providing customer service and overall service of assigned customers and/or policies, soliciting of new business on existing accounts and support of Producer-led new business efforts. ESSENTIAL DUTIES AND RESPONSIBILITIES Supports Producer in developing new business opportunities for existing clients and prospects; Initiates renewal process for existing clients, and discusses and creates renewal strategy with Producer; Analyzes and compares current exposures and develops renewal or new business specifications for marketing; Conducts marketing, negotiates rates, reviews "
     },
     {
-      "id": "clearesult-account-manager",
-      "company": "CLEAResult",
-      "title": "Account Manager",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/clearesult/jobs/account-manager",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$60K–$89K/yr",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [
-        "Outreach"
-      ],
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/clearesult/jobs/account-manager"
-      },
-      "flags": [
-        "years_unknown",
-        "board_link_only"
-      ],
-      "description_excerpt": "At CLEAResult , we lead the transition to a sustainable, equitable, and carbon-neutral energy-efficient future for our communities and our planet. We do that by creating a people-first culture built on trust, accountability, and transparency; where every employee – regardless of position, role, or identity is treated with respect and given an equal chance to thrive. Additionally, you will enjoy: • Medical, Dental, and Vision Insurance; we also offer a company-paid health care concierge service to help navigate our health plan to make the best decisions for you and yours • 401(k) with company m"
-    },
-    {
       "id": "imanage-account-manager-west-coast-legal",
       "company": "iManage",
       "title": "Account Manager (West Coast Legal)",
@@ -1715,7 +2143,7 @@
         "years_unknown",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers iManage Jobs Account Manager (West Coast Legal) iManage Account Manager (West Coast Legal) Posted 4 Days Ago Hiring Remotely in United States Remote or Hybrid Senior level Artificial Intelligence • Cloud • Information Technology • Legal Tech • Productivity • Software Whoever you are, whatever you do, however you work. Make it mean something at iManage. The Role Own and grow a portfolio of mid-market law firm accounts across the West Coast. Drive retention, renewals, cross-sell, upsell, pricing, contract expansion, forecasting, and"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers iManage Jobs Account Manager (West Coast Legal) iManage Account Manager (West Coast Legal) Posted 5 Days Ago Hiring Remotely in United States Remote or Hybrid Senior level Artificial Intelligence • Cloud • Information Technology • Legal Tech • Productivity • Software Whoever you are, whatever you do, however you work. Make it mean something at iManage. The Role Own and grow a portfolio of mid-market law firm accounts across the West Coast. Drive retention, renewals, cross-sell, upsell, pricing, contract expansion, forecasting, and"
     },
     {
       "id": "smartbug-media-account-manager-paid-media",
@@ -1742,6 +2170,33 @@
         "no_date"
       ],
       "description_excerpt": ""
+    },
+    {
+      "id": "bbg-accounting-onboarding-specialist",
+      "company": "BBG",
+      "title": "Accounting Onboarding Specialist",
+      "role_type": "Customer Success",
+      "url": "https://himalayas.app/companies/bbg/jobs/accounting-onboarding-specialist-1395911139",
+      "ats": "",
+      "location": "United States",
+      "work_mode": "Remote",
+      "pay": "Not listed",
+      "experience": "1+ years",
+      "years_asked": 1,
+      "years_phrase": "Minimum 1 year accounting experience required Proficient in QuickBooks Online Strong analytica",
+      "tools": [],
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-17",
+      "found_on": [
+        "Himalayas"
+      ],
+      "board_links": {
+        "Himalayas": "https://himalayas.app/companies/bbg/jobs/accounting-onboarding-specialist-1395911139"
+      },
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "We are seeking motivated and organized accountants to join our growing team. If you’re looking for a flexible accounting opportunity with the potential to advance, we’d love to talk. Bay Business Group is a successful and people-focused Falls Church, VA accounting firm. We have a history of growth and of taking care of our people, with staff tenure averaging 8 years. We specialize in serving small businesses and non-profit organizations in the Mid-Atlantic region. We are growing and ready to hire! We are committed to maintaining a culture of respect, collaboration and flexibility while also pr"
     },
     {
       "id": "keeper-security-manager-account-management-amer",
@@ -1889,35 +2344,6 @@
       "description_excerpt": "Company Overview At Enlyte, we combine innovative technology, clinical expertise, and human compassion to help people recover after workplace injuries or auto accidents. We support their journey back to health and wellness through our industry-leading solutions and services. Whether you're supporting a Fortune 500 client or a local business, developing cutting-edge technology, or providing clinical services you'll work alongside dedicated professionals who share your commitment to excellence and make a meaningful impact. Join us in fueling our mission to protect dreams and restore lives, while"
     },
     {
-      "id": "harbor-compliance-account-manager",
-      "company": "Harbor Compliance",
-      "title": "Account Manager",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/harbor-compliance/jobs/account-manager",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$56K–$80K/yr",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2+ years in Account Management, Sales or Customer Success, with revenue or renewal respo",
-      "tools": [
-        "HubSpot"
-      ],
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-17",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/harbor-compliance/jobs/account-manager"
-      },
-      "flags": [
-        "board_link_only"
-      ],
-      "description_excerpt": "🏆 Great Place to Work® Certified | USA Harbor Compliance is a leading technology platform for entity compliance, helping more than 80,000 businesses and nonprofits manage licensing, tax registration, and legal entity requirements nationwide. Founded in 2012 and recognized repeatedly by the Inc. 5000 and Deloitte Technology Fast 500, we've grown through five strategic acquisitions — and are now backed by a 2026 majority growth investment from Bregal Sagemount to accelerate product, AI, and customer experience. We're a passionate team making compliance simpler and smarter for every organization "
-    },
-    {
       "id": "ferguson-lifecycle-marketing-strategist",
       "company": "Ferguson",
       "title": "Lifecycle Marketing Strategist",
@@ -2058,34 +2484,6 @@
       "description_excerpt": "As an Account Coordinator on the Onboarding Team , you must possess superior communication skills and have working knowledge of Agency-Client relationships and processes. You work closely with the Onboarding Director to ensure timely deliverables. You will develop and maintain a working-level understanding of the automotive industry, company culture, products, services, strategic communication planning and integrated marketing strategies. You are highly organized, task and detail-oriented, motivated, articulate, flexible, and capable of working under pressure. You are driven to provide the hig"
     },
     {
-      "id": "alliant-insurance-services-account-manager-mergers-and-acquisitions",
-      "company": "Alliant Insurance Services",
-      "title": "Account Manager, Mergers & Acquisitions",
-      "role_type": "Account Manager",
-      "url": "https://himalayas.app/companies/alliant-insurance-services-inc/jobs/account-manager-mergers-acquisitions",
-      "ats": "",
-      "location": "United States",
-      "work_mode": "Remote",
-      "pay": "$110K–$120K/yr",
-      "experience": "Not listed",
-      "years_asked": null,
-      "years_phrase": "",
-      "tools": [],
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "found_on": [
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/alliant-insurance-services-inc/jobs/account-manager-mergers-acquisitions"
-      },
-      "flags": [
-        "years_unknown",
-        "board_link_only"
-      ],
-      "description_excerpt": "SUMMARY Responsible for providing customer service and overall service of assigned customers and/or policies, soliciting of new business on existing accounts and support of Producer-led new business efforts. ESSENTIAL DUTIES AND RESPONSIBILITIES Supports Producer in developing new business opportunities for existing clients and prospects; Initiates renewal process for existing clients, and discusses and creates renewal strategy with Producer; Analyzes and compares current exposures and develops renewal or new business specifications for marketing; Conducts marketing, negotiates rates, reviews "
-    },
-    {
       "id": "cloudbees-technical-customer-success-manager-east-coast",
       "company": "CloudBees",
       "title": "Technical Customer Success Manager - East Coast",
@@ -2111,7 +2509,7 @@
         "years_unknown",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers CloudBees Jobs Technical Customer Success Manager - East Coast CloudBees Technical Customer Success Manager - East Coast Posted 4 Days Ago Hiring Remotely in United States Remote 175K-200K Annually Senior level Cloud • Software The Role Manage enterprise customer accounts from deployment through value realization. Build adoption roadmaps, lead executive business reviews, monitor account health, coordinate Support, Professional Services, Field CTOs, and Sales, and identify expansion opportunities. The role requires strong technical"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers CloudBees Jobs Technical Customer Success Manager - East Coast CloudBees Technical Customer Success Manager - East Coast Posted 5 Days Ago Hiring Remotely in United States Remote 175K-200K Annually Senior level Cloud • Software The Role Manage enterprise customer accounts from deployment through value realization. Build adoption roadmaps, lead executive business reviews, monitor account health, coordinate Support, Professional Services, Field CTOs, and Sales, and identify expansion opportunities. The role requires strong technical"
     },
     {
       "id": "branch-account-manager",
@@ -2301,7 +2699,7 @@
         "possibly_public",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Atlassian Jobs Customer Success Manager - DX Atlassian Customer Success Manager - DX Posted 4 Days Ago 3 Locations In-Office or Remote Entry level Cloud • Information Technology • Productivity • Security • Software • App development • Automation Atlassian provides tools to help every team unleash their full potential. The Role Manage the full customer lifecycle for DX customers, from implementation and rollout through renewal and expansion. Drive product adoption, business alignment, use-case development, and measurable customer o"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers Atlassian Jobs Customer Success Manager - DX Atlassian Customer Success Manager - DX Posted 5 Days Ago 3 Locations In-Office or Remote Entry level Cloud • Information Technology • Productivity • Security • Software • App development • Automation Atlassian provides tools to help every team unleash their full potential. The Role Manage the full customer lifecycle for DX customers, from implementation and rollout through renewal and expansion. Drive product adoption, business alignment, use-case development, and measurable customer o"
     },
     {
       "id": "crowdstrike-program-manager-digital-customer-success",
@@ -2331,36 +2729,36 @@
         "possibly_public",
         "board_link_only"
       ],
-      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers CrowdStrike Jobs Program Manager, Digital Customer Success (Remote) CrowdStrike Program Manager, Digital Customer Success (Remote) Posted 9 Days Ago 7 Locations Remote or Hybrid 110K-170K Annually Mid level Cloud • Computer Vision • Information Technology • Sales • Security • Cybersecurity Define your future at CrowdStrike. The Role Owns the digital customer success content strategy across the CrowdStrike Customer Center, email journeys, in-app experiences, webinars, and localized programs. Develops and maintains product guidance,"
+      "description_excerpt": "Companies Jobs Articles View All Jobs Join Log In For Employers CrowdStrike Jobs Program Manager, Digital Customer Success (Remote) CrowdStrike Program Manager, Digital Customer Success (Remote) Posted 10 Days Ago 7 Locations Remote or Hybrid 110K-170K Annually Mid level Cloud • Computer Vision • Information Technology • Sales • Security • Cybersecurity Define your future at CrowdStrike. The Role Owns the digital customer success content strategy across the CrowdStrike Customer Center, email journeys, in-app experiences, webinars, and localized programs. Develops and maintains product guidance"
     },
     {
-      "id": "odyssey-implementation-specialist",
-      "company": "Odyssey",
-      "title": "Implementation Specialist",
-      "role_type": "Customer Success",
-      "url": "https://jobs.ashbyhq.com/odyssey/86839c52-045d-4a87-b21a-5cef56c18d03",
-      "ats": "ashby",
-      "location": "Remote, US (United States)",
+      "id": "acquia-regional-account-manager",
+      "company": "Acquia",
+      "title": "Regional Account Manager",
+      "role_type": "Account Manager",
+      "url": "https://himalayas.app/companies/acquia/jobs/regional-account-manager-4703749983",
+      "ats": "",
+      "location": "United States",
       "work_mode": "Remote",
-      "pay": "$70K – $90K",
-      "experience": "1+ years",
-      "years_asked": 1,
-      "years_phrase": "1–2 years of experience in project coordination, project management, implementation, or c",
+      "pay": "$100K–$110K/yr",
+      "experience": "2+ years",
+      "years_asked": 2,
+      "years_phrase": "2 years working in an account management role Ability to manage multiple systems at onc",
       "tools": [
-        "SQL",
-        "Excel"
+        "Outreach"
       ],
       "posted": "2026-12-17",
       "first_seen": "2026-12-15",
       "found_on": [
-        "Ashby",
-        "VC boards (a16z)"
+        "Himalayas"
       ],
       "board_links": {
-        "VC boards (a16z)": "https://jobs.ashbyhq.com/odyssey/86839c52-045d-4a87-b21a-5cef56c18d03/application"
+        "Himalayas": "https://himalayas.app/companies/acquia/jobs/regional-account-manager-4703749983"
       },
-      "flags": [],
-      "description_excerpt": "About Odyssey: K-12 education is one of the most consequential determinants of a child’s future — and many families have had limited ability to shape how and where their child learns. Education Savings Account (ESA) programs along with the Education Freedom Tax Credit are changing that. One of the fastest-growing public education initiatives in the U.S., they give states the ability to put education funding directly in the hands of families, who can then choose the learning experiences that best fit their child — from schools and tutors to therapy, curriculum, and technology. But once these po"
+      "flags": [
+        "board_link_only"
+      ],
+      "description_excerpt": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions, and help businesses stand out. Headquartered in Boston, MA, Acquia is a Great Place to Work-CertifiedTM company, is listed as one of the world’s top software companies by The Software Report, and is position"
     },
     {
       "id": "versapay-customer-success-manager-digital-payments",
@@ -2391,34 +2789,6 @@
         "board_link_only"
       ],
       "description_excerpt": "About Versapay 🚀 Versapay is the platform that rewires AR by removing barriers from collecting and reconciling B2B payments, providing end-to-end cash flow clarity and ensuring businesses can manage working capital on their terms. By closing the loop for finance teams and their business systems, customers, and payment activity into a single intelligent ecosystem, Versapay transforms money matters into a data-driven advantage. With 10,000 customers and 5M+ companies transacting, Versapay facilitates 110M+ transactions and processes $300B+ in payments volume annually. Think you might be the next"
-    },
-    {
-      "id": "acquia-regional-account-manager",
-      "company": "Acquia",
-      "title": "Regional Account Manager",
-      "role_type": "Account Manager",
-      "url": "https://job-boards.greenhouse.io/acquia/jobs/8474606",
-      "ats": "greenhouse",
-      "location": "Remote-United-States",
-      "work_mode": "Remote",
-      "pay": "$100,000 to $110,000",
-      "experience": "2+ years",
-      "years_asked": 2,
-      "years_phrase": "2 years working in an account management role Ability to manage multiple systems at onc",
-      "tools": [
-        "Outreach"
-      ],
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "found_on": [
-        "Greenhouse",
-        "Himalayas"
-      ],
-      "board_links": {
-        "Himalayas": "https://himalayas.app/companies/acquia/jobs/regional-account-manager-4703749983"
-      },
-      "flags": [],
-      "description_excerpt": "About Acquia Acquia empowers the world’s most ambitious brands to create digital customer experiences that matter. With open source Drupal at its core, the Acquia Digital Experience Platform (DXP) enables marketers, developers, and IT operations teams at thousands of global organizations to rapidly compose and deploy digital products and services that engage customers, enhance conversions, and help businesses stand out. Headquartered in Boston, MA, Acquia is a Great Place to Work-CertifiedTM company, is listed as one of the world’s top software companies by The Software Report, and is position"
     },
     {
       "id": "anthropic-scaled-adoption-manager",
@@ -2781,7 +3151,7 @@
       "role_type": "Account Manager",
       "url": "https://ats.rippling.com/rippling/jobs/fe4adea7-049e-4f57-8e76-4c683a84bdeb",
       "ats": "rippling",
-      "location": "Remote (United States)",
+      "location": "New York, NY",
       "work_mode": "Remote",
       "pay": "Not listed",
       "experience": "Not listed",

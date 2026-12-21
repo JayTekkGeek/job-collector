@@ -4,7 +4,8 @@
     "ats": "ashby",
     "token": "93226790-dcd0-4630-98ca-1c079e437a36",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "failures": 1
   },
   "ashby:a-place-for-mom": {
     "name": "A Place for Mom",
@@ -489,6 +490,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "ashby:g2": {
+    "name": "G2 Crowd",
+    "ats": "ashby",
+    "token": "G2",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-21"
+  },
   "ashby:gainsight": {
     "name": "Gainsight",
     "ats": "ashby",
@@ -959,6 +967,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "ashby:primer.io": {
+    "name": "Primer",
+    "ats": "ashby",
+    "token": "primer.io",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-21"
+  },
   "ashby:protegrity": {
     "name": "Protegrity",
     "ats": "ashby",
@@ -1147,6 +1162,13 @@
     "token": "silnahealth.com",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:sisense": {
+    "name": "Sisense",
+    "ats": "ashby",
+    "token": "sisense",
+    "found_via": "Jobspresso",
+    "added": "2026-12-21"
   },
   "ashby:sitecore": {
     "name": "Sitecore",
@@ -1456,7 +1478,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-19",
-    "failures": 1
+    "failures": 2
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2174,6 +2196,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-10"
   },
+  "greenhouse:doitintl": {
+    "name": "DoiT",
+    "ats": "greenhouse",
+    "token": "doitintl",
+    "found_via": "Jobspresso",
+    "added": "2026-12-21"
+  },
   "greenhouse:doppel": {
     "name": "Doppel",
     "ats": "greenhouse",
@@ -2831,7 +2860,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-19",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3197,6 +3226,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "greenhouse:valtech": {
+    "name": "Valtech",
+    "ats": "greenhouse",
+    "token": "valtech",
+    "found_via": "Remotive",
+    "added": "2026-12-21"
+  },
   "greenhouse:veeamsoftware": {
     "name": "Veeam Software",
     "ats": "greenhouse",
@@ -3525,6 +3561,13 @@
     "token": "listo",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "lever:logz": {
+    "name": "Logz.io",
+    "ats": "lever",
+    "token": "logz",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-21"
   },
   "lever:magnals": {
     "name": "Magna Legal Services",
@@ -4366,6 +4409,13 @@
     "token": "righthookdigital",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "workable:runware": {
+    "name": "Runware",
+    "ats": "workable",
+    "token": "runware",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-21"
   },
   "workable:stio": {
     "name": "Stio",
