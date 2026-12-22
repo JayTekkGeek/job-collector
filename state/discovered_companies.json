@@ -5,7 +5,7 @@
     "token": "93226790-dcd0-4630-98ca-1c079e437a36",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06",
-    "failures": 1
+    "failures": 2
   },
   "ashby:a-place-for-mom": {
     "name": "A Place for Mom",
@@ -1247,6 +1247,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:substack": {
+    "name": "Substack",
+    "ats": "ashby",
+    "token": "substack",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-22"
+  },
   "ashby:sugarai": {
     "name": "SugarCRM",
     "ats": "ashby",
@@ -1302,6 +1309,13 @@
     "token": "tavahealth",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "ashby:teamworks": {
+    "name": "Teamworks",
+    "ats": "ashby",
+    "token": "teamworks",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-22"
   },
   "ashby:temporal": {
     "name": "Temporal",
@@ -1478,7 +1492,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-19",
-    "failures": 2
+    "failures": 3
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1634,6 +1648,13 @@
     "token": "kaipod-learning",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "breezy:localize": {
+    "name": "Localize",
+    "ats": "breezy",
+    "token": "localize",
+    "found_via": "Remotive",
+    "added": "2026-12-22"
   },
   "breezy:machinio": {
     "name": "Machinio",
@@ -2322,6 +2343,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:exiger": {
+    "name": "Exiger",
+    "ats": "greenhouse",
+    "token": "exiger",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-22"
+  },
   "greenhouse:fanaticsfbg": {
     "name": "Fanatics Betting & Gaming",
     "ats": "greenhouse",
@@ -2791,6 +2819,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-12"
   },
+  "greenhouse:oscar": {
+    "name": "Oscar Health",
+    "ats": "greenhouse",
+    "token": "oscar",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-22"
+  },
   "greenhouse:pacificfusion": {
     "name": "Pacific Fusion",
     "ats": "greenhouse",
@@ -2860,7 +2895,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-19",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3491,6 +3526,13 @@
     "token": "fetchpackage",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "lever:finch": {
+    "name": "Finch",
+    "ats": "lever",
+    "token": "finch",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-22"
   },
   "lever:finix": {
     "name": "Finix Payments",
