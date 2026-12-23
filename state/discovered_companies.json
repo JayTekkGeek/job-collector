@@ -5,7 +5,7 @@
     "token": "93226790-dcd0-4630-98ca-1c079e437a36",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06",
-    "failures": 2
+    "failures": 3
   },
   "ashby:a-place-for-mom": {
     "name": "A Place for Mom",
@@ -420,6 +420,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:emidat": {
+    "name": "Emidat",
+    "ats": "ashby",
+    "token": "emidat",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-23"
+  },
   "ashby:engflow": {
     "name": "EngFlow",
     "ats": "ashby",
@@ -706,6 +713,13 @@
     "token": "kindred",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "ashby:kong": {
+    "name": "Kong",
+    "ats": "ashby",
+    "token": "kong",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-23"
   },
   "ashby:legora": {
     "name": "Legora",
@@ -1491,8 +1505,7 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-19",
-    "failures": 3
+    "added": "2026-12-23"
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1865,6 +1878,13 @@
     "token": "anthropic",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "greenhouse:appfire": {
+    "name": "Appfire",
+    "ats": "greenhouse",
+    "token": "appfire",
+    "found_via": "Remotive",
+    "added": "2026-12-23"
   },
   "greenhouse:applovin": {
     "name": "Mopub",
@@ -2882,6 +2902,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-09"
   },
+  "greenhouse:planradar": {
+    "name": "PlanRadar",
+    "ats": "greenhouse",
+    "token": "planradar",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-23"
+  },
   "greenhouse:podium81": {
     "name": "Podium",
     "ats": "greenhouse",
@@ -2894,8 +2921,7 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-19",
-    "failures": 3
+    "added": "2026-12-23"
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3219,6 +3245,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:tigera": {
+    "name": "Tigera",
+    "ats": "greenhouse",
+    "token": "tigera",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-23"
+  },
   "greenhouse:togetherai": {
     "name": "Together AI",
     "ats": "greenhouse",
@@ -3302,6 +3335,13 @@
     "token": "vinteden",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-09"
+  },
+  "greenhouse:voxmedia": {
+    "name": "Vox Media",
+    "ats": "greenhouse",
+    "token": "voxmedia",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-23"
   },
   "greenhouse:vts": {
     "name": "VTS",
@@ -3688,6 +3728,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "lever:proof": {
+    "name": "Proof Holdings",
+    "ats": "lever",
+    "token": "proof",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-23"
+  },
   "lever:sonarsource": {
     "name": "SonarSource",
     "ats": "lever",
@@ -3807,6 +3854,13 @@
     "token": "ampa",
     "found_via": "Remote Rocketship",
     "added": "2026-12-09"
+  },
+  "rippling:bamboo-health-careers": {
+    "name": "Bamboo Health",
+    "ats": "rippling",
+    "token": "bamboo-health-careers",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-23"
   },
   "rippling:blanchard": {
     "name": "Blanchard",
@@ -4108,6 +4162,13 @@
     "token": "jacklinksproteinsnacks",
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
+  },
+  "smartrecruiters:jobmobz1": {
+    "name": "Job Mobz",
+    "ats": "smartrecruiters",
+    "token": "JobMobz1",
+    "found_via": "Remotive",
+    "added": "2026-12-23"
   },
   "smartrecruiters:nearmap": {
     "name": "Nearmap",
