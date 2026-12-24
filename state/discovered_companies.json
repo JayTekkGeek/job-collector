@@ -539,6 +539,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:goodstack": {
+    "name": "Goodstack",
+    "ats": "ashby",
+    "token": "goodstack",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
+  },
   "ashby:greatquestion": {
     "name": "Great Question",
     "ats": "ashby",
@@ -727,6 +734,13 @@
     "token": "legora",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:lovable": {
+    "name": "Lovable",
+    "ats": "ashby",
+    "token": "lovable",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
   },
   "ashby:lumaai": {
     "name": "Luma AI",
@@ -1071,6 +1085,13 @@
     "token": "relayfi",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:render": {
+    "name": "Render",
+    "ats": "ashby",
+    "token": "render",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
   },
   "ashby:replit": {
     "name": "Replit",
@@ -1505,7 +1526,8 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "failures": 1
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1809,6 +1831,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
   },
+  "greenhouse:afresh": {
+    "name": "Afresh Technologies",
+    "ats": "greenhouse",
+    "token": "afresh",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
+  },
   "greenhouse:aidocmedical": {
     "name": "Aidoc",
     "ats": "greenhouse",
@@ -2061,6 +2090,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:checkr": {
+    "name": "Checkr",
+    "ats": "greenhouse",
+    "token": "checkr",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
+  },
   "greenhouse:circleci": {
     "name": "CircleCI",
     "ats": "greenhouse",
@@ -2185,7 +2221,8 @@
     "ats": "greenhouse",
     "token": "coursera",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "failures": 1
   },
   "greenhouse:cresta": {
     "name": "Cresta",
@@ -2587,12 +2624,26 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "greenhouse:interdependence": {
+    "name": "Interdependence",
+    "ats": "greenhouse",
+    "token": "interdependence",
+    "found_via": "Jobspresso",
+    "added": "2026-12-24"
+  },
   "greenhouse:interpayments": {
     "name": "InterPayments",
     "ats": "greenhouse",
     "token": "interpayments",
     "found_via": "Remote Rocketship",
     "added": "2026-12-09"
+  },
+  "greenhouse:iterativehealth": {
+    "name": "Iterative Scopes",
+    "ats": "greenhouse",
+    "token": "iterativehealth",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
   },
   "greenhouse:ixllearning": {
     "name": "Wyzant",
@@ -2921,7 +2972,8 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "failures": 1
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3756,6 +3808,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-17"
   },
+  "lever:sprypointservices": {
+    "name": "Sprypoint",
+    "ats": "lever",
+    "token": "sprypointservices",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-24"
+  },
   "lever:surglogs": {
     "name": "Surglogs",
     "ats": "lever",
@@ -3797,6 +3856,13 @@
     "token": "veeva",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "lever:versapay": {
+    "name": "Versapay",
+    "ats": "lever",
+    "token": "versapay",
+    "found_via": "Jobspresso",
+    "added": "2026-12-24"
   },
   "lever:workwave": {
     "name": "WorkWave",
