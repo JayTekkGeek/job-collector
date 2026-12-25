@@ -217,6 +217,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:brightwheel": {
+    "name": "Brightwheel",
+    "ats": "ashby",
+    "token": "brightwheel",
+    "found_via": "Jobspresso",
+    "added": "2026-12-25"
+  },
   "ashby:brinc": {
     "name": "BRINC Drones",
     "ats": "ashby",
@@ -1527,7 +1534,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-23",
-    "failures": 1
+    "failures": 2
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2222,7 +2229,7 @@
     "token": "coursera",
     "found_via": "Remote Rocketship",
     "added": "2026-12-09",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:cresta": {
     "name": "Cresta",
@@ -2973,7 +2980,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-23",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3764,7 +3771,8 @@
     "ats": "lever",
     "token": "picus",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "failures": 1
   },
   "lever:pigment": {
     "name": "Stacks",
