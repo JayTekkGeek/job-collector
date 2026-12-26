@@ -1534,7 +1534,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-23",
-    "failures": 2
+    "failures": 3
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2229,7 +2229,7 @@
     "token": "coursera",
     "found_via": "Remote Rocketship",
     "added": "2026-12-09",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:cresta": {
     "name": "Cresta",
@@ -2980,7 +2980,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-23",
-    "failures": 2
+    "failures": 3
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3044,6 +3044,13 @@
     "token": "raptortechnologies",
     "found_via": "Remote Rocketship",
     "added": "2026-12-07"
+  },
+  "greenhouse:realtimeboardglobal": {
+    "name": "Reforge",
+    "ats": "greenhouse",
+    "token": "realtimeboardglobal",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-26"
   },
   "greenhouse:recidiviz": {
     "name": "Recidiviz",
@@ -3771,8 +3778,7 @@
     "ats": "lever",
     "token": "picus",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-10",
-    "failures": 1
+    "added": "2026-12-10"
   },
   "lever:pigment": {
     "name": "Stacks",
