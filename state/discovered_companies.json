@@ -1533,8 +1533,7 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-23",
-    "failures": 3
+    "added": "2026-12-27"
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2869,6 +2868,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-08"
   },
+  "greenhouse:omadahealth": {
+    "name": "Omada Health",
+    "ats": "greenhouse",
+    "token": "omadahealth",
+    "found_via": "Jobspresso",
+    "added": "2026-12-27"
+  },
   "greenhouse:onnitlabs": {
     "name": "Onnit",
     "ats": "greenhouse",
@@ -2979,8 +2985,7 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-23",
-    "failures": 3
+    "added": "2026-12-27"
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3709,6 +3714,13 @@
     "token": "listo",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "lever:loadsmart": {
+    "name": "Loadsmart",
+    "ats": "lever",
+    "token": "loadsmart",
+    "found_via": "Jobspresso",
+    "added": "2026-12-27"
   },
   "lever:logz": {
     "name": "Logz.io",
