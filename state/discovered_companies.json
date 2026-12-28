@@ -1533,7 +1533,8 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "failures": 1
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2985,7 +2986,8 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "failures": 1
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",

@@ -33,7 +33,7 @@
   },
   "8am-customer-onboarding-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "8x8-customer-success-manager": {
     "first_seen": "2026-12-07",
@@ -57,7 +57,7 @@
   },
   "abacum-customer-success-manager-na": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "abb-account-manager": {
     "first_seen": "2026-12-24",
@@ -77,7 +77,7 @@
   },
   "acceleration-partners-associate-account-manager-influencer-marketing": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "accuris-manager-of-customer-success": {
     "first_seen": "2026-12-06",
@@ -105,7 +105,7 @@
   },
   "adswerve-client-success-manager-agency": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "advion-interchim-scientific-regional-account-manager-plains-rockies-s-central": {
     "first_seen": "2026-12-23",
@@ -117,7 +117,7 @@
   },
   "ae-perkins-email-marketing-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "aecom-army-client-account-manager": {
     "first_seen": "2026-12-25",
@@ -141,7 +141,7 @@
   },
   "alasco-junior-sme-customer-success-manager-dach-m-w-d": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "alasco-register-your-interest-sales-customer-success-customer-enablement-dach": {
     "first_seen": "2026-12-09",
@@ -177,11 +177,11 @@
   },
   "algolia-customer-success-manager-east": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "algolia-customer-success-manager-west": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22"
+    "last_seen": "2026-12-28"
   },
   "algosec-customer-success-manager-technical": {
     "first_seen": "2026-12-09",
@@ -215,9 +215,17 @@
     "first_seen": "2026-12-18",
     "last_seen": "2026-12-22"
   },
+  "allspice-customer-success": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  "alpha-ii-customer-success-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
   "alphasense-account-manager-life-sciences": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "alphasense-digital-customer-success-manager": {
     "first_seen": "2026-12-11",
@@ -225,7 +233,7 @@
   },
   "alphasense-digital-customer-success-manager-corporate": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "american-red-cross-donor-recruitment-account-manager": {
     "first_seen": "2026-12-10",
@@ -237,7 +245,7 @@
   },
   "amerisourcebergen-customer-onboarding-associate-specialist-veterinary": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "amn-healthcare-account-manager-schools": {
     "first_seen": "2026-12-08",
@@ -249,11 +257,11 @@
   },
   "ampa-client-support-and-implementation-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ampa-events-and-client-onboarding-coordinator": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "amplemarket-scale-customer-success-manager": {
     "first_seen": "2026-12-17",
@@ -273,15 +281,15 @@
   },
   "anthropic-scaled-adoption-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ao-central-new-member-onboarding-specialist": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ao-central-remote-client-success-representative": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "apco-holdings-retention-specialist": {
     "first_seen": "2026-12-06",
@@ -289,7 +297,7 @@
   },
   "appfire-customer-success-manager": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "applied-industrial-technologies-account-manager-fp": {
     "first_seen": "2026-12-08",
@@ -298,6 +306,10 @@
   "apryse-customer-success-manager-mipacs": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-11"
+  },
+  "aptarro-customer-success-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "arable-customer-success-manager-nebraska": {
     "first_seen": "2026-12-18",
@@ -313,7 +325,7 @@
   },
   "artemis-connection-docebo-implementation-specialist": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "arthur-j-gallagher-and-benefits-implementation-specialist": {
     "first_seen": "2026-12-07",
@@ -345,11 +357,11 @@
   },
   "atlassian-customer-success-manager-dx": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "atomic-implementation-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "atominvest-implementation-manager": {
     "first_seen": "2026-12-06",
@@ -361,7 +373,7 @@
   },
   "authologic-customer-success-specialist-fintech-identity-verification": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "autodesk-implementation-consultant-forma": {
     "first_seen": "2026-12-06",
@@ -413,7 +425,7 @@
   },
   "bart-a-portside-company-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "basf-account-manager": {
     "first_seen": "2026-12-10",
@@ -429,7 +441,7 @@
   },
   "bbg-accounting-onboarding-specialist": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bcd-travel-regional-account-manager": {
     "first_seen": "2026-12-09",
@@ -445,7 +457,7 @@
   },
   "bennie-customer-experience-manager-select-market": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bertelsmann-account-manager-prek-12-northeast": {
     "first_seen": "2026-12-08",
@@ -473,11 +485,11 @@
   },
   "beyond-finance-bilingual-client-retention-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "beyond-finance-client-retention-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bhg-financial-email-marketing-specialist": {
     "first_seen": "2026-12-06",
@@ -505,15 +517,15 @@
   },
   "bitrise-lifecycle-marketing-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bitwarden-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "blanchard-customer-success-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "blastpoint-account-manager": {
     "first_seen": "2026-12-06",
@@ -521,7 +533,7 @@
   },
   "block-smb-account-manager-services": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "blossom-account-manager": {
     "first_seen": "2026-12-10",
@@ -541,11 +553,11 @@
   },
   "blueberry-medical-lifecycle-marketing-specialist": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bluesight-customer-success-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bluevoyant-digital-pod-leader-client-success": {
     "first_seen": "2026-12-07",
@@ -597,7 +609,7 @@
   },
   "booksy-customer-success-retention-advisor-us-bilingual-english-spanish": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "boredm-customer-success-manager": {
     "first_seen": "2026-12-09",
@@ -613,7 +625,7 @@
   },
   "box-associate-implementation-consultant": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "box-customer-success-manager-higher-ed": {
     "first_seen": "2026-12-15",
@@ -641,7 +653,7 @@
   },
   "braze-manager-technical-account-management": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "brex-account-manager-i": {
     "first_seen": "2026-12-06",
@@ -665,11 +677,11 @@
   },
   "brightwheel-customer-account-specialist": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "brightwheel-manager-customer-onboarding": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "brilliant-creative-account-manager": {
     "first_seen": "2026-12-19",
@@ -677,7 +689,7 @@
   },
   "brinc-drones-customer-success-operations-specialist": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "bubblehouse-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -705,15 +717,15 @@
   },
   "busright-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "busright-implementation-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "busright-scaled-customer-success-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "buzztechmedia-customer-onboarding-consultant": {
     "first_seen": "2026-12-09",
@@ -733,7 +745,7 @@
   },
   "cambium-learning-group-lifecycle-customer-success-manager": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "canals-customer-success-manager": {
     "first_seen": "2026-12-11",
@@ -745,7 +757,7 @@
   },
   "cargurus-manager-national-field-account-management": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "carson-group-integrated-office-implementation-manager": {
     "first_seen": "2026-12-06",
@@ -753,7 +765,7 @@
   },
   "cas-sa51p3-customer-success-manager": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "catalis-payments-customer-success-manager": {
     "first_seen": "2026-12-24",
@@ -833,7 +845,7 @@
   },
   "cision-sled-account-manager-i-west": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "civicplus-customer-success-manager": {
     "first_seen": "2026-12-11",
@@ -849,11 +861,15 @@
   },
   "classpass-corporate-account-manager": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "classwallet-implementation-specialist": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-13"
+  },
+  "clean-energy-services-junior-account-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "clearesult-account-manager": {
     "first_seen": "2026-12-18",
@@ -865,15 +881,15 @@
   },
   "cleargov-implementation-consultant": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "clearway-health-talent-and-onboarding-specialist": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cleo-customer-success-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "clickhouse-global-gtm-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -881,7 +897,7 @@
   },
   "cloudbees-technical-customer-success-manager-east-coast": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cloudelligent-customer-success-manager": {
     "first_seen": "2026-12-10",
@@ -893,7 +909,7 @@
   },
   "club-caddie-implementation-specialist": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "coalition-customer-success-associate": {
     "first_seen": "2026-12-06",
@@ -901,15 +917,15 @@
   },
   "code42-channel-account-manager-smb-territory-reseller-houston-tx": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cognizo-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "collectors-account-manager-marketplace-demand": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "collibra-commercial-account-manager": {
     "first_seen": "2026-12-06",
@@ -917,7 +933,7 @@
   },
   "comfrt-lifecycle-marketing-crm-specialist": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "commence-marketing-and-customer-engagement-manager": {
     "first_seen": "2026-12-06",
@@ -953,7 +969,7 @@
   },
   "connecteam-smb-onboarding-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "connecteam-smb-onboarding-manager-spanish-speaker": {
     "first_seen": "2026-12-06",
@@ -981,15 +997,15 @@
   },
   "cordance-onboarding-specialist": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "corelight-customer-success-manager-commercial": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "corelight-customer-success-manager-federal": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "coretek-services-client-success-manager": {
     "first_seen": "2026-12-17",
@@ -1033,7 +1049,7 @@
   },
   "crowdstrike-corporate-account-manager-latam": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "crowdstrike-manager-technical-account-management-public-sector": {
     "first_seen": "2026-12-15",
@@ -1041,11 +1057,11 @@
   },
   "crowdstrike-program-manager-digital-customer-success": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cultlike-account-manager-retention-strategist-klaviyo-beauty-dtc": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cummins-retirement-implementation-manager": {
     "first_seen": "2026-12-07",
@@ -1053,7 +1069,7 @@
   },
   "cumula-3-group-netsuite-account-manager": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "current-cas-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -1061,7 +1077,7 @@
   },
   "customer-io-customer-success-manager-scale": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "cybermedia-technologies-program-manager-account-manager": {
     "first_seen": "2026-12-16",
@@ -1085,7 +1101,7 @@
   },
   "daysheets-client-success-manager": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dealer-spike-account-manager-customer-success": {
     "first_seen": "2026-12-07",
@@ -1097,11 +1113,11 @@
   },
   "dealercopilot-customer-success-manager": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dealercopilot-implementation-manager": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "deel-benefits-implementation-manager": {
     "first_seen": "2026-12-06",
@@ -1113,27 +1129,27 @@
   },
   "delinea-renewals-manager": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "deluxe-implementation-consultant": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dept-account-coordinator-paid-search": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dept-account-coordinator-programmatic": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dept-account-manager-paid-social": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "dept-account-manager-retail-search": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "devsavant-mid-level-customer-success-manager": {
     "first_seen": "2026-12-22",
@@ -1161,7 +1177,7 @@
   },
   "disco-lifecycle-marketing-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "disco-lifecycle-marketing-manager-onboarding-and-retention": {
     "first_seen": "2026-12-06",
@@ -1183,9 +1199,17 @@
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06"
   },
+  "dot-compliance-customer-lifecycle-marketing-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
   "drift-customer-success-manager": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-11"
+  },
+  "driversnote-customer-success-manager-apac": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "dropbox-customer-success-business-operations-manager": {
     "first_seen": "2026-12-06",
@@ -1193,7 +1217,11 @@
   },
   "dscout-renewals-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
+  },
+  "dsi-systems-partner-account-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "dtex-systems-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -1209,7 +1237,7 @@
   },
   "dynatrace-customer-success-manager-public-sector": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "e4health-audit-and-client-engagement-manager": {
     "first_seen": "2026-12-08",
@@ -1225,7 +1253,7 @@
   },
   "ecp-account-manager": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "edmentum-customer-success-manager-specialized-accounts": {
     "first_seen": "2026-12-10",
@@ -1253,11 +1281,11 @@
   },
   "element-fleet-management-client-success-project-manager": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "elevate-reach-customer-onboarding-representative": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "elisity-view-role-channel-account-manager": {
     "first_seen": "2026-12-06",
@@ -1325,7 +1353,7 @@
   },
   "everbridge-account-manager": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "evercam-construction-visibility-customer-success-manager": {
     "first_seen": "2026-12-09",
@@ -1345,7 +1373,7 @@
   },
   "everdriven-account-specialist-seattle": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "everdriven-account-specialist-southern-california": {
     "first_seen": "2026-12-10",
@@ -1361,7 +1389,7 @@
   },
   "everpure-lifecycle-value-manager-germany": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "everpure-partner-account-manager-sled-tolam": {
     "first_seen": "2026-12-23",
@@ -1385,7 +1413,7 @@
   },
   "evolv-technologies-customer-success-manager-sports-and-entertainment": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "evolv-technologies-customer-success-specialist": {
     "first_seen": "2026-12-18",
@@ -1425,11 +1453,11 @@
   },
   "expensify-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "exponent-partners-client-engagement-manager": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ezurio-customer-success-specialist": {
     "first_seen": "2026-12-06",
@@ -1449,7 +1477,7 @@
   },
   "fanduel-vip-account-manager-colorado-sportsbook": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fanduel-vip-account-manager-michigan-casino": {
     "first_seen": "2026-12-09",
@@ -1465,7 +1493,7 @@
   },
   "fanduel-vip-account-manager-pennsylvania-sportsbook": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fanduel-vip-account-manager-sportsbook": {
     "first_seen": "2026-12-08",
@@ -1473,7 +1501,7 @@
   },
   "fanduel-vip-account-manager-virginia-sportsbook": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fbs-customer-success-manager": {
     "first_seen": "2026-12-09",
@@ -1485,7 +1513,7 @@
   },
   "ferguson-lifecycle-marketing-strategist": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fetch-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -1505,15 +1533,15 @@
   },
   "fieldwire-mid-market-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fieldwire-renewal-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "finch-manager-account-management": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "first-due-implementation-consultant-community-risk-reduction": {
     "first_seen": "2026-12-06",
@@ -1533,7 +1561,7 @@
   },
   "fleetworthy-account-manager-mid-market": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fleetworthy-implementation-specialist-small-market-business": {
     "first_seen": "2026-12-11",
@@ -1593,7 +1621,7 @@
   },
   "forward-financing-account-specialist-ii": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "forward-financing-channel-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -1609,7 +1637,7 @@
   },
   "found-lifecycle-marketing-specialist": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "fourkites-implementation-manager": {
     "first_seen": "2026-12-10",
@@ -1677,7 +1705,7 @@
   },
   "gainsight-renewals-operations-analyst": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "gan-integrity-implementation-manager": {
     "first_seen": "2026-12-10",
@@ -1725,7 +1753,7 @@
   },
   "gitlab-customer-success-latam": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "gitlab-customer-success-manager-east": {
     "first_seen": "2026-12-06",
@@ -1741,7 +1769,7 @@
   },
   "givebacks-district-account-manager": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "global-business-travel-association-contractor-email-marketing-specialist": {
     "first_seen": "2026-12-19",
@@ -1761,11 +1789,11 @@
   },
   "goguardian-customer-success-associate": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "goguardian-customer-success-manager-foundation-east": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "goguardian-customer-success-manager-foundation-west": {
     "first_seen": "2026-12-11",
@@ -1781,7 +1809,7 @@
   },
   "govworx-customer-onboarding-consultant": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "grabber-construction-products-international-customer-success-specialist": {
     "first_seen": "2026-12-07",
@@ -1809,11 +1837,11 @@
   },
   "gravity-global-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "graylog-renewal-specialist": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "green-leaf-payroll-and-business-solutions-implementation-manager": {
     "first_seen": "2026-12-06",
@@ -1849,7 +1877,7 @@
   },
   "guideline-customer-success-manager": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "guidepoint-security-account-manager": {
     "first_seen": "2026-12-10",
@@ -1861,7 +1889,7 @@
   },
   "guidepoint-security-sales-operations-specialist-renewals-mid-atlantic": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "h-and-r-block-small-business-account-manager": {
     "first_seen": "2026-12-11",
@@ -1877,7 +1905,7 @@
   },
   "hard-rock-digital-coordinator-casino-lifecycle-crm": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "harris-account-manager": {
     "first_seen": "2026-12-23",
@@ -1893,15 +1921,15 @@
   },
   "harvey-customer-success-manager-latam": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "harvey-customer-success-manager-mid-market-asset-management": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "harvey-customer-success-manager-mid-market-portugese-speaking": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "harvey-mid-market-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -1949,11 +1977,11 @@
   },
   "hewlett-packard-enterprise-account-manager-networking": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-commercial-account-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-commercial-account-manager-ii-networking-intermediate": {
     "first_seen": "2026-12-06",
@@ -1961,7 +1989,7 @@
   },
   "hewlett-packard-enterprise-commercial-account-manager-v-networking": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -1969,11 +1997,11 @@
   },
   "hewlett-packard-enterprise-federal-system-integrator-account-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-global-and-majors-account-manager-houston-tx": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-global-and-majors-account-manager-hpe-networking": {
     "first_seen": "2026-12-07",
@@ -1981,11 +2009,11 @@
   },
   "hewlett-packard-enterprise-global-and-majors-account-manager-hpe-networking-chicago-il": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-global-and-majors-account-manager-hpe-networking-cincinnati-oh-or-columbus-oh": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "hewlett-packard-enterprise-territory-account-manager-sled": {
     "first_seen": "2026-12-06",
@@ -1993,7 +2021,7 @@
   },
   "higher-logic-account-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "highlightta-account-manager": {
     "first_seen": "2026-12-12",
@@ -2029,7 +2057,7 @@
   },
   "horizon3-ai-renewals-manager-southeast": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "houzz-customer-success-manager": {
     "first_seen": "2026-12-22",
@@ -2045,15 +2073,15 @@
   },
   "human-interest-client-relationship-manager-i": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "human-interest-customer-success-advocate": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "human-interest-inside-partner-account-manager": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "human-interest-partner-account-manager-boise": {
     "first_seen": "2026-12-06",
@@ -2061,7 +2089,7 @@
   },
   "human-interest-partner-account-manager-central-illinois": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "human-interest-partner-account-manager-cleveland": {
     "first_seen": "2026-12-06",
@@ -2081,7 +2109,7 @@
   },
   "human-interest-partner-account-manager-jackson-ms": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "human-interest-partner-account-manager-lexington": {
     "first_seen": "2026-12-06",
@@ -2101,7 +2129,7 @@
   },
   "human-interest-partner-account-manager-virginia-beach": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "humana-customer-success-agent": {
     "first_seen": "2026-12-20",
@@ -2110,6 +2138,10 @@
   "huntress-channel-account-manager-i-service-providers": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-06"
+  },
+  "huntress-labs-associate-account-manager-service-providers": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "huntress-labs-channel-account-manager-i": {
     "first_seen": "2026-12-06",
@@ -2121,7 +2153,7 @@
   },
   "huntress-labs-manager-channel-account-management-service-providers": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "huntress-labs-renewals-manager-mid-market": {
     "first_seen": "2026-12-16",
@@ -2149,7 +2181,7 @@
   },
   "i-tech-support-client-success-manager": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "iclosed-customer-success-specialist-cet-shift": {
     "first_seen": "2026-12-13",
@@ -2185,19 +2217,19 @@
   },
   "imanage-account-manager-west-coast-legal": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "imanage-customer-success-manager-closing-folders-west-coast": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "impact-care-customer-success-project-manager": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "impact-care-customer-success-project-manager-california-ecm": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "inbody-customer-experience-manager": {
     "first_seen": "2026-12-06",
@@ -2205,7 +2237,7 @@
   },
   "incident-iq-implementation-specialist": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "independence-pet-group-operations-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -2257,7 +2289,7 @@
   },
   "ispeedtolead-customer-success-manager-agent-partners": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ixsystems-account-manager-west": {
     "first_seen": "2026-12-16",
@@ -2265,7 +2297,7 @@
   },
   "jacobian-implementation-consultant": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "jane-technologies-account-manager-brand-media": {
     "first_seen": "2026-12-21",
@@ -2297,7 +2329,7 @@
   },
   "jonas-software-implementation-specialist": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "jonas-software-project-and-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -2311,13 +2343,17 @@
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27"
   },
+  "junction-customer-success-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
   "jungle-scout-customer-success-manager": {
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-11"
   },
   "justworks-customer-success-manager": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "kaiser-permanente-account-manager-i": {
     "first_seen": "2026-12-10",
@@ -2349,7 +2385,7 @@
   },
   "keeper-security-customer-success-manager-mid-market": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "keeper-security-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -2357,19 +2393,19 @@
   },
   "keeper-security-manager-account-management-amer": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "keeper-security-sled-customer-success-manager-mid-market": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "keeper-security-technical-implementation-specialist": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "keeper-security-technical-implementation-specialist-air-gapped-solutions": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ketch-technical-implementation-consultant": {
     "first_seen": "2026-12-09",
@@ -2389,7 +2425,7 @@
   },
   "kindred-lifecycle-marketing-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "kore-wireless-customer-success-manager": {
     "first_seen": "2026-12-22",
@@ -2413,7 +2449,7 @@
   },
   "launchmetrics-customer-success-manager": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "lbb-specialties-holdings-sales-account-manager-food-and-nutrition-ingredients-chicago-midwest": {
     "first_seen": "2026-12-08",
@@ -2469,7 +2505,7 @@
   },
   "liberty-mutual-customer-onboarding-specialist": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "lifeforce-lifecycle-marketing-manager": {
     "first_seen": "2026-12-06",
@@ -2505,11 +2541,11 @@
   },
   "localize-manager-customer-success-and-retention": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "lsa-hr-account-manager": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ludi-client-success-manager": {
     "first_seen": "2026-12-12",
@@ -2537,11 +2573,11 @@
   },
   "m-files-account-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "m3usa-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "machinio-saas-onboarding-coordinator": {
     "first_seen": "2026-12-06",
@@ -2553,7 +2589,7 @@
   },
   "madison-logic-renewals-manager": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "manageamerica-property-management-software-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -2597,7 +2633,7 @@
   },
   "matador-solutions-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "mazzella-account-manager": {
     "first_seen": "2026-12-06",
@@ -2625,7 +2661,7 @@
   },
   "metalbear-customer-success-manager": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "metamask-vip-relationship-manager": {
     "first_seen": "2026-12-06",
@@ -2653,7 +2689,7 @@
   },
   "mitratech-account-manager": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "mitsubishi-electric-us-renewal-specialist": {
     "first_seen": "2026-12-06",
@@ -2661,7 +2697,7 @@
   },
   "mixpanel-renewals-manager": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "modernizing-medicine-renewals-coordinator": {
     "first_seen": "2026-12-12",
@@ -2686,6 +2722,10 @@
   "monday-com-customer-success-manager": {
     "first_seen": "2026-12-19",
     "last_seen": "2026-12-21"
+  },
+  "monday-com-renewal-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "mongodb-manager-customer-success-operations": {
     "first_seen": "2026-12-08",
@@ -2789,15 +2829,15 @@
   },
   "netbox-labs-channel-account-manager-central": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "netbox-labs-channel-account-manager-west": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "netvendor-lifecycle-and-campaign-marketing-specialist": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "netwrix-account-manager-ii-southwest": {
     "first_seen": "2026-12-07",
@@ -2817,7 +2857,7 @@
   },
   "nexcess-customer-success-manager-i": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "next-college-student-athlete-ncsa-account-manager": {
     "first_seen": "2026-12-12",
@@ -2873,7 +2913,7 @@
   },
   "nuvant-consulting-group-client-onboarding-specialist": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "nuvant-consulting-group-client-success-representative": {
     "first_seen": "2026-12-08",
@@ -2881,7 +2921,7 @@
   },
   "nuvant-consulting-group-remote-client-account-specialist": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "odyssey-implementation-specialist": {
     "first_seen": "2026-12-15",
@@ -2893,11 +2933,11 @@
   },
   "okx-vip-relationship-manager-taiwan": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "omada-health-customer-success-manager-mid-market": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "omni-omni-co-customer-success-manager": {
     "first_seen": "2026-12-24",
@@ -2909,7 +2949,7 @@
   },
   "onebrief-marketing-automation-specialist": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "onesource-virtual-renewals-manager": {
     "first_seen": "2026-12-07",
@@ -2929,7 +2969,7 @@
   },
   "ooma-implementation-specialist": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "openai-growth-lifecycle-marketing-manager": {
     "first_seen": "2026-12-06",
@@ -2937,7 +2977,7 @@
   },
   "openborder-customer-success-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "opendate-client-success-manager": {
     "first_seen": "2026-12-18",
@@ -2961,15 +3001,15 @@
   },
   "optivate-implementation-specialist-clinical-applications": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "optivate-implementation-specialist-practice-management": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "optum-field-account-manager-mid-market-remote-in-louisiana-or-mississippi": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "orca-security-customer-success-manager": {
     "first_seen": "2026-12-09",
@@ -2981,11 +3021,11 @@
   },
   "osano-lifecycle-marketing-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ottimate-customer-success-manager-2-mid-market": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ottimate-customer-success-manager-mid-market": {
     "first_seen": "2026-12-06",
@@ -2993,7 +3033,7 @@
   },
   "outreach-account-manager-commercial": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "outreach-io-account-manager-commercial": {
     "first_seen": "2026-12-10",
@@ -3009,7 +3049,7 @@
   },
   "owner-customer-success-manager-retention": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "oxford-medical-simulation-account-manager-academia-smb": {
     "first_seen": "2026-12-12",
@@ -3057,7 +3097,7 @@
   },
   "partsbase-domestic-customer-success-manager": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pathways-2-solutions-implementation-specialist": {
     "first_seen": "2026-12-09",
@@ -3065,11 +3105,11 @@
   },
   "paubox-implementation-specialist": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pavago-cold-email-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "payabli-operations-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -3105,7 +3145,7 @@
   },
   "pencil-customer-success-partnership-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pencil-customer-success-partnerships-manager": {
     "first_seen": "2026-12-18",
@@ -3117,11 +3157,11 @@
   },
   "permitflow-implementation-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "perplexity-commercial-account-manager": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pets-at-home-insurance-training-quality-and-customer-experience-manager": {
     "first_seen": "2026-12-24",
@@ -3129,7 +3169,7 @@
   },
   "phantom-growth-marketing-manager-lifecycle": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "phorest-salon-software-onboarding-specialist": {
     "first_seen": "2026-12-07",
@@ -3141,15 +3181,15 @@
   },
   "planhub-lifecycle-marketing-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "podium-ai-customer-success-manager-automotive-houston": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "podium-ai-customer-success-manager-automotive-ohio": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "podium-regional-customer-success-manager-automotive": {
     "first_seen": "2026-12-21",
@@ -3165,7 +3205,7 @@
   },
   "pointclickcare-customer-success-manager-8-month-contract-west": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pointclickcare-customer-success-manager-great-lakes": {
     "first_seen": "2026-12-06",
@@ -3177,7 +3217,7 @@
   },
   "practicetek-customer-success-advisor": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "practicetek-customer-success-advisor-mid-market": {
     "first_seen": "2026-12-09",
@@ -3189,7 +3229,7 @@
   },
   "practicetek-customer-success-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "practicetek-onboarding-specialist-dental-ortho": {
     "first_seen": "2026-12-09",
@@ -3197,7 +3237,7 @@
   },
   "practicetek-software-onboarding-specialist-chiropractic": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "precisely-renewal-account-manager-ii": {
     "first_seen": "2026-12-16",
@@ -3205,7 +3245,7 @@
   },
   "precisely-us-jobs-renewal-account-manager-ii": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "precision-design-solutions-account-manager": {
     "first_seen": "2026-12-24",
@@ -3213,19 +3253,19 @@
   },
   "premier-gpo-implementation-specialist-coc": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "preveil-customer-success-manager": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "preveil-preferred-partner-relationship-manager": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "preveil-product-marketing-manager-customer-and-lifecycle": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "prime-therapeutics-account-manager": {
     "first_seen": "2026-12-23",
@@ -3241,7 +3281,7 @@
   },
   "prochant-us-revenue-cycle-implementation-manager-dme-infusion": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "procore-onboarding-manager-professional-services": {
     "first_seen": "2026-12-07",
@@ -3265,7 +3305,7 @@
   },
   "proscia-customer-success-manager-clinical": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "prosites-account-manager": {
     "first_seen": "2026-12-12",
@@ -3277,7 +3317,7 @@
   },
   "prosites-onboarding-specialist": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "prospyr-customer-success-analyst": {
     "first_seen": "2026-12-16",
@@ -3289,11 +3329,11 @@
   },
   "purecars-implementation-manager-lifecycle-marketing": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "purple-rock-scissors-account-coordinator": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pursuit-customer-onboarding-and-enablement-specialist": {
     "first_seen": "2026-12-06",
@@ -3301,11 +3341,11 @@
   },
   "pursuit-customer-onboarding-and-enablement-specialist-ann-arbor-mi": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "pylon-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "q4-customer-success-associate": {
     "first_seen": "2026-12-12",
@@ -3337,11 +3377,11 @@
   },
   "quo-customer-implementation-manager": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "radicle-health-customer-success-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "radicle-health-customer-success-specialist": {
     "first_seen": "2026-12-15",
@@ -3361,7 +3401,7 @@
   },
   "rankings-io-account-coordinator-digital-marketing": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rankings-io-account-manager-digital-marketing": {
     "first_seen": "2026-12-20",
@@ -3389,7 +3429,7 @@
   },
   "reach-financial-customer-experience-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "reachdesk-client-success-associate": {
     "first_seen": "2026-12-17",
@@ -3397,15 +3437,19 @@
   },
   "rechat-customer-success-trainer": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "red-hat-consulting-services-account-specialist-3": {
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12"
   },
+  "red-hat-sales-account-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
   "red-hat-sales-account-manager-2": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "red-hat-sales-account-manager-3": {
     "first_seen": "2026-12-06",
@@ -3413,7 +3457,7 @@
   },
   "red-oak-isd-key-client-success-manager": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "redwing-shoes-business-account-specialist": {
     "first_seen": "2026-12-08",
@@ -3453,7 +3497,7 @@
   },
   "revive-customer-success-manager-i": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "revive-implementation-manager": {
     "first_seen": "2026-12-08",
@@ -3473,11 +3517,11 @@
   },
   "rippling-account-manager-ent-growth-and-retention-hr-services-channel": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-account-manager-mid-market-growth-and-retention-core": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-account-manager-rippling-spend": {
     "first_seen": "2026-12-06",
@@ -3485,39 +3529,39 @@
   },
   "rippling-account-manager-smb-growth-and-retention-channel": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-account-manager-smb-growth-and-retention-core": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-associate-customer-success-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-manager-broker": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-manager-global-contractors": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-manager-global-payroll-namer": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-manager-hr-services": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-specialist-benefits": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-implementation-specialist-payroll": {
     "first_seen": "2026-12-06",
@@ -3525,35 +3569,35 @@
   },
   "rippling-implementation-specialist-platform": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-manager-customer-success-management": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-manager-mid-market-account-management-core": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-manager-mid-market-account-management-partner-referred-business": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-manager-mid-market-account-management-peo-hrs": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-manager-technical-account-management-key-accounts": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-mid-market-account-manager-channel": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rippling-mid-market-account-manager-hrs-peo": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rise-data-labs-ai-training-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -3617,7 +3661,7 @@
   },
   "rwazi-customer-success-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "rxpost-customer-success-manager": {
     "first_seen": "2026-12-18",
@@ -3645,11 +3689,11 @@
   },
   "sailor-health-credentialing-onboarding-specialist-caqh": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sailor-health-provider-onboarding-coordinator-credentialing": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "salesforce-customer-success-manager": {
     "first_seen": "2026-12-11",
@@ -3677,11 +3721,11 @@
   },
   "samsara-customer-success-account-manager-basic": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "samsara-customer-success-account-manager-digital": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "samsara-customer-success-account-manager-mid-market": {
     "first_seen": "2026-12-11",
@@ -3689,15 +3733,15 @@
   },
   "samsara-customer-success-adoption-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "samsara-customer-success-manager-scale": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "samsara-digital-customer-success-manager-ai-and-automation": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "samsara-implementation-consultant": {
     "first_seen": "2026-12-06",
@@ -3705,7 +3749,7 @@
   },
   "sanderson-firm-client-success-specialist": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sanford-health-customer-success-strategist": {
     "first_seen": "2026-12-06",
@@ -3717,11 +3761,11 @@
   },
   "searadar-crm-marketing-manager": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "searadar-customer-success-manager": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "search-atlas-customer-success-manager": {
     "first_seen": "2026-12-12",
@@ -3733,7 +3777,7 @@
   },
   "securly-customer-success-manager-digital-k-12": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sembi-customer-success-manager-testrail": {
     "first_seen": "2026-12-06",
@@ -3741,7 +3785,7 @@
   },
   "semperis-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sentinelone-deployment-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -3753,7 +3797,7 @@
   },
   "sentinelone-services-renewals-specialist-client-development-east": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sequence-onboarding-manager-product-specialist": {
     "first_seen": "2026-12-06",
@@ -3769,7 +3813,7 @@
   },
   "sharp-performance-field-implementation-specialist": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "shi-international-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -3789,7 +3833,7 @@
   },
   "simplyinsured-employer-benefits-account-coordinator": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "sisense-customer-success-manager": {
     "first_seen": "2026-12-21",
@@ -3801,11 +3845,11 @@
   },
   "sitecore-account-manager-commercial-east": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "smartbug-media-account-manager-paid-media": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "smartlight-analytics-implementation-specialist": {
     "first_seen": "2026-12-06",
@@ -3893,19 +3937,19 @@
   },
   "stellar-customer-success-manager": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "stellar-remote-customer-success-manager": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "stio-retention-marketing-coordinator": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "storyblocks-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "strategy-labs-client-success-associate": {
     "first_seen": "2026-12-06",
@@ -3913,7 +3957,7 @@
   },
   "stripe-growth-marketing-manager-lifecycle": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "strive-compounding-pharmacy-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -3925,15 +3969,15 @@
   },
   "strongpoint-partners-retirement-onboarding-specialist-tfg": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "structured-retention-strategist-lifecycle-marketing": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "stuut-implementation-manager": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "suki-customer-success-manager-i-trainer": {
     "first_seen": "2026-12-06",
@@ -3941,7 +3985,7 @@
   },
   "superdial-account-manager-healthcare-rcm": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "superhuman-lifecycle-marketing-specialist-portfolio-growth": {
     "first_seen": "2026-12-06",
@@ -3953,15 +3997,15 @@
   },
   "sureco-account-manager": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "surglogs-customer-success-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "swoop-email-and-lifecycle-marketing-contractor-myhealthteam": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "swyft-filings-account-manager-partnerships": {
     "first_seen": "2026-12-11",
@@ -3977,11 +4021,11 @@
   },
   "t3-services-group-lifecycle-marketing-specialist": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "talkny-therapy-recruiting-and-onboarding-specialist": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "talkshoplive-performance-marketing-and-crm-manager": {
     "first_seen": "2026-12-06",
@@ -3989,7 +4033,7 @@
   },
   "tapcheck-implementation-manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "te-connectivity-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -4001,7 +4045,7 @@
   },
   "teamsnap-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "teamviewer-commercial-account-manager": {
     "first_seen": "2026-12-10",
@@ -4009,7 +4053,7 @@
   },
   "techstars-freelance-hubspot-and-email-marketing-specialist": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "tempus-ai-regional-account-manager-east": {
     "first_seen": "2026-12-12",
@@ -4029,7 +4073,7 @@
   },
   "tessco-regional-account-manager": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "tessco-technologies-regional-account-manager": {
     "first_seen": "2026-12-07",
@@ -4101,7 +4145,7 @@
   },
   "thrivecart-onboarding-specialist-freelance": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "togetherwork-customer-onboarding-specialist": {
     "first_seen": "2026-12-10",
@@ -4113,7 +4157,7 @@
   },
   "topsarge-business-solutions-training-and-change-adoption-specialist": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "toray-advanced-composites-account-manager-ii-southern-california-region": {
     "first_seen": "2026-12-26",
@@ -4137,7 +4181,7 @@
   },
   "treeline-client-success-manager": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "trimark-usa-customer-success-associate": {
     "first_seen": "2026-12-09",
@@ -4161,7 +4205,7 @@
   },
   "trm-labs-customer-success-systems-revenue-ops": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "trueblue-account-manager": {
     "first_seen": "2026-12-07",
@@ -4189,7 +4233,7 @@
   },
   "umaez-email-and-lifecycle-marketing-manager-retention": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "understory-account-manager-p-and-c": {
     "first_seen": "2026-12-06",
@@ -4209,7 +4253,7 @@
   },
   "unison-risk-advisors-client-manager-group-benefits": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "unitedhealth-group-client-service-account-manager": {
     "first_seen": "2026-12-09",
@@ -4233,7 +4277,7 @@
   },
   "usa-today-account-manager-client-success": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "usa-today-account-manager-local-markets": {
     "first_seen": "2026-12-17",
@@ -4241,11 +4285,11 @@
   },
   "vald-client-success-manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "valdera-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "valon-data-implementation-manager": {
     "first_seen": "2026-12-06",
@@ -4253,7 +4297,7 @@
   },
   "valtech-marketing-automation-specialist": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "vamo-customer-success-manager": {
     "first_seen": "2026-12-17",
@@ -4265,7 +4309,7 @@
   },
   "velocityehs-mid-market-account-manager": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "ventra-health-manager-client-success-emergency-hospital-medicine": {
     "first_seen": "2026-12-06",
@@ -4281,19 +4325,19 @@
   },
   "versapay-customer-account-manager-ii": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "versapay-customer-success-manager-digital-payments": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "versaterm-customer-success-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "vetcove-associate-account-manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "vialytics-customer-onboarding-manager": {
     "first_seen": "2026-12-06",
@@ -4305,11 +4349,11 @@
   },
   "virtual-task-buddie-remote-client-onboarding-specialist": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "virtualite-wfh-client-onboarding-specialist": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "virtualite-wfh-sales-and-client-onboarding-specialist": {
     "first_seen": "2026-12-07",
@@ -4317,7 +4361,7 @@
   },
   "visionary-360-halo-psa-implementation-specialist": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "visionary-360-implementation-specialist-halo-psa": {
     "first_seen": "2026-12-07",
@@ -4325,7 +4369,7 @@
   },
   "vodori-customer-success-manager-growth-and-scaled-programs": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "vonage-customer-success-manager-api": {
     "first_seen": "2026-12-06",
@@ -4333,7 +4377,7 @@
   },
   "vox-media-group-account-manager": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "voya-financial-client-relationship-manager": {
     "first_seen": "2026-12-06",
@@ -4365,7 +4409,7 @@
   },
   "wealthbox-implementation-consultant": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "web-travel-group-customer-success-manager": {
     "first_seen": "2026-12-21",
@@ -4389,7 +4433,7 @@
   },
   "wing-assistant-customer-success-manager": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "wiser-solutions-customer-success-manager": {
     "first_seen": "2026-12-06",
@@ -4409,11 +4453,11 @@
   },
   "workwave-account-manager-smb-sales": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "workwave-customer-success-specialist": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "workwave-mid-market-account-manager": {
     "first_seen": "2026-12-13",
@@ -4421,7 +4465,7 @@
   },
   "workyard-scaled-customer-success-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "workyard-software-implementation-specialist": {
     "first_seen": "2026-12-09",
@@ -4437,7 +4481,7 @@
   },
   "wrapbook-implementation-specialist-film-and-television": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "wrike-manager-of-renewals-ams-and-apj": {
     "first_seen": "2026-12-06",
@@ -4446,6 +4490,10 @@
   "xylem-aftermarket-account-specialist": {
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-12"
+  },
+  "yates-industries-regional-account-manager": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   "yell-client-success-manager": {
     "first_seen": "2026-12-17",
@@ -4465,7 +4513,7 @@
   },
   "yurts-mission-success-customer-success-manager-ongoing-opportunities": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "zen-educate-customer-success-specialist": {
     "first_seen": "2026-12-10",
@@ -4473,15 +4521,15 @@
   },
   "zip-security-customer-success-account-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "zip-security-customer-success-operations-and-technical-enablement-manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "zocdoc-technical-implementation-specialist-ii": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27"
+    "last_seen": "2026-12-28"
   },
   "zoom-api-integrations-implementation-specialist": {
     "first_seen": "2026-12-08",
