@@ -91,6 +91,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:ambient.ai": {
+    "name": "Ambient.ai",
+    "ats": "ashby",
+    "token": "ambient.ai",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-29"
+  },
   "ashby:apollo-graphql": {
     "name": "Apollo GraphQL",
     "ats": "ashby",
@@ -665,6 +672,13 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
   },
+  "ashby:hyperexponential": {
+    "name": "hyperexponential",
+    "ats": "ashby",
+    "token": "hyperexponential",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-29"
+  },
   "ashby:illumio": {
     "name": "Illumio",
     "ats": "ashby",
@@ -741,6 +755,13 @@
     "token": "legora",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:lightfield": {
+    "name": "Lightfield",
+    "ats": "ashby",
+    "token": "Lightfield",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-29"
   },
   "ashby:lovable": {
     "name": "Lovable",
@@ -867,6 +888,13 @@
     "token": "nory",
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
+  },
+  "ashby:nuitee": {
+    "name": "Nuitée | Enabling All Companies to Build Travel Solutions",
+    "ats": "ashby",
+    "token": "nuitee",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-29"
   },
   "ashby:odyssey": {
     "name": "Odyssey",
@@ -1226,6 +1254,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "ashby:snyk": {
+    "name": "Snyk",
+    "ats": "ashby",
+    "token": "Snyk",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-29"
+  },
   "ashby:socialscout": {
     "name": "Social Scout Email Marketing",
     "ats": "ashby",
@@ -1534,7 +1569,7 @@
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-27",
-    "failures": 1
+    "failures": 2
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1956,6 +1991,13 @@
     "token": "atoms",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
+  },
+  "greenhouse:axonius": {
+    "name": "Axonius",
+    "ats": "greenhouse",
+    "token": "axonius",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-29"
   },
   "greenhouse:bestpass": {
     "name": "Bestpass",
@@ -2785,6 +2827,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-17"
   },
+  "greenhouse:misfitsmarket": {
+    "name": "Misfits Market",
+    "ats": "greenhouse",
+    "token": "misfitsmarket",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-29"
+  },
   "greenhouse:mitratech": {
     "name": "Mitratech",
     "ats": "greenhouse",
@@ -2987,7 +3036,7 @@
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
     "added": "2026-12-27",
-    "failures": 1
+    "failures": 2
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
