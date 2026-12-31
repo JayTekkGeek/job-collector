@@ -763,6 +763,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-29"
   },
+  "ashby:lime": {
+    "name": "Lime",
+    "ats": "ashby",
+    "token": "lime",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-31"
+  },
   "ashby:lovable": {
     "name": "Lovable",
     "ats": "ashby",
@@ -1556,6 +1563,13 @@
     "found_via": "Jobspresso",
     "added": "2026-12-07"
   },
+  "ashby:viz.ai": {
+    "name": "Viz.ai",
+    "ats": "ashby",
+    "token": "Viz.ai",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-31"
+  },
   "ashby:wealthbox": {
     "name": "Wealthbox",
     "ats": "ashby",
@@ -1568,8 +1582,7 @@
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-27",
-    "failures": 3
+    "added": "2026-12-31"
   },
   "ashby:whop": {
     "name": "Whop",
@@ -2048,6 +2061,13 @@
     "found_via": "VC boards (a16z)",
     "added": "2026-12-06"
   },
+  "greenhouse:braintrusttutors": {
+    "name": "Braintrust Tutors",
+    "ats": "greenhouse",
+    "token": "braintrusttutors",
+    "found_via": "Remotive",
+    "added": "2026-12-31"
+  },
   "greenhouse:branch": {
     "name": "Branch",
     "ats": "greenhouse",
@@ -2511,6 +2531,13 @@
     "token": "fourkites",
     "found_via": "Jobspresso",
     "added": "2026-12-10"
+  },
+  "greenhouse:freenome": {
+    "name": "Freenome",
+    "ats": "greenhouse",
+    "token": "freenome",
+    "found_via": "VC boards (a16z)",
+    "added": "2026-12-31"
   },
   "greenhouse:genea": {
     "name": "Genea",
@@ -3035,8 +3062,7 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-27",
-    "failures": 3
+    "added": "2026-12-31"
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
@@ -3240,6 +3266,13 @@
     "token": "sportygroup",
     "found_via": "Remotive",
     "added": "2026-12-07"
+  },
+  "greenhouse:squarespace": {
+    "name": "Squarespace",
+    "ats": "greenhouse",
+    "token": "squarespace",
+    "found_via": "VC boards (Getro)",
+    "added": "2026-12-31"
   },
   "greenhouse:staffbase": {
     "name": "Staffbase",
