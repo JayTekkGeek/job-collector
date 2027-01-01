@@ -399,6 +399,13 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-06"
   },
+  "ashby:devsavant": {
+    "name": "DevSavant Inc.",
+    "ats": "ashby",
+    "token": "devsavant",
+    "found_via": "Remotive",
+    "added": "2027-01-01"
+  },
   "ashby:docker": {
     "name": "Docker",
     "ats": "ashby",
@@ -768,7 +775,8 @@
     "ats": "ashby",
     "token": "lime",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "failures": 1
   },
   "ashby:lovable": {
     "name": "Lovable",
@@ -1044,12 +1052,20 @@
     "found_via": "VC boards (Getro)",
     "added": "2026-12-21"
   },
+  "ashby:propel": {
+    "name": "Propel",
+    "ats": "ashby",
+    "token": "propel",
+    "found_via": "VC boards (a16z)",
+    "added": "2027-01-01"
+  },
   "ashby:protegrity": {
     "name": "Protegrity",
     "ats": "ashby",
     "token": "protegrity",
     "found_via": "Remote Rocketship",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "failures": 1
   },
   "ashby:pylon": {
     "name": "Pylon",
@@ -1577,12 +1593,20 @@
     "found_via": "Remote Rocketship",
     "added": "2026-12-11"
   },
+  "ashby:weave": {
+    "name": "Weave",
+    "ats": "ashby",
+    "token": "Weave",
+    "found_via": "Remotive",
+    "added": "2027-01-01"
+  },
   "ashby:whatnot": {
     "name": "Whatnot",
     "ats": "ashby",
     "token": "whatnot",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "failures": 1
   },
   "ashby:whop": {
     "name": "Whop",
@@ -1675,6 +1699,13 @@
     "token": "bad-marketing",
     "found_via": "Remote Rocketship",
     "added": "2026-12-06"
+  },
+  "breezy:caido-labs-inc": {
+    "name": "Caido Labs",
+    "ats": "breezy",
+    "token": "caido-labs-inc",
+    "found_via": "Remotive",
+    "added": "2027-01-01"
   },
   "breezy:chirohd": {
     "name": "ChiroHD",
@@ -3062,7 +3093,8 @@
     "ats": "greenhouse",
     "token": "pomelocare",
     "found_via": "VC boards (a16z)",
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "failures": 1
   },
   "greenhouse:preciselyinternationaljobs": {
     "name": "Precisely",
